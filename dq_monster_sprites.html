@@ -93,7 +93,7 @@ header nav a.on { background:var(--accent); color:#fff; }
   <h1 data-t="title">Dragon Quest monster dictionary</h1>
   <nav><a href="dq_monsters.html" class="" data-t="navTable">Table</a><a href="dq_monster_sprites.html" class="on" data-t="navSprites">Sprites</a></nav>
   <span class="note"><span data-t="note1">Reference only (for balancing; never in the game). Data:</span> <a href="https://dragon-quest.org" target="_blank" rel="noopener">Dragon Quest Wiki</a>, CC BY-SA 3.0, <span data-t="fetched">fetched</span> 2026-12-08. <span data-t="note2">Sprites are shown from the wiki, never saved here.</span></span>
-  <button id="lang" title="ä¸­æ–‡ / English"></button>
+  <button id="lang" title="中文 / English"></button>
 </header>
 <div class="app">
   <aside id="side"></aside>
@@ -133,7 +133,7 @@ header nav a.on { background:var(--accent); color:#fff; }
 const VIEW = "sprites";
 // ---- languages: the page's words; the wiki's data stays English (names, places, spells), its field names are translated
 const UI = {
-  en: { title: "Dragon Quest monster dictionary", navTable: "Table", navSprites: "Sprites", lang: "ä¸­æ–‡",
+  en: { title: "Dragon Quest monster dictionary", navTable: "Table", navSprites: "Sprites", lang: "中文",
         note1: "Reference only (for balancing; never in the game). Data:", fetched: "fetched", note2: "Sprites are shown from the wiki, never saved here.",
         search: "Name, Japanese name, place, spell, item...", allGames: "All games", allFamilies: "All families", allKinds: "All kinds",
         allRoles: "All roles", allVariants: "All variants", normalOnly: "Normal only", sortName: "Sort: name", min: "min", max: "max",
@@ -145,57 +145,57 @@ const UI = {
         spritesH: "Sprites (on the wiki)", noTable: "The wiki has no stats table for it.", noPic: "no picture", lostPic: "picture missing on the wiki",
         boss: "boss in ", character: "character in ", monster: "monster in ",
         Monster: "Monster", Game: "Game", HP: "HP", MP: "MP", ATK: "ATK", DEF: "DEF", AGI: "AGI", EVA: "EVA", EXP: "EXP", Gold: "Gold", Family: "Family", Where: "Where" },
-  zh: { title: "å‹‡è€…é¬¥æƒ¡é¾æ€ªç‰©è¾­å…¸", navTable: "è¡¨æ ¼", navSprites: "åœ–é‘‘", lang: "EN",
-        note1: "åƒ…ä¾›åƒè€ƒï¼ˆå¹³è¡¡æ•¸å€¼ç”¨ï¼Œä¸æ”¾é€²éŠæˆ²ï¼‰ã€‚è³‡æ–™ï¼š", fetched: "æŠ“å–æ–¼", note2: "ç²¾éˆåœ–ç›´æŽ¥å¾ž wiki é¡¯ç¤ºï¼Œä¸å­˜åœ¨æœ¬æ©Ÿã€‚",
-        search: "åå­—ã€æ—¥æ–‡åã€åœ°é»žã€å’’æ–‡ã€é“å…·â€¦â€¦", allGames: "å…¨éƒ¨éŠæˆ²", allFamilies: "å…¨éƒ¨ç§‘åˆ¥", allKinds: "å…¨éƒ¨ç¨®é¡ž",
-        allRoles: "å…¨éƒ¨è§’è‰²", allVariants: "å…¨éƒ¨è®Šé«”", normalOnly: "åªçœ‹ä¸€èˆ¬", sortName: "æŽ’åºï¼šåå­—", min: "æœ€å°", max: "æœ€å¤§",
-        noStats: "æ²’æœ‰æ•¸å€¼çš„é é¢", clear: "æ¸…é™¤", csv: "å­˜æˆ CSV",
-        Games: "éŠæˆ²", Families: "ç§‘åˆ¥", Kinds: "ç¨®é¡žï¼ˆwiki åˆ†é¡žï¼‰", Roles: "è§’è‰²ï¼ˆé ­ç›®ã€äººç‰©â€¦â€¦ï¼‰",
-        find: { game: "æ‰¾éŠæˆ²â€¦â€¦", family: "æ‰¾ç§‘åˆ¥â€¦â€¦", kind: "æ‰¾ç¨®é¡žâ€¦â€¦", role: "æ‰¾è§’è‰²â€¦â€¦" },
-        rows: "åˆ—", monsters: "éš»æ€ªç‰©", none: "æ²’æœ‰ç¬¦åˆçš„æ€ªç‰©ï¼Œè«‹æ¸…é™¤ç¯©é¸ã€‚", more: (n, left) => "å†é¡¯ç¤º " + n + " ç­†ï¼ˆé‚„æœ‰ " + left + " ç­†ï¼‰",
-        wiki: "Wiki é é¢", artwork: "ç¾Žè¡“åœ–", first: "é¦–æ¬¡ç™»å ´", old: "èˆŠå", appears: "å‡ºå ´ä½œå“ï¼š", resist: "æŠ—æ€§",
-        spritesH: "ç²¾éˆåœ–ï¼ˆåœ¨ wiki ä¸Šï¼‰", noTable: "wiki ä¸Šæ²’æœ‰ç‰ çš„æ•¸å€¼è¡¨ã€‚", noPic: "æ²’æœ‰åœ–", lostPic: "wiki ä¸Šçš„åœ–å·²éºå¤±",
-        boss: "é ­ç›®ï¼š", character: "äººç‰©ï¼š", monster: "æ€ªç‰©ï¼š",
-        Monster: "æ€ªç‰©", Game: "éŠæˆ²", HP: "HP", MP: "MP", ATK: "æ”»æ“Š", DEF: "é˜²ç¦¦", AGI: "æ•æ·", EVA: "é–ƒé¿", EXP: "ç¶“é©—", Gold: "é‡‘éŒ¢", Family: "ç§‘åˆ¥", Where: "å‡ºæ²’åœ°é»ž" } };
+    zh: { title: "勇者鬥惡龍怪物辭典", navTable: "表格", navSprites: "圖鑑", lang: "EN",
+      note1: "僅供參考（平衡數值用，不放進遊戲）。資料：", fetched: "抓取於", note2: "精靈圖直接從 wiki 顯示，不存在本機。",
+      search: "名字、日文名、地點、咒文、道具……", allGames: "全部遊戲", allFamilies: "全部科別", allKinds: "全部種類",
+      allRoles: "全部角色", allVariants: "全部變體", normalOnly: "只看一般", sortName: "排序：名字", min: "最小", max: "最大",
+      noStats: "沒有數值的頁面", clear: "清除", csv: "存成 CSV",
+      Games: "遊戲", Families: "科別", Kinds: "種類（wiki 分類）", Roles: "角色（頭目、人物……）",
+      find: { game: "找遊戲……", family: "找科別……", kind: "找種類……", role: "找角色……" },
+      rows: "列", monsters: "隻怪物", none: "沒有符合的怪物，請清除篩選。", more: (n, left) => "再顯示 " + n + " 筆（還有 " + left + " 筆）",
+      wiki: "Wiki 頁面", artwork: "美術圖", first: "首次登場", old: "舊名", appears: "出場作品：", resist: "抗性",
+      spritesH: "精靈圖（在 wiki 上）", noTable: "wiki 上沒有牠的數值表。", noPic: "沒有圖", lostPic: "wiki 上的圖已遺失",
+      boss: "頭目：", character: "人物：", monster: "怪物：",
+      Monster: "怪物", Game: "遊戲", HP: "HP", MP: "MP", ATK: "攻擊", DEF: "防禦", AGI: "敏捷", EVA: "閃避", EXP: "經驗", Gold: "金錢", Family: "科別", Where: "出沒地點" } };
 const ZH = {
-  fam: { Beast: "é‡Žç¸ç³»", Demon: "æƒ¡é­”ç³»", Material: "ç‰©è³ªç³»", Dragon: "é¾ç³»", Undead: "ä¸æ­»ç³»", Slime: "å²èŠå§†ç³»", Nature: "è‡ªç„¶ç³»",
-         Floating: "é£„æµ®ç³»", floating: "é£„æµ®ç³»", Humanoid: "äººåž‹ç³»", Bird: "é³¥ç³»", Bug: "èŸ²ç³»", Aquatic: "æ°´æ£²ç³»", Aquatics: "æ°´æ£²ç³»", Inorganic: "ç„¡æ©Ÿç³»",
-         None: "ç„¡", Machine: "æ©Ÿæ¢°ç³»", Zombie: "æ®­å±ç³»", Elemental: "å…ƒç´ ç³»", Plant: "æ¤ç‰©ç³»", Devil: "æƒ¡é­”ç³»", Water: "æ°´ç³»",
-         Amorphous: "ä¸å®šå½¢ç³»", Metal: "é‡‘å±¬ç³»", Incarni: "åŒ–èº«ç³»", beast: "é‡Žç¸ç³»", "Slime family": "å²èŠå§†ç³»", "Bird family": "é³¥ç³»",
-         "Bug family": "èŸ²ç³»", "Demon family": "æƒ¡é­”ç³»", "Water family": "æ°´ç³»", "??? family": "???ç³»", "Q family": "Q ç³»" },
-  kind: { Slimes: "å²èŠå§†", "Plant monsters": "æ¤ç‰©æ€ªç‰©", Dragons: "é¾", Demons: "æƒ¡é­”", Aquatics: "æ°´æ£²", "Greek mythology": "å¸Œè‡˜ç¥žè©±",
-          "Zombie family": "æ®­å±ç³»", Dinosaurs: "æé¾", "Rarefied monsters": "è½‰ç”Ÿæ€ªç‰©", Faeries: "å¦–ç²¾", Elementals: "å…ƒç´ ",
-          "Japanese mythology": "æ—¥æœ¬ç¥žè©±", Snakes: "è›‡", Bats: "è™è ", Cephalopods: "é ­è¶³é¡ž", "Frogs and toads": "é’è›™èˆ‡èŸ¾èœ",
-          "Arabian mythology": "é˜¿æ‹‰ä¼¯ç¥žè©±", Bugs: "èŸ²", Amphibians: "å…©æ£²é¡ž", Crustaceans: "ç”²æ®¼é¡ž", "Goetic demons": "æ‰€ç¾…é–€é­”ç¥ž",
-          Skeleton: "éª·é«", Turtles: "çƒé¾œ", Ghosts: "å¹½éˆ", "Egyptian mythology": "åŸƒåŠç¥žè©±", "Norse mythology": "åŒ—æ­ç¥žè©±",
-          "Bejeweled monsters": "å¯¶çŸ³æ€ªç‰©", "Butterflies and moths": "è´è¶èˆ‡è›¾", "Fungus monsters": "è•ˆè‡æ€ªç‰©", Salamanders: "è ‘èžˆ",
-          "Metal slimes": "é‡‘å±¬å²èŠå§†", Birds: "é³¥", Golems: "é­”åƒ", Mimics: "å¯¶ç®±æ€ª", Fish: "é­š", Wolves: "ç‹¼", Spiders: "èœ˜è››",
-          Cats: "è²“", Mummies: "æœ¨ä¹ƒä¼Š", Vampires: "å¸è¡€é¬¼", Knights: "é¨Žå£«", Giants: "å·¨äºº", Robots: "æ©Ÿå™¨äºº", Trolls: "å·¨é­”" },
-  var: { Vicious: "å‡¶æš´", Malicious: "é‚ªæƒ¡", "Vicious version": "å‡¶æš´ç‰ˆ", "Rampaging Version": "ç‹‚æš´ç‰ˆ", "Rampaging version": "ç‹‚æš´ç‰ˆ" },
-  ver: { nes: "ç´…ç™½æ©Ÿç‰ˆ", remake: "é‡è£½ç‰ˆ", snes: "è¶…ä»»ç‰ˆ", gbc: "GBC ç‰ˆ", sfc: "è¶…ä»»ç‰ˆ", mobile: "æ‰‹æ©Ÿç‰ˆ" },
-  field: { hp: "HP", mp: "MP", attack: "æ”»æ“Š", defense: "é˜²ç¦¦", defence: "é˜²ç¦¦", agility: "æ•æ·", evasion: "é–ƒé¿", exp: "ç¶“é©—", experience: "ç¶“é©—",
-           gold: "é‡‘éŒ¢", family: "ç§‘åˆ¥", spells: "å’’æ–‡", skills: "ç‰¹æŠ€", skill: "æŠ€èƒ½", locations: "å‡ºæ²’åœ°é»ž", location: "å‡ºæ²’åœ°é»ž",
-           bestiaryNumber: "åœ–é‘‘ç·¨è™Ÿ", bestiary: "åœ–é‘‘", listNumber: "ç·¨è™Ÿ", items: "æŽ‰è½é“å…·", item: "æŽ‰è½é“å…·", drop: "æŽ‰è½",
-           droppedItem: "æŽ‰è½é“å…·", treasure: "å¯¶ç‰©", steal: "å·å–", description: "èªªæ˜Ž", "in-game-description": "éŠæˆ²å…§èªªæ˜Ž",
-           fieldNotes: "è§€å¯Ÿç­†è¨˜", trivia: "å°çŸ¥è­˜", wisdom: "æ™ºæ…§", habitat: "æ£²æ¯åœ°", habitats: "æ£²æ¯åœ°", rank: "ç­‰ç´šéšŽç´š", traits: "ç‰¹æ€§",
-           tameRate: "æ”¶æœçŽ‡", lvl: "ç­‰ç´š", level: "ç­‰ç´š", resistances: "æŠ—æ€§", talents: "å¤©è³¦", synthesis: "é…åˆ", weapons: "æ­¦å™¨",
-           "breeding chart": "é…åˆè¡¨", breeding: "é…åˆ", abilities: "èƒ½åŠ›", move: "è¡Œå‹•", weight: "é‡é‡", role: "è·èƒ½", size: "é«”åž‹",
-           "remake-changes": "é‡è£½ç‰ˆæ”¹å‹•", element: "å±¬æ€§", target: "ç›®æ¨™", fusions: "åˆæˆ", safekeeping: "ä¿ç®¡", console: "ä¸»æ©Ÿ", romaji: "ç¾…é¦¬æ‹¼éŸ³" },
-  res: { fire: "ç«", ice: "å†°", wind: "é¢¨", dark: "æš—", light: "å…‰", earth: "åœŸ", water: "æ°´", electricity: "é›»", lightning: "é›·",
-         frizz: "ç«ç„°", sizz: "é–ƒç†±", crack: "å†°å‡", woosh: "çœŸç©º", bang: "çˆ†ç‚¸", zap: "é›·é›»", whack: "å³æ­»", kamikazee: "è‡ªçˆ†",
-         poof: "æ”¾é€", sap: "é™é˜²", kasap: "é™é˜²", fizzle: "å°å’’", dazzle: "å¹»æƒ‘", snooze: "ç¡çœ ", sleep: "ç¡çœ ", poison: "æ¯’",
-         paralysis: "éº»ç—º", stun: "éº»ç—º", fuddle: "æ··äº‚", confusion: "æ··äº‚", drain: "å¸å– MP", "drain-magic": "å¸å– MP",
-         "mp-absorption": "å¸å– MP", deceleratle: "æ¸›é€Ÿ", decelerate: "æ¸›é€Ÿ", charm: "é­…æƒ‘", beguile: "é­…æƒ‘", "fire-breath": "ç«ç„°åæ¯",
-         "cool-breath": "å†·æ°£åæ¯", "ice-breath": "å†°å†·åæ¯", "burning-breath": "ç¼ç†±åæ¯", strike: "æ‰“æ“Š", blunt: "æ‰“æ“Š",
-         explosion: "çˆ†ç‚¸", "ban-dance": "å°èˆž", dance: "èˆžè¹ˆ", rock: "å²©çŸ³", stumble: "çµ†å€’", curse: "è©›å’’", elemental: "å±¬æ€§",
-         bedazzlement: "å¹»æƒ‘", antimagic: "é­”å°", "instant-death": "å³æ­»", death: "å³æ­»", army: "è»åœ˜", troop: "è»åœ˜", curse2: "è©›å’’",
-         "spell-seal": "å°å’’", "physical-seal": "å°é«”æŠ€", "martial-seal": "å°æ­¦æŠ€", "breath-seal": "å°åæ¯", blind: "ç›®ç›²", laugh: "ç¬‘",
-         divine: "ç¥žè–", gravity: "é‡åŠ›", slash: "æ–¬æ“Š", impact: "è¡æ“Š", piercing: "ç©¿åˆº", flame: "ç«ç„°", shock: "è¡æ“Š", thwack: "å³æ­»",
-         zam: "ç¥žè–", enthrall: "é­…æƒ‘", hobble: "é™é€Ÿ", grapple: "æ“’æŠ±", status: "ç•°å¸¸ç‹€æ…‹", attack: "æ”»æ“Š", debilitation: "å¼±åŒ–" } };
+    fam: { Beast: "野獸系", Demon: "惡魔系", Material: "物質系", Dragon: "龍系", Undead: "不死系", Slime: "史萊姆系", Nature: "自然系",
+      Floating: "飄浮系", floating: "飄浮系", Humanoid: "人型系", Bird: "鳥系", Bug: "蟲系", Aquatic: "水棲系", Aquatics: "水棲系", Inorganic: "無機系",
+      None: "無", Machine: "機械系", Zombie: "殭屍系", Elemental: "元素系", Plant: "植物系", Devil: "惡魔系", Water: "水系",
+      Amorphous: "不定形系", Metal: "金屬系", Incarni: "化身系", beast: "野獸系", "Slime family": "史萊姆系", "Bird family": "鳥系",
+      "Bug family": "蟲系", "Demon family": "惡魔系", "Water family": "水系", "??? family": "???系", "Q family": "Q 系" },
+    kind: { Slimes: "史萊姆", "Plant monsters": "植物怪物", Dragons: "龍", Demons: "惡魔", Aquatics: "水棲", "Greek mythology": "希臘神話",
+      "Zombie family": "殭屍系", Dinosaurs: "恐龍", "Rarefied monsters": "轉生怪物", Faeries: "妖精", Elementals: "元素",
+      "Japanese mythology": "日本神話", Snakes: "蛇", Bats: "蝙蝠", Cephalopods: "頭足類", "Frogs and toads": "青蛙與蟾蜍",
+      "Arabian mythology": "阿拉伯神話", Bugs: "蟲", Amphibians: "兩棲類", Crustaceans: "甲殼類", "Goetic demons": "所羅門魔神",
+      Skeleton: "骷髏", Turtles: "烏龜", Ghosts: "幽靈", "Egyptian mythology": "埃及神話", "Norse mythology": "北歐神話",
+      "Bejeweled monsters": "寶石怪物", "Butterflies and moths": "蝴蝶與蛾", "Fungus monsters": "蕈菇怪物", Salamanders: "蠑螈",
+      "Metal slimes": "金屬史萊姆", Birds: "鳥", Golems: "魔像", Mimics: "寶箱怪", Fish: "魚", Wolves: "狼", Spiders: "蜘蛛",
+      Cats: "貓", Mummies: "木乃伊", Vampires: "吸血鬼", Knights: "騎士", Giants: "巨人", Robots: "機器人", Trolls: "巨魔" },
+  var: { Vicious: "凶暴", Malicious: "邪惡", "Vicious version": "凶暴版", "Rampaging Version": "狂暴版", "Rampaging version": "狂暴版" },
+  ver: { nes: "紅白機版", remake: "重製版", snes: "超任版", gbc: "GBC 版", sfc: "超任版", mobile: "手機版" },
+  field: { hp: "HP", mp: "MP", attack: "攻擊", defense: "防禦", defence: "防禦", agility: "敏捷", evasion: "閃避", exp: "經驗", experience: "經驗",
+           gold: "金錢", family: "科別", spells: "咒文", skills: "特技", skill: "技能", locations: "出沒地點", location: "出沒地點",
+           bestiaryNumber: "圖鑑編號", bestiary: "圖鑑", listNumber: "編號", items: "掉落道具", item: "掉落道具", drop: "掉落",
+           droppedItem: "掉落道具", treasure: "寶物", steal: "偷取", description: "說明", "in-game-description": "遊戲內說明",
+           fieldNotes: "觀察筆記", trivia: "小知識", wisdom: "智慧", habitat: "棲息地", habitats: "棲息地", rank: "等級階級", traits: "特性",
+           tameRate: "收服率", lvl: "等級", level: "等級", resistances: "抗性", talents: "天賦", synthesis: "配合", weapons: "武器",
+           "breeding chart": "配合表", breeding: "配合", abilities: "能力", move: "行動", weight: "重量", role: "職能", size: "體型",
+           "remake-changes": "重製版改動", element: "屬性", target: "目標", fusions: "合成", safekeeping: "保管", console: "主機", romaji: "羅馬拼音" },
+    res: { fire: "火", ice: "冰", wind: "風", dark: "暗", light: "光", earth: "土", water: "水", electricity: "電", lightning: "雷",
+      frizz: "火焰", sizz: "閃熱", crack: "冰凍", woosh: "真空", bang: "爆炸", zap: "雷電", whack: "即死", kamikazee: "自爆",
+      poof: "放逐", sap: "降防", kasap: "降防", fizzle: "封咒", dazzle: "幻惑", snooze: "睡眠", sleep: "睡眠", poison: "毒",
+      paralysis: "麻痺", stun: "麻痺", fuddle: "混亂", confusion: "混亂", drain: "吸取 MP", "drain-magic": "吸取 MP",
+      "mp-absorption": "吸取 MP", deceleratle: "減速", decelerate: "減速", charm: "魅惑", beguile: "魅惑", "fire-breath": "火焰吐息",
+      "cool-breath": "冷氣吐息", "ice-breath": "冰冷吐息", "burning-breath": "灼熱吐息", strike: "打擊", blunt: "打擊",
+      explosion: "爆炸", "ban-dance": "封舞", dance: "舞蹈", rock: "岩石", stumble: "絆倒", curse: "詛咒", elemental: "屬性",
+      bedazzlement: "幻惑", antimagic: "魔封", "instant-death": "即死", death: "即死", army: "軍團", troop: "軍團", curse2: "詛咒",
+      "spell-seal": "封咒", "physical-seal": "封體技", "martial-seal": "封武技", "breath-seal": "封吐息", blind: "目盲", laugh: "笑",
+      divine: "神聖", gravity: "重力", slash: "斬擊", impact: "衝擊", piercing: "穿刺", flame: "火焰", shock: "衝擊", thwack: "即死",
+      zam: "神聖", enthrall: "魅惑", hobble: "降速", grapple: "擒抱", status: "異常狀態", attack: "攻擊", debilitation: "弱化" } };
 let LANG = localStorage.getItem("dqLang") || ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
 const T = k => UI[LANG][k] ?? UI.en[k] ?? k;
 const TR = (group, v) => (LANG === "zh" && ZH[group][v]) || v;            // a data word in the language (English when unknown)
-const famName = v => TR("fam", String(v).replace(/^Special \((.*)\)$/, "$1")) + (/^Special \(/.test(v) && LANG === "zh" ? "ï¼ˆç‰¹æ®Šï¼‰" : "");
+const famName = v => TR("fam", String(v).replace(/^Special \((.*)\)$/, "$1")) + (/^Special \(/.test(v) && LANG === "zh" ? "（特殊）" : "");
 const roleName = v => { const m = /^(boss|character|monster) in (.+)$/.exec(v); return m ? T(m[1]) + SHORT(m[2]) : v; };
 const resName = k => { const b = k.replace(/-resist$/, ""); return LANG === "zh" && ZH.res[b] ? ZH.res[b] + " " + b : b; };
 function applyLang() {
@@ -316,7 +316,7 @@ function render() {
   const head = document.getElementById("head");
   head.innerHTML = "";
   COLS.forEach(c => {
-    const th = document.createElement("th"); th.textContent = T(c.t) + (S.sort === c.k ? (S.dir > 0 ? " â–²" : " â–¼") : "");
+    const th = document.createElement("th"); th.textContent = T(c.t) + (S.sort === c.k ? (S.dir > 0 ? " ▲" : " ▼") : "");
     if (c.num) th.className = "num"; if (S.sort === c.k) th.classList.add("sorted");
     th.onclick = () => { if (S.sort === c.k) S.dir = -S.dir; else { S.sort = c.k; S.dir = c.num ? -1 : 1; } render(); };
     head.appendChild(th);
@@ -363,13 +363,13 @@ function block(o) {
 function detail(mi) {
   const m = M[mi];
   document.getElementById("body").classList.remove("nodetail");
-  let h = '<button style="float:right" id="close">Ã—</button><h2>' + esc(m.name) + "</h2>";
-  h += '<div class="sub">' + [m.kanji, m.romanji, m.old ? T("old") + ": " + m.old : ""].filter(Boolean).map(esc).join(" Â· ") + "</div>";
-  h += "<div>" + link(m.source, T("wiki")) + (m.art ? " Â· " + m.art.map((u, i) => link(u, T("artwork") + (m.art.length > 1 ? " " + (i + 1) : ""))).join(" Â· ") : "") + (m.first_game ? " Â· " + T("first") + ": " + esc(m.first_game) : "") + "</div>";
+  let h = '<button style="float:right" id="close">×</button><h2>' + esc(m.name) + "</h2>";
+  h += '<div class="sub">' + [m.kanji, m.romanji, m.old ? T("old") + ": " + m.old : ""].filter(Boolean).map(esc).join(" · ") + "</div>";
+  h += "<div>" + link(m.source, T("wiki")) + (m.art ? " · " + m.art.map((u, i) => link(u, T("artwork") + (m.art.length > 1 ? " " + (i + 1) : ""))).join(" · ") : "") + (m.first_game ? " · " + T("first") + ": " + esc(m.first_game) : "") + "</div>";
   h += '<div class="tags">' + (m.categories || []).map(c => '<span class="tag" data-kind="' + esc(c) + '">' + esc(LABEL.kind(c)) + "</span>").join("") + (m.roles || []).map(c => '<span class="tag" data-role="' + esc(c) + '">' + esc(roleName(c)) + "</span>").join("") + "</div>";
   if (m.appears_in && m.appears_in.length) h += '<div class="sub">' + T("appears") + " " + m.appears_in.map(g => '<span class="tag" data-game="' + esc(g) + '">' + esc(SHORT(g)) + "</span>").join(" ") + "</div>";
   (m.games || []).forEach(g => {
-    h += "<section><h4>" + esc(g.game) + (g.variant ? " â€” " + esc(TR("var", g.variant)) : "") + "</h4>";
+    h += "<section><h4>" + esc(g.game) + (g.variant ? " — " + esc(TR("var", g.variant)) : "") + "</h4>";
     if (g.versions) { h += block(Object.fromEntries(Object.entries(g).filter(([k]) => k !== "versions"))); Object.entries(g.versions).forEach(([vk, v]) => { h += "<h5>" + esc(TR("ver", vk)) + "</h5>" + block(v); }); }
     else h += block(g);
     h += "</section>";
@@ -400,7 +400,7 @@ document.getElementById("reset").onclick = () => {
 document.getElementById("csv").onclick = () => {
   const keys = ["name","game","variant","version","hp","mp","attack","defense","agility","evasion","exp","gold","family","locations"];
   const q = v => '"' + String(v ?? "").replace(/"/g, '""') + '"';
-  const text = "ï»¿" + keys.join(",") + "\n" + LIST.map(r => keys.map(k => q(r[k])).join(",")).join("\n");
+  const text = "﻿" + keys.join(",") + "\n" + LIST.map(r => keys.map(k => q(r[k])).join(",")).join("\n");
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type: "text/csv"})); a.download = "dq_monsters_filtered.csv"; a.click();
 };
 document.getElementById("sortBy").onchange = e => { const [k, d] = e.target.value.split(","); S.sort = k; S.dir = Number(d); S.shown = 300; render(); };
@@ -436,7 +436,7 @@ function grid() {
     const m = M[r.mi];
     pic = pic || anySprite(m);
     const d = document.createElement("div"); d.className = "card" + (r.mi === S.sel ? " sel" : "");
-    d.title = m.name + (r.game ? " â€” " + r.game : "");
+    d.title = m.name + (r.game ? " — " + r.game : "");
     const box = document.createElement("div"); box.className = "pic";
     if (pic) {
       const img = document.createElement("img"); img.loading = "lazy"; img.alt = m.name; img.src = pic;
@@ -446,7 +446,7 @@ function grid() {
     } else box.innerHTML = '<span class="nopic">' + T("noPic") + '</span>';
     d.appendChild(box);
     const nm = document.createElement("div"); nm.className = "nm"; nm.textContent = m.name; d.appendChild(nm);
-    const sk = S.sort !== "name" && typeof r[S.sort] === "number" ? " Â· " + T({hp:"HP",attack:"ATK",defense:"DEF",agility:"AGI",exp:"EXP",gold:"Gold"}[S.sort] || S.sort) + " " + r[S.sort] : "";
+    const sk = S.sort !== "name" && typeof r[S.sort] === "number" ? " · " + T({hp:"HP",attack:"ATK",defense:"DEF",agility:"AGI",exp:"EXP",gold:"Gold"}[S.sort] || S.sort) + " " + r[S.sort] : "";
     const gm = document.createElement("div"); gm.className = "gm"; gm.textContent = (r.game ? SHORT(r.game) : "") + sk; d.appendChild(gm);
     d.onclick = () => { S.sel = r.mi; detail(r.mi); el.querySelectorAll(".card.sel").forEach(x => x.classList.remove("sel")); d.classList.add("sel"); };
     frag.appendChild(d);
