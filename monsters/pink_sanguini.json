@@ -1,0 +1,86 @@
+{
+ "name": "Pink sanguini",
+ "source": "https://dragon-quest.org/w/index.php?title=Pink_sanguini",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Pink sanguini",
+   "family": "Beast",
+   "rank": "B",
+   "size": "S",
+   "weapons": "Axes, Spears, Claws, Staves",
+   "traits": "Strangely Alluring, Fast Learner, Crafty Magical Saboteur",
+   "resistances": "Immune to Ban Dance and Decelerate",
+   "skill": "Woosh & Crack",
+   "location": "Dark World",
+   "breeding chart": "Cockateer x Giant moth; Merman x Grim rider"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Pink sanguini",
+   "kanji": "ピンクモーモン",
+   "romanji": "Pinku mōmon",
+   "listNumber": "#076",
+   "fieldNotes": "These cutely coloured sanguinis seem sweet until they bare their fangs, scenting the blood they need to reach adulthood.; They may seem like the perfect pets, but before taking one home, you should see what they turn into...",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3b/Pink_sanguini_DQH_series.png"
+   ],
+   "exp": 25,
+   "gold": "27g",
+   "item": "Lambswool, Nectar, Classic gold ring recipe",
+   "locations": "Arba Castle (Hero), Caliburgh (Captain), Caliburgh Meadow (Captain), Colissea (Hero), Colissean Desert (Hero), Guardian's Grove (In Search of Elevation), Pinnacle of Light (Recruit, Captain), Sylvea (Recruit), The Lion's Den (Showndown: Feral Feline)"
+  },
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Pink sanguini",
+   "kanji": "ピンクモーモン",
+   "romaji": "Pinku mōmon",
+   "listNumber": "#031",
+   "fieldNotes": "These cutely coloured sanguinis seem sweet until they bare their fangs, scenting the blood they need to reach adulthood.; They may seem like the perfect pets, but before taking one home, you should see what they turn into...",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3b/Pink_sanguini_DQH_series.png"
+   ],
+   "exp": 25,
+   "gold": "27g",
+   "markedVersion": "Yes",
+   "item": "Nectar, Bunny tail",
+   "locations": "The Battle of the Wildwood"
+  }
+ ],
+ "kanji": "ピンクモーモン",
+ "romanji": "Pinku mōmon",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/87/DQIX_Pink_Sanguini.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes",
+  "Dragon Quest Heroes II",
+  "Dragon Quest IX",
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers",
+  "Floating"
+ ],
+ "categories": [
+  "Demons",
+  "Dragon Quest Tact monsters"
+ ]
+}

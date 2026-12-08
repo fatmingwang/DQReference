@@ -1,0 +1,68 @@
+{
+ "name": "Axe shark",
+ "source": "https://dragon-quest.org/w/index.php?title=Axe_shark",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "AxeShark",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d5/Axeshark_DQM2_GBC.png"
+   ],
+   "level": 50,
+   "hp": "8/10",
+   "mp": "5/10",
+   "attack": "8/10",
+   "defense": "6/10",
+   "wisdom": "4/10",
+   "agility": "5/10",
+   "family": "Water",
+   "abilities": "Cover, RainSlash, Sap",
+   "breeding": "CancerMan x ArcDemon, BattleRex",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Weak",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Weak",
+   "rock-resist": "Weak",
+   "zap-resist": "None",
+   "water-resist": "Immune",
+   "gigaslash-resist": "Weak",
+   "magic-burst-resist": "Weak",
+   "drain-resist": "Strong",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "アックスシャーク",
+ "romanji": "Akkusushāku",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/21/DQM2_AxeShark.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

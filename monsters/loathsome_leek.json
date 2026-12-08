@@ -1,0 +1,65 @@
+{
+ "name": "Loathsome leek",
+ "source": "https://dragon-quest.org/w/index.php?title=Loathsome_leek",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Loathsome leek",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6a/Onionman.gif"
+   ],
+   "hp": 33,
+   "mp": 0,
+   "exp": 28,
+   "gold": 19,
+   "attack": 45,
+   "defense": 39,
+   "agility": 15,
+   "tameRate": "NA",
+   "bestiaryNumber": 34,
+   "spells": "None",
+   "skills": "Muster Strength; Sweet Breath",
+   "items": "Pointy hat 1/128",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "60%",
+   "woosh-resist": "60%",
+   "zap-resist": "25%",
+   "whack-resist": "15%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "50%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "60%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "たまねぎマン",
+ "romanji": "Onion man",
+ "old": "NA",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/eb/DQVI_Loathsome_Leek.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

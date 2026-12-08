@@ -1,0 +1,37 @@
+{
+ "name": "Boa bishop",
+ "source": "https://dragon-quest.org/w/index.php?title=Boa_bishop",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Boa bishop",
+   "console": "DS",
+   "hp": 633,
+   "mp": 136,
+   "attack": 309,
+   "defense": 296,
+   "agility": 264,
+   "experience": 4400,
+   "gold": 168,
+   "droppedItem": "Wizard's hat (common, 1/64); Wizard's robe (rare, 1/256)",
+   "skills": "Tidal Wave; Lullab-Eye",
+   "spells": "Omniheal",
+   "family": "Demon",
+   "bestiaryNumber": 223,
+   "description": "Masterly mages of the reptile kingdom. They attack twice, and can bring buddies back from the brink with Omniheal.; Their mesmerizing eyes, which sap the will of those they stare at and send them to sleep, still shine even in death.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ビュアール",
+ "romanji": "biyuāru",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Demons",
+  "Snakes"
+ ]
+}

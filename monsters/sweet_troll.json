@@ -1,0 +1,77 @@
+{
+ "name": "Sweet troll",
+ "source": "https://dragon-quest.org/w/index.php?title=Sweet_troll",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Sweet troll",
+   "kanji": "スイーツトロル",
+   "romanji": "Suītsutororu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ef/DQT_Sweet_Troll.png"
+   ],
+   "family": "Demon",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1125,
+   "mp": 352,
+   "move": 2,
+   "attack": 477,
+   "defense": 301,
+   "agility": 347,
+   "wisdom": 62,
+   "weight": 35,
+   "bskill1": "Chomp-a-Chocolate",
+   "bskill2": "Lick-a-Sweet*",
+   "bskill3": "Big Donut Stomp*",
+   "askill1": "Treat for Yourself/Stats Up",
+   "askill2": "Sizz Res +25/Stats Up",
+   "askill3": "Big Donut Stomp Potency +5%/Stats Up; Big Sweet Eater: Rarely triggers Lick-a-Sweet when attacked by an enemy.",
+   "askill4": "Frizz Res +25/Stats Up",
+   "askill5": "Big Donut Stomp Potency +5%/Stats Up; Big Chocolate Eater: Occasionally triggers Chomp-a-Chocolate when attacked by an enemy.",
+   "lperk1": "Raises physical potency of demon allies, including herself, by 10% in a 5x5 square around her.",
+   "bperk1": "Max HP +20",
+   "bperk2": "AGL +15",
+   "bperk3": "Big Donut Stomp Potency +2%",
+   "aperk1": "Treat for Yourself: Triggers Chomp-a-Chocolate when attacking.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Half Res",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Immune"
+  }
+ ],
+ "kanji": "スイーツトロル",
+ "romanji": "Suītsutororu",
+ "first_game": "Dragon Quest X",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ef/DQT_Sweet_Troll.png"
+ ],
+ "appears_in": [
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Demons",
+  "Dragon Quest Tact bosses",
+  "Dragon Quest Tact monsters",
+  "Dragon Quest X bosses"
+ ]
+}

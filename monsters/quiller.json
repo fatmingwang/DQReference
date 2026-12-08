@@ -1,0 +1,69 @@
+{
+ "name": "Quiller",
+ "source": "https://dragon-quest.org/w/index.php?title=Quiller",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Quiller",
+   "kanji": "はりせんもぐら",
+   "romanji": "Harisen mogura",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c5/Thornmole_DQVII_PSX.gif"
+   ],
+   "hp": 25,
+   "mp": 0,
+   "exp": "8 (PS1); 12 (3DS)",
+   "gold": "7 (PS1); 11 (3DS)",
+   "attack": 30,
+   "defense": 25,
+   "agility": 0,
+   "tameRate": "1/32",
+   "bestiaryNumber": "#013",
+   "spells": "None",
+   "skills": "None",
+   "locations": "Burnmont; Regenstein; L'Arca; Grotta del Sigillo",
+   "items": "Medicinal herb 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "50%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "はりせんもぐら",
+ "romanji": "Harisen mogura",
+ "old": "Thornmole",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b1/DQVII_Thornmole.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Rivals",
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": []
+}

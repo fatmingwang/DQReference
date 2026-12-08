@@ -1,0 +1,66 @@
+{
+ "name": "Shining armour",
+ "source": "https://dragon-quest.org/w/index.php?title=Shining_armour",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Shining armour",
+   "kanji": "アクロナイト",
+   "romanji": "Akuro naito",
+   "bestiaryNumber": "#251",
+   "family": "Material & Undead",
+   "description": "An underling of Mariella's met in her mysterious seabed base. It was sick of its misstress's selfishness, and looking to be posted elsewhere",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f7/Shining_armour_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 685,
+   "mp": 26,
+   "exp": 2800,
+   "gold": 560,
+   "attack": 175,
+   "defense": 257,
+   "agility": 67,
+   "spells": "Midheal",
+   "skills": "Attack Attacker; Forbearance",
+   "item": "N/A",
+   "steal": "Magic water (1/8)",
+   "locations": "Den of Inequity",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "-150%",
+   "ice-resist": "-150%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "100%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "100%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "アクロナイト",
+ "romanji": "Akuro naito",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6d/Shining_armour_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses"
+ ]
+}

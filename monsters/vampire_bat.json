@@ -1,0 +1,61 @@
+{
+ "name": "Vampire bat",
+ "source": "https://dragon-quest.org/w/index.php?title=Vampire_bat",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Vampire bat",
+   "kanji": "きゅうけつこうもり",
+   "romanji": "Kyūketsukōmori",
+   "bestiaryNumber": 34,
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f7/Vampirebat_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/e/ea/Vampire_bat_ds.png"
+   ],
+   "hp": 25,
+   "mp": 0,
+   "attack": 25,
+   "defense": 22,
+   "agility": 14,
+   "exp": 11,
+   "gold": 23,
+   "spells": "None",
+   "skills": "None",
+   "item": "Seed of agility( 1/128)",
+   "locations": "Vault of Vrenor; The Cistern Chapel; Con Cave",
+   "evasion": "1/32",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "75%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "100%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "きゅうけつこうもり",
+ "romanji": "Kyūketsukōmori",
+ "old": "Vampire bat",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/07/DQIV_Vampire_Bat.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Bats"
+ ]
+}

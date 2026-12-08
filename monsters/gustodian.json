@@ -1,0 +1,61 @@
+{
+ "name": "Gustodian",
+ "source": "https://dragon-quest.org/w/index.php?title=Gustodian",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Gustodian",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/17/Gustodian_DQVI_SNES.gif"
+   ],
+   "hp": 40,
+   "mp": 8,
+   "exp": 24,
+   "gold": 16,
+   "attack": 45,
+   "defense": 31,
+   "agility": 25,
+   "tameRate": "NA",
+   "bestiaryNumber": 30,
+   "spells": "Woosh",
+   "skills": "Call for back up. (Dead resident)",
+   "locations": "Destiny's Drop",
+   "items": "Plain clothes 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "25%",
+   "whack-resist": "100%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "15%",
+   "sap-resist": "50%",
+   "poison-resist": "15%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ことだまつかい",
+ "romanji": "Kotodama tsukai",
+ "old": "Chanter",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

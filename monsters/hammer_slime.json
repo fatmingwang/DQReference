@@ -1,0 +1,69 @@
+{
+ "name": "Hammer (Slime)",
+ "source": "https://dragon-quest.org/w/index.php?title=Hammer_%28Slime%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Hammer",
+   "kanji": "チャンプ",
+   "romanji": "Chanpu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fb/DQ6-SFC-SLIME.png",
+    "https://dragon-quest.org/w/images/e/ee/DQ6-NDS-SLIME.png"
+   ],
+   "hp": 1000,
+   "mp": 10,
+   "attack": 250,
+   "defense": 100,
+   "agility": 200,
+   "exp": 0,
+   "gold": 0,
+   "tameRate": "NA",
+   "bestiaryNumber": "Unnumbered boss monster",
+   "spells": "Fullheal; Absorb Magic",
+   "skills": "Metal Slash; Freezing Blizzard",
+   "locations": "Slimopolis",
+   "evasion": "1/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "60%",
+   "woosh-resist": "60%",
+   "zap-resist": "60%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "チャンプ",
+ "romanji": "Chanpu",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dd/DQVIII_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses",
+  "Dragon Quest VII bosses",
+  "Slimes"
+ ]
+}

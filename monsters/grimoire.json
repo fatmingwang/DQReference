@@ -1,0 +1,69 @@
+{
+ "name": "Grimoire",
+ "source": "https://dragon-quest.org/w/index.php?title=Grimoire",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Grimoire",
+   "kanji": "あくまの書",
+   "romanji": "Akuma no sho",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9c/Evilbook.gif"
+   ],
+   "hp": 64,
+   "mp": 6,
+   "exp": "58 (PS1); 87 (3DS)",
+   "gold": "40 (PS1); 60 (3DS)",
+   "attack": 80,
+   "defense": 55,
+   "agility": 61,
+   "tameRate": "1/64",
+   "bestiaryNumber": 76,
+   "spells": "Bang; Whack; Drain Magic",
+   "skills": "None",
+   "locations": "Mountaintop Tunnel",
+   "items": "Seed of life 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "90%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "0%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "60%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "50%"
+  }
+ ],
+ "kanji": "あくまの書",
+ "romanji": "Akuma no sho",
+ "old": "EvilBook",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/43/DQMTW3D_Grimoire_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

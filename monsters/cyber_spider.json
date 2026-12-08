@@ -1,0 +1,40 @@
+{
+ "name": "Cyber spider",
+ "source": "https://dragon-quest.org/w/index.php?title=Cyber_spider",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Cyber spider",
+   "console": "DS",
+   "hp": 596,
+   "mp": 24,
+   "attack": 478,
+   "defense": 488,
+   "agility": 255,
+   "experience": 5800,
+   "gold": 184,
+   "droppedItem": "Tangleweb (common, 1/8); Handrills (rare, 1/128)",
+   "skills": "Snot Shot; Flashbang Wallop",
+   "spells": "Kabuff",
+   "family": "Bug",
+   "bestiaryNumber": 224,
+   "description": "Magic will make mincement of these mechanical web weavers, who mainly make use of mucus-based ammo and dazzling rounds.; ; Secret weapons assembled by the Empire, they flit just as fast up and down cliffs and ravines as on flat fields.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ボーンスパイダ",
+ "romanji": "Bone Spider",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9f/DQIX_Cyber_Spider.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

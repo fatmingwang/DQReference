@@ -1,0 +1,70 @@
+{
+ "name": "Nimclops",
+ "source": "https://dragon-quest.org/w/index.php?title=Nimclops",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Nimclops",
+   "kanji": "ミルドロプス",
+   "romanji": "Mirudoropusu",
+   "bestiaryNumber": 720,
+   "family": "??? family",
+   "description": "A colossus that has co-opted the might of a monstrous evil that tried to connect the human and demon realms. Its attacks are capable of causing the earth to split asunder.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d0/Nimclops_sprite.png"
+   ],
+   "hp": 6000,
+   "mp": 673,
+   "attack": 480,
+   "defense": 520,
+   "agility": 100,
+   "exp": 14000,
+   "gold": 7000,
+   "spells": "Kafrizzle; Kasap",
+   "skills": "Crackerwhack; Gets pepped up; Desperate Double (Pep Power with Mortamammoth)",
+   "items": "War drum",
+   "locations": "Hall of Remembrance",
+   "evasion": "0/64",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "25%",
+   "light-resist": "-125%",
+   "dark-resist": "0%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ミルドロプス",
+ "romanji": "Mirudoropusu",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/8/87/DQXIS_Nimclops.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters"
+ ]
+}

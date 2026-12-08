@@ -1,0 +1,69 @@
+{
+ "name": "Unholy bishop",
+ "source": "https://dragon-quest.org/w/index.php?title=Unholy_bishop",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Unholy bishop",
+   "kanji": "ブラックルーン",
+   "romanji": "Burakkurūn",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7e/HQDQ8-233.gif"
+   ],
+   "hp": 412,
+   "mp": 58,
+   "exp": 416,
+   "gold": 101,
+   "attack": 153,
+   "defense": 180,
+   "agility": 102,
+   "bestiaryNumber": "#233",
+   "family": "Humanoid",
+   "description": "Fearsome magicians who hold the power of life and death in their cruel hands. Masters of magic, they are adept at casting every form of spell.",
+   "spells": "Dazzle; Fuddle; Fullheal; Kasnooze; Kathwack; Zing",
+   "skills": "None",
+   "locations": "Heavenly Dais",
+   "items": "Spangled dress 1/64; Velvet cape 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "50%",
+   "woosh-resist": "50%",
+   "crack-resist": "50%",
+   "zap-resist": "25%",
+   "flame-resist": "50%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "100%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ブラックルーン",
+ "romanji": "Burakkurūn",
+ "old": "None",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f1/DQVIII_Unholy_Bishop.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": []
+}

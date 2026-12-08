@@ -1,0 +1,45 @@
+{
+ "name": "Canzar",
+ "source": "https://dragon-quest.org/w/index.php?title=Canzar",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Canzar",
+   "family": "Slime",
+   "rank": "S",
+   "size": "L",
+   "weapons": "Staves",
+   "traits": "Double Trouble, Hit Squad, Grand Slammer, Close Scrapper",
+   "resistances": "Immune to Whack, Poison, Confusion, Inaction, Paralysis, and Sleep. Reflects Frizz, Bang, Woosh, Crack, Zap, and Sizz",
+   "skill": "Canzar",
+   "location": "-",
+   "breeding chart": "Slime x Crabid x Ruin x Gem slime"
+  },
+  {
+   "game": "DQMJ2P",
+   "template": "Enemy",
+   "name": "Canzar",
+   "console": "DS",
+   "hp": 2550,
+   "mp": 200,
+   "bestiaryNumber": 359
+  }
+ ],
+ "kanji": "スラキャンサー",
+ "romanji": "Surakyansā",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dc/DQMJ2_Canzar.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

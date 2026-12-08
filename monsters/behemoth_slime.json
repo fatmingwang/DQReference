@@ -1,0 +1,93 @@
+{
+ "name": "Behemoth slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Behemoth_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Behemoth slime",
+   "family": "Slime",
+   "rank": "D",
+   "description": "These slimes have undergone a transformation brought about by contact with dark matter.",
+   "weapons": "Spears, Axes, Claws, Staves",
+   "traits": "Psycho, Desperado",
+   "resistances": "Whackproof",
+   "skill": "Woosh & Zap",
+   "location": "Slime Island",
+   "breeding chart": "-"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Behemoth slime",
+   "family": "Slime",
+   "rank": "D",
+   "size": "S",
+   "weapons": "Axes, Spears, Claws, Staves",
+   "traits": "Psycho, Desperado",
+   "resistances": "Vulnerable to Abiliterator, Immune to Whack",
+   "skill": "Woosh & Zap",
+   "location": "Dark World",
+   "breeding chart": "Angel slime x Skeleton or Dancing flame; Slime x Mecha-mynah"
+  },
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Behemoth slime",
+   "kanji": "もりもりスライム",
+   "romanji": "Morimori suraimu",
+   "hp": 1380,
+   "mp": 440,
+   "attack": 580,
+   "defense": 540,
+   "wisdom": 320,
+   "agility": 460,
+   "bestiary": "#30",
+   "rank": "E",
+   "in-game-description": "These slimes grew to ginormous size after inhaling a mysterious substance known as dark matter. And no, they are absolutely not king slimes who have mislaid their crowns!",
+   "talents": "Zap Afficionado",
+   "traits": "Close Scraper, Detox, Ultra Crafty Zapper",
+   "ltraits": "Tactical Genius, Zapmeister, Rando-Disrupt",
+   "habitat": "Unavailable in the wild",
+   "items": "None",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "75%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "もりもりスライム",
+ "romanji": "Morimori suraimu",
+ "first_game": "DQMJ",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/07/DQMJ_Behemoth_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

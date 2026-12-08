@@ -1,0 +1,67 @@
+{
+ "name": "Freezing wingwyrm",
+ "source": "https://dragon-quest.org/w/index.php?title=Freezing_wingwyrm",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Freezing wingwyrm",
+   "kanji": "ケベナヒモス",
+   "romanji": "Kebenahimosu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/de/Behemoth_DQVII_PSX.png"
+   ],
+   "hp": 385,
+   "mp": 50,
+   "exp": "295 (PS1); 443 (3DS)",
+   "gold": "110 (PS1); 165 (3DS)",
+   "attack": 185,
+   "defense": 120,
+   "agility": 122,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#210",
+   "spells": "Multiheal",
+   "skills": "Chilly Breath",
+   "locations": "Cathedral of Blight; Cave to Another World",
+   "items": "Beast claw 1/128",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "100%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "0%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ケベナヒモス",
+ "romanji": "Kebenahimosu",
+ "old": "Behemoth",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/66/Freezing_Wingwyrm.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "Bubblemon",
+ "source": "https://dragon-quest.org/w/index.php?title=Bubblemon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Bubblemon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8e/Bubblemon_DQM2_GBC.png"
+   ],
+   "level": 45,
+   "hp": "5/10",
+   "mp": "4/10",
+   "attack": "5/10",
+   "defense": "4/10",
+   "wisdom": "3/10",
+   "agility": "4/10",
+   "family": "Devil",
+   "abilities": "BladeD, IceSlash, Watershot",
+   "habitat": "Sky World",
+   "breeding": "Devil family x Water family",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "None",
+   "bang-resist": "Weak",
+   "crack-resist": "Immune",
+   "ice-breath-resist": "Immune",
+   "woosh-resist": "Weak",
+   "rock-resist": "None",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "None",
+   "snooze-resist": "None",
+   "dazzle-resist": "None",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "None",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "バブルデーモン",
+ "romanji": "Bubble Demon",
+ "old": "Bubblemon",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

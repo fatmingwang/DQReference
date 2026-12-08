@@ -1,0 +1,79 @@
+{
+ "name": "Lunatick queen",
+ "source": "https://dragon-quest.org/w/index.php?title=Lunatick_queen",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "variant": "Dragon Quest Tact",
+   "name": "Lunatick queen",
+   "kanji": "メーダクイン",
+   "romanji": "Mēdakuin",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/60/DQT_Lunatick_Queen.png"
+   ],
+   "family": "Demon",
+   "role": "Debuff",
+   "lvl": 120,
+   "hp": 1000,
+   "mp": 348,
+   "move": 2,
+   "attack": 263,
+   "defense": 411,
+   "agility": 472,
+   "wisdom": 195,
+   "weight": 35,
+   "bskill1": "Saboteur",
+   "bskill2": "Smirk*",
+   "bskill3": "Engaging Shot*",
+   "askill1": "Dying Smirk / Stats Up",
+   "askill2": "Crack Res +25 / Stats Up",
+   "askill3": "Engaging Shot Potency +5% / Stats Up; Paralysis Success Rate +5%",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Engaging Shot Potency +5% / Stats Up; Martial Potency +5%: Raises martial ability potency by 5%.",
+   "lperk1": "Raises martial potency of demon allies, including herself, by 10% in a 5x5 square around her.",
+   "bperk1": "Max HP +20",
+   "bperk2": "Max MP +10",
+   "bperk3": "Engaging Shot Potency +2%",
+   "aperk1": "Dying Smirk: Triggers Smirk if enemy is within rhombus area, 1 time per battle, when attacked and KO'd by enemy.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Normal",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Normal",
+   "blind-resist": "Super Weak",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "メーダクイン",
+ "romanji": "Mēdakuin",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/92/Lunatick_Queen_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Demons",
+  "Dragon Quest Tact monsters"
+ ]
+}

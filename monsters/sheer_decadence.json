@@ -1,0 +1,72 @@
+{
+ "name": "Sheer Decadence",
+ "source": "https://dragon-quest.org/w/index.php?title=Sheer_Decadence",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Sheer Decadence",
+   "kanji": "背徳の帝王",
+   "romanji": "Haitoku no teiō",
+   "bestiaryNumber": "#670",
+   "family": "Demon",
+   "description": "The Luminary's worst excesses made flesh. Those who cave in to temptation and give themselves up to debauchery will find themselves paying a weighty price in the afterlife.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6a/Sheer_decadence_XI_sprite.png"
+   ],
+   "hp": 4800,
+   "mp": 999,
+   "attack": 450,
+   "defense": 450,
+   "agility": 320,
+   "exp": 4400,
+   "gold": 2000,
+   "spells": "Uses the Orb to cast Giga Drain Magic (drains MP from entire party 6~8 times); Kafrizzle",
+   "skills": "Acts twice per turn; Summons a swirling cyclone with its groovy moves (wind damage to entire party); Super Sultry Dance (attempts to get entire party to dance); Third eye suddenly opens (beguiles one character)",
+   "items": "None",
+   "locations": "Citadel of Spite (third act)",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "ice-resist": "-110%",
+   "wind-resist": "25%",
+   "rock-resist": "25%",
+   "light-resist": "-110%",
+   "dark-resist": "50%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "99%",
+   "dazzle-resist": "25%",
+   "sap-resist": "25%",
+   "blunt-resist": "25%",
+   "deceleratle-resist": "25%",
+   "spooky-aura-anthamatize-resist": "25%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "25%",
+   "elemental-resist": "25%"
+  }
+ ],
+ "kanji": "背徳の帝王",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3d/DQXI_Booga.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Demons",
+  "Dragon Quest XI bosses"
+ ]
+}

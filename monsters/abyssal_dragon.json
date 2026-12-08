@@ -1,0 +1,56 @@
+{
+ "name": "Abyssal dragon",
+ "source": "https://dragon-quest.org/w/index.php?title=Abyssal_dragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Abyssal dragon",
+   "kanji": "ドラゴンアビス",
+   "romanji": "Doragon abisu",
+   "hp": 1370,
+   "mp": 250,
+   "attack": 590,
+   "defense": 430,
+   "wisdom": 560,
+   "agility": 500,
+   "bestiary": "#130",
+   "rank": "S",
+   "in-game-description": "A phantasmal dragon that lurks in the abyss. Legends say this drake devours sinners, who are then condemned to wander for the rest of their endless existence in eternal darkness",
+   "talents": "Bad Breather (lv. 1)",
+   "traits": "Rando-Mister (lv. 1); Zammeister (lv. 20); Somnolent Skin (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Last Gasp (lv. 1); Supreme Sidestepper (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fusions": "X =",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "50%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "art": [
+  "https://dragon-quest.org/w/images/d/d6/Abyssal_dragon_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

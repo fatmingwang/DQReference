@@ -1,0 +1,28 @@
+{
+ "name": "Firn fiend's hand",
+ "source": "https://dragon-quest.org/w/index.php?title=Firn_fiend%27s_hand",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Builders",
+   "template": "DQBEnemy",
+   "name": "Firn fiend's hand",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c8/Firn_fiend%27s_hand.png"
+   ],
+   "chapter-3-hp": "50~1449",
+   "chapter-3-attack": "34~40",
+   "chapter-3-defense": "0~30",
+   "chapter-3-items": "Seed of life (★★★)",
+   "chapter-3-locations": "Galenholm"
+  }
+ ],
+ "kanji": "アイスハンド",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c8/Firn_fiend%27s_hand.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders"
+ ],
+ "categories": []
+}

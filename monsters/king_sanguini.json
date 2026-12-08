@@ -1,0 +1,32 @@
+{
+ "name": "King sanguini",
+ "source": "https://dragon-quest.org/w/index.php?title=King_sanguini",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "King sanguini",
+   "console": "DS",
+   "hp": 1100,
+   "mp": 800,
+   "bestiaryNumber": 349
+  }
+ ],
+ "kanji": "キングモーモン",
+ "romanji": "Kingumōmon",
+ "first_game": "DQMJ2P",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6b/DQMJ2PRO_King_sanguini_Artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

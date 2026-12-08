@@ -1,0 +1,98 @@
+{
+ "name": "Khalamari",
+ "source": "https://dragon-quest.org/w/index.php?title=Khalamari",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Khalamari",
+   "kanji": "オセアーノン",
+   "romanji": "Oseanon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/23/HQDQ8-262.gif"
+   ],
+   "hp": 360,
+   "mp": 255,
+   "exp": 311,
+   "gold": 230,
+   "attack": 63,
+   "defense": 16,
+   "agility": 17,
+   "bestiaryNumber": "#262",
+   "family": "Aquatic",
+   "description": "Although temporarily transformed into a ferocious brute by Dhoulmagus' enchantments, Khalamari is actually quite a kind fellow at heart. At one time he planned to open his own comedy club.",
+   "spells": "None",
+   "skills": "Flame Breath; Mow Down",
+   "locations": "Port Prospect",
+   "items": "Gold bracer ( 1/1)",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "0%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "50%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "25%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "100%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Khalamari",
+   "family": "Nature",
+   "rank": "S",
+   "description": "Likes to play puppet shows with its tentacles at passing ships.",
+   "weapons": "Spears, Axes, Hammers, Staves",
+   "traits": "-",
+   "resistances": "Healed by Water, Whackproof, Fizzleproof",
+   "skill": "Breath II",
+   "location": "-",
+   "breeding chart": "Khalamari kid x Khalamari kid x King squid x King squid"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Khalamari",
+   "family": "Nature",
+   "rank": "S",
+   "size": "L",
+   "weapons": "Staves",
+   "traits": "Psycho, Hit Squad, Grand Slammer, Crafty Dazzler",
+   "resistances": "Vulnerable to Fire Breath, Immune to Whack, Poison, Fizzle, Confusion, Paralysis, and Sleep",
+   "skill": "Khalamari",
+   "location": "-",
+   "breeding chart": "Khalamari kid x Khalamari kid x King squid x King squid"
+  }
+ ],
+ "kanji": "オセアーノン",
+ "romanji": "Oseanon",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b4/DQVIII_Khalamari.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Cephalopods",
+  "Dragon Quest Monsters: Joker 2 bosses",
+  "Dragon Quest VIII bosses"
+ ]
+}

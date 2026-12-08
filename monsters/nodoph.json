@@ -1,0 +1,37 @@
+{
+ "name": "Nodoph",
+ "source": "https://dragon-quest.org/w/index.php?title=Nodoph",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "variant": "Story",
+   "bestiaryNumber": 282,
+   "name": "Nodoph",
+   "family": "Beast",
+   "hp": 5600,
+   "mp": 60,
+   "attack": 352,
+   "defense": 340,
+   "agility": 185,
+   "experience": 46800,
+   "gold": 5120,
+   "skills": "Chilly Breath, Vigorous attack, Fang bite, Pounds grounds (attack entire Party 9)",
+   "droppedItem": "Dragon scale",
+   "description": "Sleeps atop the Tower of Nod. Lost his powers three hundred years ago when he and Celestria went to Gittingham.; Created by the Grand Architect Zenus to destroy mortalkind, but had his hatred for humanity soothed by Serena 9.",
+   "location": "Tower of Nod"
+  }
+ ],
+ "kanji": "アルマトラ",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/de/DQIX_Nodoph.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

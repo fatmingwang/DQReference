@@ -1,0 +1,60 @@
+{
+ "name": "Mangler fish",
+ "source": "https://dragon-quest.org/w/index.php?title=Mangler_fish",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Mangler fish",
+   "kanji": "しびれあんこう",
+   "romanji": "Shibireankō",
+   "bestiaryNumber": 183,
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/81/Mangler_fish_nes.png",
+    "https://dragon-quest.org/w/images/1/1d/Mangler_fish_ds.png"
+   ],
+   "hp": 90,
+   "mp": 6,
+   "attack": 81,
+   "defense": 42,
+   "agility": 51,
+   "exp": 155,
+   "gold": 72,
+   "spells": "Snooze",
+   "skills": "Paralysis Attack",
+   "item": "Moonwort bulb( 1/64)",
+   "locations": "Ocean near Zamoksva; Ocean near Riverton; Ocean near Minikin's Dominion",
+   "evasion": "0/64",
+   "frizz-resist": "75%",
+   "sizz-resist": "25%",
+   "bang-resist": "100%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "75%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "100%",
+   "drain-magic-resist": "25%",
+   "fizzle-resist": "75%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "しびれあんこう",
+ "old": "Zapangler",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1a/Mangler_fish_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro"
+ ],
+ "categories": []
+}

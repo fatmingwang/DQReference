@@ -1,0 +1,58 @@
+{
+ "name": "Grincinerator",
+ "source": "https://dragon-quest.org/w/index.php?title=Grincinerator",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Grincinerator",
+   "kanji": "黄泉のほのお",
+   "romanji": "Kosen no honou",
+   "hp": 1400,
+   "mp": 400,
+   "attack": 420,
+   "defense": 590,
+   "wisdom": 410,
+   "agility": 530,
+   "bestiary": "#480",
+   "rank": "C",
+   "in-game-description": "Monsters born in the realm of the dead. They like to call out to travellers, mimicking the voices of deceased acquaintences. Should the unfortunate victim turn around, they will be dragged down into the depths",
+   "talents": "Hater (lv. 1)",
+   "traits": "Bangmeister (lv. 1); Stunning Touch (lv. 20); Magical Moment (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Zammeister (lv. 1); Wizardly Wind (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "50%",
+   "debilitation-resist": "-25%",
+   "bedazzlement-resist": "-25%",
+   "antimagic-resist": "50%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "0%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "黄泉のほのお",
+ "romanji": "Kosen no honou",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/2/24/Grincinerator_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

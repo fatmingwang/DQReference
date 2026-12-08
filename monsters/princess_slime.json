@@ -1,0 +1,75 @@
+{
+ "name": "Princess slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Princess_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Princess slime",
+   "kanji": "プリンセスライム",
+   "romanji": "Purinsesuraimu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/da/DQT_Princess_Slime_icon.png"
+   ],
+   "family": "Slime",
+   "role": "Debuff",
+   "lvl": 130,
+   "hp": 1388,
+   "mp": 455,
+   "move": 2,
+   "attack": 221,
+   "defense": 335,
+   "agility": 465,
+   "wisdom": 173,
+   "weight": 35,
+   "bskill1": "Invigorate",
+   "bskill2": "Charm Attack*",
+   "bskill3": "Miracle Press*",
+   "askill1": "Prime Princess / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Miracle Press Potency +5% / Stats Up; Instant Martial Potency Up: Raises martial potency/recovery for 3 turns at battle start.",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Miracle Press Potency +5% / Stats Up; Charm Success Rate +5%",
+   "lperk1": "Raises martial potency of slime allies, including herself, by 10% in a 5x5 square around her.",
+   "bperk1": "Max HP +20",
+   "bperk2": "AGL +15",
+   "bperk3": "Miracle Press Potency +2%",
+   "aperk1": "Prime Princess: Reduces damage by 50% up to 1 time for 99 turns at battle start.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Super Weak",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Immune"
+  }
+ ],
+ "kanji": "プリンセスライム",
+ "romanji": "Purinsesuraimu",
+ "first_game": "DQMSL",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d0/DQX_Slime_Princess.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Slimes"
+ ]
+}

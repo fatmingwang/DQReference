@@ -1,0 +1,28 @@
+{
+ "name": "Darkling (Dragon Quest Heroes)",
+ "source": "https://dragon-quest.org/w/index.php?title=Darkling_%28Dragon_Quest_Heroes%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Darkling",
+   "listNumber": 92,
+   "fieldNotes": "Not even heroes are immune to the power of darkness. This corrupted creature emits evil energy with every attack. Naught save the true power of the light can break darkness's hold on this sadly forsaken soul.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b9/Darkling_Dragon_Quest_Heroes.png"
+   ],
+   "exp": 120,
+   "gold": "112g",
+   "item": "None",
+   "locations": "The Antichamber (Showdown: Problem Child)"
+  }
+ ],
+ "first_game": "DQH",
+ "appears_in": [
+  "Dragon Quest Heroes"
+ ],
+ "categories": [
+  "Dragon Quest Heroes: The World Tree's Woe and the Blight Below bosses"
+ ]
+}

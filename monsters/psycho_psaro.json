@@ -1,0 +1,67 @@
+{
+ "name": "Psycho Psaro",
+ "source": "https://dragon-quest.org/w/index.php?title=Psycho_Psaro",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "PsychoPiz",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/aa/Psychopiz.png"
+   ],
+   "level": 70,
+   "hp": "9/10",
+   "mp": "9/10",
+   "attack": "8/10",
+   "defense": "7/10",
+   "wisdom": "6/10",
+   "agility": "7/10",
+   "family": "Q family",
+   "abilities": "BigBang, DeMagic, FrigidAir",
+   "breeding": "Pizzaro x Estark",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "Weak",
+   "bang-resist": "Weak",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Weak",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Weak",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Immune",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Immune",
+   "paralysis-resist": "Immune",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Immune",
+   "dazzle-resist": "Immune",
+   "sap-resist": "Immune",
+   "decelerate-resist": "Immune",
+   "fizzle-resist": "Immune",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Immune",
+   "curse-resist": "Immune"
+  }
+ ],
+ "kanji": "サイコピサロ",
+ "romanji": "Saikopisaro",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7e/DQM2ILMMK_-_PsychoPiz.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Final forms"
+ ]
+}

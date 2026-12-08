@@ -1,0 +1,63 @@
+{
+ "name": "Goocumber",
+ "source": "https://dragon-quest.org/w/index.php?title=Goocumber",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Goocumber",
+   "kanji": "ウバナマコ",
+   "romanji": "Ubanamako",
+   "bestiaryNumber": "#213",
+   "family": "Aquatic & Bug",
+   "description": "Curious creatures with a disturbing defence mechanism: they can eject great sticky gouts of guts, and then escape in the ensuing confusion. Don't worry, though―the guts grow back!",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/06/Goocumber_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 283,
+   "mp": 20,
+   "exp": 603,
+   "gold": 21,
+   "attack": 161,
+   "defense": 225,
+   "agility": 78,
+   "spells": "N/A",
+   "skills": "Call for backup.; Fog of War; Sweet Breath; Tongue Lashing",
+   "item": "Seed of stamina (1/128)",
+   "steal": "Pink pearl (1/8)",
+   "locations": "Shallow water; Sunken Ship",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "-125%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ウバナマコ",
+ "romanji": "Ubanamako",
+ "first_game": "DQ2HD",
+ "art": [
+  "https://dragon-quest.org/w/images/0/04/Goocumber_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": []
+}

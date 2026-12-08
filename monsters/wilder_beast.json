@@ -1,0 +1,55 @@
+{
+ "name": "Wilder beast",
+ "source": "https://dragon-quest.org/w/index.php?title=Wilder_beast",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Wilder beast",
+   "kanji": "ビースト",
+   "romanji": "Bīsuto",
+   "bestiaryNumber": 143,
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9a/Wilderbeast_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/e/ec/Wilder_beast_ds.png"
+   ],
+   "hp": 178,
+   "mp": 0,
+   "attack": 125,
+   "defense": 73,
+   "agility": 54,
+   "exp": 480,
+   "gold": 81,
+   "spells": "None",
+   "skills": "Desperate attack; Flees",
+   "item": "Seed of agility( 1/64)",
+   "locations": "Central Island; Stairway to Zenithia",
+   "evasion": "0/64",
+   "frizz-resist": "75%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ビースト",
+ "romanji": "Bīsuto",
+ "old": "Beastan",
+ "first_game": "DQ4",
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

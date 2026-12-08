@@ -1,0 +1,62 @@
+{
+ "name": "Wayward armour",
+ "source": "https://dragon-quest.org/w/index.php?title=Wayward_armour",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Wayward Armour",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1b/Samyo.gif"
+   ],
+   "hp": 128,
+   "mp": 0,
+   "exp": 115,
+   "gold": 50,
+   "attack": 95,
+   "defense": 62,
+   "agility": 81,
+   "tameRate": "NA",
+   "bestiaryNumber": 76,
+   "spells": "None",
+   "skills": "Body Slam",
+   "items": "Scale shield 1/256",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "50%",
+   "poison-resist": "100%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "さまようへいたい",
+ "romanji": "samayou heitai",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/37/DQVI_DS_Wayward_Armour.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

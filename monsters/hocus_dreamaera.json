@@ -1,0 +1,56 @@
+{
+ "name": "Hocus dreamaera",
+ "source": "https://dragon-quest.org/w/index.php?title=Hocus_dreamaera",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Hocus dreamaera",
+   "hp": 144,
+   "mp": 50,
+   "exp": 152,
+   "gold": 51,
+   "attack": 123,
+   "defense": 80,
+   "agility": 97,
+   "tameRate": "NA",
+   "bestiaryNumber": 99,
+   "spells": "Heal; Midheal; Sizzle; Snooze",
+   "skills": "None",
+   "items": "Chimaera wing 1/32",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "15%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "50%",
+   "sap-resist": "15%",
+   "poison-resist": "15%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "メイジキメイラ",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

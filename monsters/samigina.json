@@ -1,0 +1,72 @@
+{
+ "name": "Samigina",
+ "source": "https://dragon-quest.org/w/index.php?title=Samigina",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Samigina",
+   "bestiaryNumber": 104,
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/70/Messala.gif",
+    "https://dragon-quest.org/w/images/7/7c/Samigina_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/c/c4/Samigina.png"
+   ],
+   "hp": 99,
+   "mp": 9,
+   "attack": 107,
+   "defense": 67,
+   "agility": 70,
+   "exp": 155,
+   "gold": 50,
+   "tameRate": "1/32",
+   "spells": "Fizzle",
+   "skills": "Spooky Aura",
+   "item": "Prayer ring 1/64",
+   "locations": "Gotha Path; Gotha area; Riteof Passage; Knightmare Towers",
+   "evasion": "1/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "67%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "67%",
+   "zap-resist": "20%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "20%",
+   "drain-resist": "67%",
+   "sap-resist": "20%",
+   "poison-resist": "67%",
+   "stun-resist": "100%"
+  }
+ ],
+ "kanji": "メッサーラ",
+ "romanji": "messāra (Messala)",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a7/DQV_Samigina.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Goetic demons"
+ ]
+}

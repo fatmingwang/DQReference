@@ -1,0 +1,64 @@
+{
+ "name": "Animated armour",
+ "source": "https://dragon-quest.org/w/index.php?title=Animated_armour",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Animated Armour",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/94/Garahei.gif"
+   ],
+   "hp": 80,
+   "mp": 0,
+   "exp": 93,
+   "gold": 33,
+   "attack": 80,
+   "defense": 31,
+   "agility": 35,
+   "tameRate": "NA",
+   "bestiaryNumber": 56,
+   "spells": "None",
+   "skills": "Mercurial Thrust",
+   "locations": "Howcastle area",
+   "items": "Holy water 1/128",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "80%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "50%",
+   "poison-resist": "15%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ぬけがらへい",
+ "romanji": "Nuke-garaei",
+ "old": "Garahei",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/21/DQVIDS_Animated_armour_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

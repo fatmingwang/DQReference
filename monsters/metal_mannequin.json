@@ -1,0 +1,60 @@
+{
+ "name": "Metal mannequin",
+ "source": "https://dragon-quest.org/w/index.php?title=Metal_mannequin",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "name": "Metal mannequin",
+   "kanji": "メタルパペット",
+   "romanji": "Metarupapetto",
+   "hp": 12,
+   "mp": 20,
+   "exp": 17500,
+   "gold": 80,
+   "attack": 110,
+   "defense": 999,
+   "agility": 255,
+   "tameRate": "1/64",
+   "bestiaryNumber": "S59",
+   "spells": "Crackle",
+   "skills": "Flee; Tap Dance",
+   "locations": "Treasure Hunt",
+   "items": "Dancer's mail 1/256",
+   "evasion": "2/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "bang-resist": "100%",
+   "crack-resist": "100%",
+   "woosh-resist": "100%",
+   "zap-resist": "100%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "100%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "100%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "100%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "メタルパペット",
+ "romanji": "Metarupapetto",
+ "first_game": "Dragon Quest VII",
+ "art": [
+  "https://dragon-quest.org/w/images/1/12/DQVII_Metal_Mannequin.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII 3DS"
+ ],
+ "categories": []
+}

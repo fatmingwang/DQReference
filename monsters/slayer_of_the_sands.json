@@ -1,0 +1,75 @@
+{
+ "name": "Slayer of the Sands",
+ "source": "https://dragon-quest.org/w/index.php?title=Slayer_of_the_Sands",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "variant": "Dragon Quest XI",
+   "name": "Slayer of the Sands",
+   "kanji": "デスコピオン",
+   "romanji": "Desukopion",
+   "bestiaryNumber": "#61",
+   "family": "Nature",
+   "description": "The citizens of Gallopolis have lived in fear of this giant scorpion for centuries, and its unquenchable appetite for carnage has earned it a truly intimidating nickname: the Slayer of the Sands.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/17/Slayer_of_the_Sands_XI_sprite.png"
+   ],
+   "hp": 712,
+   "mp": 180,
+   "attack": 55,
+   "defense": 60,
+   "agility": 40,
+   "exp": 1440,
+   "gold": 1000,
+   "spells": "Kasap",
+   "skills": "Acts twice on even-numbered turns; Deflects attacks; Desperate attack; Becomes Pepped up; Slashes with its claws (six random attacks on party members at 50% damage each); Strange pattern on its back begins to glow (confuses one or two party members); Spews forth a cloud of dust (earth damage and chance to dazzle entire party)",
+   "items": "N/a",
+   "locations": "Gallopolis Region (first act)",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "rock-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "-125%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "75%",
+   "fuddle-resist": "75%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "50%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "25%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "デスコピオン",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/30/DQXI_Slayer_of_the_Sands.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest XI",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

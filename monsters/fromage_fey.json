@@ -1,0 +1,62 @@
+{
+ "name": "Fromage fey",
+ "source": "https://dragon-quest.org/w/index.php?title=Fromage_fey",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Fromage fey",
+   "kanji": "ケミカルゼリー",
+   "romanji": "Kemikaruzari",
+   "hp": 1370,
+   "mp": 530,
+   "attack": 530,
+   "defense": 350,
+   "wisdom": 580,
+   "agility": 450,
+   "bestiary": "#307",
+   "rank": "E",
+   "in-game-description": "These highly-processed poltergeists are full of dubious additives. They are highly sought after by adventurers for their combustible carcasses, which are perfect for lighting a campfire",
+   "talents": "Mad Scientist (lv. 1)",
+   "traits": "Infected Skin (lv. 1); Slimesbane (lv. 20); Ultra Crafty Zammer (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Zammeister (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "Circle of Fortitude - Upper Echelon ()",
+   "items": "Antidotal herb (Common); Seed of skill (Rare)",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "25%",
+   "wind-resist": "-25%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "25%",
+   "confusion-resist": "50%",
+   "sleep-resist": "-25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "50%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ケミカルゼリー",
+ "romanji": "Kemikaruzari",
+ "old": "None",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/c/cc/Fromage_fey_rtwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Rivals",
+  "Dragon Quest X",
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

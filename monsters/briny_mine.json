@@ -1,0 +1,66 @@
+{
+ "name": "Briny mine",
+ "source": "https://dragon-quest.org/w/index.php?title=Briny_mine",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Briny mine",
+   "kanji": "デビルアンカー",
+   "romanji": "Debiru ankā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/93/Evlanchor.gif.png"
+   ],
+   "hp": 90,
+   "mp": 10,
+   "exp": "77 (PS1); 116 (3DS)",
+   "gold": "61 (PS1); 92 (3DS)",
+   "attack": 85,
+   "defense": 95,
+   "agility": 71,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#267",
+   "spells": "Crackle",
+   "skills": "Desperate attack; Self-destruct (18~27 damage to party)",
+   "locations": "Sunken Citadel; Coral Cave",
+   "items": "Seed of wisdom 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "60%",
+   "woosh-resist": "60%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "50%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "50%",
+   "cool-breath-resist": "50%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "90%",
+   "army-resist": "50%"
+  }
+ ],
+ "kanji": "デビルアンカー",
+ "romanji": "Debiru ankā",
+ "old": "EvlAnchor",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/DQVII_Briny_Mine.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon"
+ ],
+ "categories": []
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Dying fire",
+ "source": "https://dragon-quest.org/w/index.php?title=Dying_fire",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest III HD-2D Remake",
+   "template": "DQ3HD2DEnemy",
+   "name": "Dying fire",
+   "kanji": "よみのばんにん",
+   "romanji": "Yaminobannin",
+   "bestiaryNumber": "#150",
+   "family": "None",
+   "description": "The maniacal monsters that caused the catastrophe in Theddon. Unsatisfied with killing alone, they torment the souls of the dead with soft whispers of hopelessness and dread",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a4/Dying_fire_DQ_III_HD_sprite.png"
+   ],
+   "hp": 559,
+   "mp": 180,
+   "exp": 1990,
+   "gold": 145,
+   "attack": 125,
+   "defense": 176,
+   "agility": 79,
+   "spells": "Swoosh; Whack",
+   "skills": "Call Companions (Dying Fire); Sleep Attack; Wind Sickles",
+   "item": "Recovery ring 1/64",
+   "locations": "Theddon, at night",
+   "evasion": "0/64",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "strike-resist": "25%",
+   "lightning-resist": "-150%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "100%",
+   "snooze-resist": "100%",
+   "stumble-resist": "100%",
+   "stun-resist": "100%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "よみのばんにん",
+ "romanji": "Yaminobannin",
+ "old": "None",
+ "first_game": "DQ3HD",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/69/Dying_fire_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest III HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest III HD-2D Remake bosses"
+ ]
+}

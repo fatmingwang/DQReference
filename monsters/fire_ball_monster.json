@@ -1,0 +1,80 @@
+{
+ "name": "Fire ball (monster)",
+ "source": "https://dragon-quest.org/w/index.php?title=Fire_ball_%28monster%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Fire ball",
+   "kanji": "ファイアボール",
+   "romanji": "Faiabōru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/63/DQT_Fire_ball.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 993,
+   "mp": 335,
+   "move": "2-3",
+   "attack": 248,
+   "defense": 313,
+   "agility": 377,
+   "wisdom": 127,
+   "weight": 25,
+   "bskill1": "Burning Breath",
+   "bskill2": "Nimble Motion*",
+   "bskill3": "Pulsating Pyre*",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Woosh Res +25 / Stats Up",
+   "askill3": "Pulsating Pyre Potency +5% / Stats Up",
+   "askill4": "Zap Res +25 / Stats Up",
+   "askill5": "Pulsating Pyre Potency +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "Max HP +15",
+   "bperk2": "Pulsating Pyre Potency +2%",
+   "bperk3": "N/a",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Half Res",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "ファイアボール",
+ "romanji": "Faiabōru",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/79/DQX_Fireball.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Rarefied monsters"
+ ]
+}

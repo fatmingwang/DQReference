@@ -1,0 +1,112 @@
+{
+ "name": "Mawkeeper",
+ "source": "https://dragon-quest.org/w/index.php?title=Mawkeeper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "variant": "Imp-type",
+   "name": "Mawkeeper (Imp-type)",
+   "listNumber": 110,
+   "fieldNotes": "Monsters charged with protecting the portals from which fiends pour forth seemingly without cease. Mawkeepers come in several shapes and sizes. A stronger keeper means meaner MFamiliess!",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d3/Mawkeeper_minidemon_DQH_series.png"
+   ],
+   "exp": 35,
+   "gold": "25g",
+   "item": "Gold nuglet",
+   "locations": "Big-Eye Boulevard (Showdown: Blue Behemoth), Corpse Copse (Grudge Match: Unholy Horde)"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "variant": "Restless armour-type",
+   "name": "Mawkeeper (Restless armour-type)",
+   "listNumber": 111,
+   "fieldNotes": "Monsters charged with protecting the portals from which fiends pour forth seemingly without cease. Mawkeepers come in several shapes and sizes. A stronger keeper means meaner MFamiliess!",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/56/Mawkeeper_restless_armour_DQH_series.png"
+   ],
+   "exp": 60,
+   "gold": "40g",
+   "item": "Gold nuglet",
+   "locations": "Statuary Hall (Showdown: Sinister Statue), Statuary Hall (Grudge Match: Sinister Statue), The Altered Altar (Grudge Match: Bearded Beast), The Lion's Den (Showdown: Feral Feline)"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "variant": "Hawk man-type",
+   "name": "Mawkeeper (Hawk man-type)",
+   "listNumber": 112,
+   "fieldNotes": "Monsters charged with protecting the portals from which fiends pour forth seemingly without cease. Mawkeepers come in several shapes and sizes. A stronger keeper means meaner MFamiliess!",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a5/Mawkeeper_hawk_man_DQH_series.png"
+   ],
+   "exp": 75,
+   "gold": "55g",
+   "item": "Silver nugget",
+   "locations": "Fjord of Fury (Lair of the Brobdingnagian Beast), The Altered Altar (Grudge Match: Bearded Beast)"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "variant": "Silvapithecus-type",
+   "name": "Mawkeeper (Silvapithecus-type)",
+   "kanji": "魔扉の番人(シルバーデビル型)",
+   "romanji": "Matobira no bannin (Shirubādebiru-gata)",
+   "listNumber": "#113",
+   "fieldNotes": "Monsters charged with protecting the portals from which fiends pour forth seemingly without cease. Mawkeepers come in several shapes and sizes. A stronger keeper means meaner MFamiliess!",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ed/Mawkeeper_silvapithecus_DQH_series.png"
+   ],
+   "exp": 90,
+   "gold": "70g",
+   "item": "Gold nugget",
+   "locations": "The Altered Altar (Grudge Match: Bearded Beast)"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "variant": "Archdemon-type",
+   "name": "Mawkeeper (Archdemon-type)",
+   "listNumber": 114,
+   "fieldNotes": "Monsters charged with protecting the portals from which fiends pour forth seemingly without cease. Mawkeepers come in several shapes and sizes. A stronger keeper means meaner MFamiliess!",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8c/Mawkeeper_archdemon_DQH_series.png"
+   ],
+   "exp": 100,
+   "gold": "85g",
+   "item": "Silver bar",
+   "locations": "Cyclops City (Showdown: Terracotta Titan)"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "variant": "Moosifer-type",
+   "name": "Mawkeeper (Moosifer-type)",
+   "listNumber": 115,
+   "fieldNotes": "Monsters charged with protecting the portals from which fiends pour forth seemingly without cease. Mawkeepers come in several shapes and sizes. A stronger keeper means meaner MFamiliess!",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/ba/Mawkeeper_moosifer_DQH_series.png"
+   ],
+   "exp": 115,
+   "gold": "100g",
+   "item": "Gold bar",
+   "locations": "Big-Eye Boulevard (Grudge Match: Blue Behemoth), Guardian's Grove (Friends of the Forest), Protector's Pathway (Saviours of the Shrine), Sentinel's Square (Defenders of the Desert), The Lion's Den (Grudge Match: Feral Feline), Warden's Wood (Heroes of the Hideaway)"
+  }
+ ],
+ "kanji": "魔扉の番人",
+ "romanji": "Matobira no bannin",
+ "old": "n/a",
+ "first_game": "Dragon Quest Heroes",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d3/Mawkeeper_minidemon_DQH_series.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes",
+  "Dragon Quest Heroes II",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": []
+}

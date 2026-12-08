@@ -1,0 +1,58 @@
+{
+ "name": "Jester slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Jester_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Jester slime",
+   "kanji": "スライムジョーカー",
+   "romanji": "Suraimu jyoka",
+   "hp": 1300,
+   "mp": 660,
+   "attack": 400,
+   "defense": 410,
+   "wisdom": 690,
+   "agility": 570,
+   "bestiary": "#042",
+   "rank": "C",
+   "in-game-description": "These tricksters of the slime world tend to be fickle fibbers of low moral fibre. Skilled at conjuring illusions, they tend to lead travellers astray",
+   "talents": "Vaudevillan",
+   "traits": "Major Downer, Ultra Crafty Debilitator, Naked Ambition",
+   "ltraits": "Tactical Genius, Wizardly Wind, Critical Mastermind",
+   "habitat": "Unavailable in the wild",
+   "items": "N/A",
+   "synthesis": "Any C rank slime X C rank undead",
+   "fire-resist": "0%",
+   "water-resist": "25%",
+   "wind-resist": "50%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "50%",
+   "stun-resist": "25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "スライムジョーカー",
+ "romanji": "Suraimu jyoka",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

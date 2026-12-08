@@ -1,0 +1,65 @@
+{
+ "name": "Mother ocker",
+ "source": "https://dragon-quest.org/w/index.php?title=Mother_ocker",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Mother ocker",
+   "bestiaryNumber": 189,
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/75/DQV_SNES_Mother_Ocker_Sprite.png",
+    "https://dragon-quest.org/w/images/8/8e/Motherocker_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/f/fc/Motherocker_DQV_DS.png"
+   ],
+   "hp": 100,
+   "mp": 0,
+   "attack": 84,
+   "defense": 40,
+   "agility": 62,
+   "exp": 125,
+   "gold": 53,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Call for backup. (Cureslime); Sandstorm",
+   "item": "Monster munchies 1/32",
+   "locations": "Estuary Sanctuary; Ocean",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-magic-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "マザーオクト",
+ "romanji": "Mazaokuto",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/7/75/DQV_SNES_Mother_Ocker_Sprite.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Professional",
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Cephalopods"
+ ]
+}

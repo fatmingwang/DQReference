@@ -1,0 +1,64 @@
+{
+ "name": "Statue of Jessica",
+ "source": "https://dragon-quest.org/w/index.php?title=Statue_of_Jessica",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Statue of Jessica",
+   "kanji": "ゼシカ像",
+   "romanji": "Zetsuka no Zo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/14/HQDQ8-282.png"
+   ],
+   "hp": 385,
+   "mp": 100,
+   "exp": 460,
+   "gold": 0,
+   "attack": 163,
+   "defense": 179,
+   "agility": 130,
+   "bestiaryNumber": 282,
+   "family": "Material",
+   "description": "A perfect likeness of Jessica Albert, created by the evil powers deep within the Black Citadel. Not nearly as squeezable as the real thing.",
+   "spells": "Kacrackle; Kafrizzle; Kasizzle",
+   "skills": "Laugh confidently (wastes turn)",
+   "locations": "Black Citadel",
+   "items": "None",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "100%",
+   "drain-resist": "100%",
+   "remake-changes": "HP increased to 578"
+  }
+ ],
+ "kanji": "ゼシカ像",
+ "romanji": "Zetsuka no Zo",
+ "first_game": "Dragon Quest VIII",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses"
+ ]
+}

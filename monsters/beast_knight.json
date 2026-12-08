@@ -1,0 +1,67 @@
+{
+ "name": "Beast knight",
+ "source": "https://dragon-quest.org/w/index.php?title=Beast_knight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "BeastNite",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0f/Beastnite_DQM2_GBC.png"
+   ],
+   "level": 40,
+   "hp": "6/10",
+   "mp": "3/10",
+   "attack": "6/10",
+   "defense": "5/10",
+   "wisdom": "3/10",
+   "agility": "4/10",
+   "family": "Beast",
+   "abilities": "GigaSlash, RainSlash, Sleep",
+   "habitat": "Ice World (Cobi's Journey)",
+   "breeding": "Beast family x EvilArmor; CatMage x Devil family; MadGopher x Dumbira",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "None",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Weak",
+   "rock-resist": "Strong",
+   "zap-resist": "None",
+   "water-resist": "None",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "None",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "None",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "None",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "獣の騎士",
+ "romanji": "Kemono no kishi",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/aa/DQM2-3D_Beast_Knight_Artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

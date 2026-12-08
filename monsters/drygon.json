@@ -1,0 +1,64 @@
+{
+ "name": "Drygon",
+ "source": "https://dragon-quest.org/w/index.php?title=Drygon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Drygon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1e/Drygon.png"
+   ],
+   "level": 35,
+   "hp": "6/10",
+   "mp": "2/10",
+   "attack": "4/10",
+   "defense": "4/10",
+   "wisdom": "3/10",
+   "agility": "4/10",
+   "family": "Dragon",
+   "in-game-description": "Agile and equipped with sharp claws.",
+   "abilities": "Sap, War Cry, Ramming",
+   "breeding": "Dragon family x Water family",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "None",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "None",
+   "snooze-resist": "None",
+   "dazzle-resist": "None",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "None",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "None",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "ドライゴン",
+ "romanji": "Drygon",
+ "old": "Drygon",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragons"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "Enemy anemone",
+ "source": "https://dragon-quest.org/w/index.php?title=Enemy_anemone",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Enemy anemone",
+   "kanji": "キバギンチャク",
+   "romanji": "Kibaginchyaku",
+   "bestiaryNumber": "#215",
+   "family": "Aquatic",
+   "description": "Strange sea creatures with enormous eyeballs at their centre. The tips of their tentacles are as sharp as razors, and they fling them through foes with unbridled ferocity",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/25/Enemy_anemone_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 181,
+   "mp": 10,
+   "exp": 643,
+   "gold": 17,
+   "attack": 150,
+   "defense": 287,
+   "agility": 88,
+   "spells": "Oomph; Whack",
+   "skills": "Weird Dance",
+   "item": "Copper sword (1/256)",
+   "steal": "Dieamend (1/32)",
+   "locations": "Shallow water; Sunken Ship",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "-125%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-150%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "キバギンチャク",
+ "romanji": "Kibaginchyaku",
+ "first_game": "DQ2HD",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0e/Enemy_anemone_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": []
+}

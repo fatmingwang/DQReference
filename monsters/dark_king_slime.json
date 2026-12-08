@@ -1,0 +1,64 @@
+{
+ "name": "Dark king slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_king_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "hp": 1270,
+   "mp": 460,
+   "attack": 560,
+   "defense": 430,
+   "wisdom": 750,
+   "agility": 530,
+   "bestiary": "#035",
+   "rank": "D",
+   "in-game-description": "Despite having wings, these sovereigns slimes are sadly ground-bound. They secretly seethe at the sky-soaring show-off antics of the dark slimes who serve them",
+   "talents": "Evil Genius",
+   "traits": "Zammeister, Ultra Crafty Debilitator, Ultra Crafty Dazzler",
+   "ltraits": "Tactical Genius, Ultra Crafty Zammer, Insult to Injury",
+   "habitat": "Unavailable in the wild",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "-25%",
+   "dark-resist": "75%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "100%",
+   "stun-resist": "0%",
+   "poison-resist": "50%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ダークキング",
+ "romanji": "dāku kingu",
+ "first_game": "Dragon Quest Monsters: Caravan Heart",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/2d/DQMCH_Dark_King_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

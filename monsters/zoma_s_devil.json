@@ -1,0 +1,28 @@
+{
+ "name": "Zoma's devil",
+ "source": "https://dragon-quest.org/w/index.php?title=Zoma%27s_devil",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "DQMJ2P",
+   "template": "Enemy",
+   "name": "Zoma's devil",
+   "console": "DS",
+   "hp": 720,
+   "mp": 420,
+   "bestiaryNumber": 317
+  }
+ ],
+ "kanji": "ゾーマズ・デビル",
+ "first_game": "Dragon Quest Monsters 1·2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8c/DQM1_and_2_Zomas_Devil.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": []
+}

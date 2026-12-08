@@ -1,0 +1,39 @@
+{
+ "name": "Dark Servant in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_Servant_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Dark Servant in Memoriam",
+   "kanji": "追憶の使い",
+   "romanji": "Tsuioku no tsukai",
+   "hp": 8640,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 769,
+   "defense": 277,
+   "agility": 256,
+   "bestiaryNumber": 323,
+   "family": "Special (Q family)",
+   "spells": "Kacrackle; Kasnooze",
+   "skills": "Acts thrice per turn.; Desperate attack; Slashes viciously. (125% damage); Scorch; C-c-cold Breath",
+   "locations": "Memories Lane",
+   "items": "Seed of strength"
+  }
+ ],
+ "kanji": "追憶の使い",
+ "romanji": "Tsuioku no tsukai",
+ "old": "None",
+ "first_game": "DQ8 (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "???",
+  "Dragon Quest VIII bosses"
+ ]
+}

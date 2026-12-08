@@ -1,0 +1,35 @@
+{
+ "name": "Hammer horror",
+ "source": "https://dragon-quest.org/w/index.php?title=Hammer_horror",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Hammer horror",
+   "console": "DS",
+   "hp": 874,
+   "mp": 54,
+   "attack": 586,
+   "defense": 586,
+   "agility": 375,
+   "experience": 6400,
+   "gold": 145,
+   "droppedItem": "Heavy handwear (common, 1/32); Cobra claws (rare, 1/128)",
+   "skills": "Thin Air; Dark Breath",
+   "family": "Aquatic",
+   "bestiaryNumber": 253,
+   "description": "They whip up a storm with Thin Air, and engulf all in evil with their dark breath. Embrace the light to end their existence.; ; They loathe the light, and long to lord it over a world wrapped in the dank darkness of the ocean depths.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ダークマリーン",
+ "romanji": "Dark Marine",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

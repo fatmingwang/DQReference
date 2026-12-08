@@ -1,0 +1,69 @@
+{
+ "name": "Orglob",
+ "source": "https://dragon-quest.org/w/index.php?title=Orglob",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Orglob",
+   "kanji": "ブロブロス",
+   "romanji": "Buroburosu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/ba/Bulbose_DQVII_PSX.png"
+   ],
+   "hp": 500,
+   "mp": 50,
+   "exp": 0,
+   "gold": 0,
+   "attack": 160,
+   "defense": 100,
+   "agility": 120,
+   "tameRate": "N/a",
+   "bestiaryNumber": "Unnumbered boss",
+   "spells": "Buff; Kasap",
+   "skills": "Tongue Lashing",
+   "locations": "Summoned by Orgodemir",
+   "items": "None",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "90%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "15%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "100%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "15%",
+   "strike-resist": "50%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ブロブロス",
+ "romanji": "Buroburosu",
+ "old": "Bulbose (DQ VII PS1)",
+ "first_game": "Dragon Quest VII",
+ "caption": "Stars model",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d5/DQotS_Orglob.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest VII bosses",
+  "Zombie family"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Rotwyrm",
+ "source": "https://dragon-quest.org/w/index.php?title=Rotwyrm",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Rotwyrm",
+   "kanji": "くさったまじゅう",
+   "romanji": "Kusatta majū",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/79/Putrbeast.gif"
+   ],
+   "hp": 650,
+   "mp": 0,
+   "exp": "420 (PS1); 630 (3DS)",
+   "gold": "50 (PS1); 75 (3DS)",
+   "attack": 260,
+   "defense": 30,
+   "agility": 45,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#244",
+   "spells": "None",
+   "skills": "Inferno; Scorch",
+   "locations": "Cave to Another World",
+   "items": "Meaty treat 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "100%",
+   "zap-resist": "60%",
+   "whack-resist": "100%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "90%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "くさったまじゅう",
+ "romanji": "Kusatta majū",
+ "old": "PutrBeast",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a8/Rotwyrm.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest VII",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragons",
+  "Zombie family"
+ ]
+}

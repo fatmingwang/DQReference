@@ -1,0 +1,63 @@
+{
+ "name": "Hex hellmet",
+ "source": "https://dragon-quest.org/w/index.php?title=Hex_hellmet",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Hex hellmet",
+   "bestiaryNumber": 108,
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2d/Hexhellmet_DQV_SNES.gif",
+    "https://dragon-quest.org/w/images/0/07/Hexhellmet_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/b/b4/Hex_hellmet.png"
+   ],
+   "hp": 70,
+   "mp": 0,
+   "attack": 90,
+   "defense": 90,
+   "agility": 72,
+   "exp": 210,
+   "gold": 40,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Curses character.",
+   "item": "Iron helmet 1/32",
+   "locations": "Gotha area; Riteof Passage; Knightmare Towers",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "67%",
+   "crack-resist": "100%",
+   "cool-breath-resist": "100%",
+   "woosh-resist": "67%",
+   "zap-resist": "20%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "のろいのマスク",
+ "old": "None",
+ "first_game": "DQ5",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/41/Hex_Hellmet_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

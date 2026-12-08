@@ -1,0 +1,42 @@
+{
+ "name": "Bloody manguini",
+ "source": "https://dragon-quest.org/w/index.php?title=Bloody_manguini",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Main series",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/10/Bloodymanguini_DQIX_DS.png"
+   ],
+   "name": "bloody manguini",
+   "console": "DS",
+   "hp": 154,
+   "mp": 16,
+   "attack": 133,
+   "defense": 148,
+   "agility": 139,
+   "experience": 1000,
+   "gold": 148,
+   "droppedItem": "Wing of bat (common, 1/8); Terrible tattoo (rare, 1/16)",
+   "skills": "Fuddle Dance",
+   "family": "Demon",
+   "bestiaryNumber": 145,
+   "description": "Freaky beasts who drain adventurers of their blood and MP, and sometimes flip them out with Fuddle Dance.; ; When a pink sanguini goes to bed with a belly full of lovely blood, this is the fab form it will have taken when it wakes.",
+   "locations": "Western Wormwood; Wormwood Canyon; The Bowhole; Grotto"
+  }
+ ],
+ "kanji": "ブラッドアーゴン",
+ "romanji": "buraddo āgon",
+ "first_game": "Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4e/DQIX_Bloody_Manguini.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

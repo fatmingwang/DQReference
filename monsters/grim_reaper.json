@@ -1,0 +1,35 @@
+{
+ "name": "Grim reaper",
+ "source": "https://dragon-quest.org/w/index.php?title=Grim_reaper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Grim reaper",
+   "console": "DS",
+   "hp": 596,
+   "mp": 60,
+   "attack": 476,
+   "defense": 448,
+   "agility": 383,
+   "experience": 5000,
+   "gold": 165,
+   "droppedItem": "Minister's mittens (common, 1/64); Blessed boots (rare, 1/128)",
+   "spells": "Deceleratle; Kasap",
+   "family": "Material",
+   "bestiaryNumber": 231,
+   "description": "They render victims helpless with Deceleratle and Kasap, then swoop in to swipe their souls with their savage scythes.; Took on their innocent, doll-like shape to lull travellers into a false sense of security. Their true form is utterly hideous.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "メフィストフェレス",
+ "romanji": "Mephistopheles",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

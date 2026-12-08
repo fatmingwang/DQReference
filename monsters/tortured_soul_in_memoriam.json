@@ -1,0 +1,40 @@
+{
+ "name": "Tortured Soul in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Tortured_Soul_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Tortured Soul in Memoriam",
+   "kanji": "追憶の亡霊",
+   "romanji": "Tsuioku no bōrei",
+   "hp": 4850,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 430,
+   "defense": 135,
+   "agility": 156,
+   "bestiaryNumber": 311,
+   "family": "Special (Undead)",
+   "description": "Part of the second challenge that awaits down Memories Lane. Largely a healer for his cronies, for which he may employ Kazing, he may also injure the entire Party 8 with a single strike.",
+   "spells": "Kasizzle; Buff; Oomph; Kazing; Multiheal",
+   "skills": "Acts twice per turn.; Desperate attack; Call for backup. (Skeleton in Memoriam and Walking Corpse in Memoriam)",
+   "locations": "Memories Lane",
+   "items": "Seed of wisdom"
+  }
+ ],
+ "kanji": "追憶の亡霊",
+ "romanji": "Tsuioku no bōrei",
+ "old": "None",
+ "first_game": "DQ8 (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Undead"
+ ]
+}

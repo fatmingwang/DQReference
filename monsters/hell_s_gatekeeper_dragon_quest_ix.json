@@ -1,0 +1,43 @@
+{
+ "name": "Hell's gatekeeper (Dragon Quest IX)",
+ "source": "https://dragon-quest.org/w/index.php?title=Hell%27s_gatekeeper_%28Dragon_Quest_IX%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1b/DQIX_HellsGatekeeper.png"
+   ],
+   "name": "Hell's gatekeeper",
+   "console": "DS",
+   "kanji": "ヘルガーディアン",
+   "romanji": "Herugādian",
+   "hp": 996,
+   "mp": 26,
+   "attack": 535,
+   "defense": 645,
+   "agility": 115,
+   "experience": 6200,
+   "gold": 95,
+   "droppedItem": "Hades' helm E 1/64; Hela's hammer 1/128",
+   "skills": "Blocks with its shield; Desperate attack; Forbearance",
+   "spells": "None",
+   "family": "Beast",
+   "bestiaryNumber": "#243",
+   "description": "These big-boned fellows are no fans of magic, and prefer to protect their pals while waiting for a critical to come good.; ; Statues possessed by ruinous spirits, they blindly obey their master's orders, and stamp out all who stand against them.",
+   "locations": "Grotto (volcano)"
+  }
+ ],
+ "kanji": "ヘルガーディアン",
+ "romanji": "Herugādian",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ed/DQIX_Hells_gatekeeper.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": []
+}

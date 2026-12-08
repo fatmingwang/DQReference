@@ -1,0 +1,33 @@
+{
+ "name": "Magarugi",
+ "source": "https://dragon-quest.org/w/index.php?title=Magarugi",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Magarugi",
+   "console": "DS",
+   "hp": 2000,
+   "mp": 900,
+   "bestiaryNumber": 407
+  }
+ ],
+ "kanji": "マガルギ",
+ "romanji": "Magarugi",
+ "first_game": "Dragon Quest Monsters: Caravan Heart",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/ce/DQMJ2_Pro_Magarugi.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

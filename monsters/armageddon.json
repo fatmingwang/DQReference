@@ -1,0 +1,61 @@
+{
+ "name": "Armageddon",
+ "source": "https://dragon-quest.org/w/index.php?title=Armageddon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ1HD2DEnemy",
+   "name": "Armageddon",
+   "kanji": "エクソダス",
+   "romanji": "Ekusodasu",
+   "bestiaryNumber": "#114",
+   "family": "Undead",
+   "description": "Set out to send the faeries fleeing from the Shrine of the Spirit single-handedly. Generally seen to be a solo operator, not least because when it's in full flow, friend and foe alike are in danger",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/97/Armageddon_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 2556,
+   "mp": 280,
+   "exp": 22060,
+   "gold": 6680,
+   "attack": 277,
+   "defense": 252,
+   "agility": 188,
+   "spells": "N/A",
+   "skills": "Cop Out; Falcon Slash; Fog of War; Helm Splitter; Paralysis Attack; Sword Dance",
+   "item": "Mark of Erdrick",
+   "locations": "Shrine of the Spirit",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "25%",
+   "ice-resist": "75%",
+   "wind-resist": "25%",
+   "strike-resist": "0%",
+   "lightning-resist": "25%",
+   "whack-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "エクソダス",
+ "romanji": "Ekusodasu",
+ "old": "None",
+ "first_game": "DQ1HD",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b8/Armageddon_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest I HD-2D Remake"
+ ],
+ "categories": [
+  "Christian mythology",
+  "Dragon Quest I HD-2D Remake bosses"
+ ]
+}

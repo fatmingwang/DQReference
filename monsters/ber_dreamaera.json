@@ -1,0 +1,67 @@
+{
+ "name": "Über dreamaera",
+ "source": "https://dragon-quest.org/w/index.php?title=%C3%9Cber_dreamaera",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Über dreamaera",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/94/Ultrawyvern.gif"
+   ],
+   "hp": 160,
+   "mp": 14,
+   "exp": 500,
+   "gold": 117,
+   "attack": 185,
+   "defense": 128,
+   "agility": 120,
+   "bestiaryNumber": 145,
+   "spells": "Fullheal; Midheal",
+   "skills": "Inferno",
+   "locations": "Dread Realm; Mortamor's Dreadlair; Fungeon",
+   "items": "Chimaera wing 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "15%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "ウルトラキメイラ",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b3/DQVI_%C3%9Cber_Dreamaera.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest VI",
+  "Dragon Quest: Monster Battle Road II",
+  "Dragon Quest: Monster Battle Road II Legend",
+  "Dragon Quest: Monster Battle Road Victory"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "name": "Blazing wingwyrm",
+ "source": "https://dragon-quest.org/w/index.php?title=Blazing_wingwyrm",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Blazing wingwyrm",
+   "kanji": "ウィングドラゴン",
+   "romanji": "Uingudoragon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9a/Wingdraco.gif"
+   ],
+   "hp": 315,
+   "mp": 20,
+   "exp": "158 (PS1); 237 (3DS)",
+   "gold": "98 (PS1); 147 (3DS)",
+   "attack": 135,
+   "defense": 84,
+   "agility": 77,
+   "tameRate": "1/128",
+   "bestiaryNumber": "#161",
+   "spells": "Bound",
+   "skills": "Flame Breath",
+   "locations": "Burnmont B1-5F",
+   "items": "Dragontail whip 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "90%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "50%",
+   "drain-resist": "50%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "15%",
+   "strike-resist": "15%",
+   "burning-breath-resist": "90%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ウィングドラゴン",
+ "romanji": "Uingudoragon",
+ "old": "WingDraco",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/ab/Blazing_Wingwyrm.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

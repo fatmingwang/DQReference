@@ -1,0 +1,66 @@
+{
+ "name": "Onion slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Onion_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Onion slime",
+   "kanji": "たまねぎスライム",
+   "romanji": "Tamanegi suraimu",
+   "family": "Slime family",
+   "hp": 1390,
+   "mp": 430,
+   "attack": 510,
+   "defense": 530,
+   "wisdom": 220,
+   "agility": 570,
+   "bestiary": 17,
+   "rank": "F",
+   "in-game-description": "Slimes which overindulged on onions until they took on their appearance. They hail from an area famed for its outstanding alliumns and spread throughout the land as the local onion business boomed",
+   "talents": "Nature Child (Guaranteed)",
+   "traits": "Cragmeister (Lv. 1); Ultra Crafty Dazzler (Lv. 20); Rando-Mister (Lv. 40)",
+   "ltraits": "Tactical Genius (Lv. 1); Detox (Lv. 1); Rando-Relief (Lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "This monster does not drop items",
+   "synthesis": "X ; (The parents need to be F rank.); X ; (The nature-family parent needs to be F rank.); X",
+   "fusions": "This monster has no unique combinations",
+   "fire-resist": "0%",
+   "water-resist": "50%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "explosion-resist": "25%",
+   "ice-resist": "0%",
+   "electricity-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "50%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "50%",
+   "stun-resist": "25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "たまねぎ スライム",
+ "romanji": "Tamanegi suraimu",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/4/47/Onion_Slime_Art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Plant monsters",
+  "Slimes"
+ ]
+}

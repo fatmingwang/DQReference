@@ -1,0 +1,39 @@
+{
+ "name": "Boogie manguini",
+ "source": "https://dragon-quest.org/w/index.php?title=Boogie_manguini",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Main series",
+   "name": "Boogie Manguini",
+   "console": "DS",
+   "hp": 488,
+   "mp": 20,
+   "attack": 402,
+   "defense": 478,
+   "agility": 393,
+   "experience": 5230,
+   "gold": 149,
+   "droppedItem": "Wing of bat (common, 1/8); Lunaria (rare, 1/64)",
+   "skills": "Hustle Dance",
+   "family": "Demon",
+   "bestiaryNumber": 249,
+   "description": "Dancing yellow devils who know every step there is -- not just the support steps, but tension-building tactical ones too.; ; The young ones are nicknamed 'yellow-bellies', but they're not too pleased to have this pointed out by their beastly brethren.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "イエローサタン",
+ "romanji": "Yellow Satan",
+ "first_game": "Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/8/84/DQIX_Boogie_Manguini.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "name": "Axassin",
+ "source": "https://dragon-quest.org/w/index.php?title=Axassin",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Axassin",
+   "kanji": "ダークドワーフ",
+   "romanji": "Dākudowāfu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9c/DarkDwarf_DQVII_PSX.png"
+   ],
+   "hp": 42,
+   "mp": 5,
+   "exp": "20 (PS1); 30 (3DS)",
+   "gold": "8 (PS1); 12 (3DS)",
+   "attack": 45,
+   "defense": 32,
+   "agility": 27,
+   "tameRate": "1/16",
+   "bestiaryNumber": "#027",
+   "spells": "Fizzle",
+   "skills": "None",
+   "locations": "Grody Grotto; Roamers region (past); Poolside Cave (past)",
+   "items": "Medicinal herb 1/256",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "90%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "0%",
+   "drain-resist": "15%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "50%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ダークドワーフ",
+ "romanji": "Dākudowāfu",
+ "old": "DarkDwarf (VII PS1)",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5a/DQVII_DarkDwarf.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Zombie family"
+ ]
+}

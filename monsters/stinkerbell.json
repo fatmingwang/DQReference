@@ -1,0 +1,57 @@
+{
+ "name": "Stinkerbell",
+ "source": "https://dragon-quest.org/w/index.php?title=Stinkerbell",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Stinkerbell",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2e/Helzaen.gif"
+   ],
+   "hp": 104,
+   "mp": 16,
+   "exp": 117,
+   "gold": 55,
+   "attack": 85,
+   "defense": 58,
+   "agility": 83,
+   "tameRate": "NA",
+   "bestiaryNumber": 77,
+   "spells": "Sizzle",
+   "skills": "Uses Lightning Staff (20~30 sizz damage)",
+   "items": "Seed of wisdom 1/256",
+   "evasion": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "15%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ヘルゼーエン",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

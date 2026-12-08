@@ -1,0 +1,66 @@
+{
+ "name": "High roller",
+ "source": "https://dragon-quest.org/w/index.php?title=High_roller",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "High roller",
+   "kanji": "ダイス・ド・デビル",
+   "romanji": "Daisu do debiru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/24/HQDQ8-193.gif"
+   ],
+   "hp": 284,
+   "mp": 28,
+   "exp": 245,
+   "gold": 87,
+   "attack": 148,
+   "defense": 118,
+   "agility": 101,
+   "bestiaryNumber": "#193",
+   "family": "Beast",
+   "description": "The number of eyes hidden underneath their masks constantly changes during battle. When they roll a six, expect to see a bomboulder join the fray.",
+   "spells": "Midheal (self only); Kaboom (only when serious)",
+   "skills": "Call for backup (Bomboulder); Desperate attack (only when serious); Becomes serious",
+   "locations": "Godbird's Eyrie; Small Island South of Ascantha (day only); Hill on Argonia's Western Border (day only); High Place on Northwest Isle (day only); Mountain Overlooking Desert (day only); High Place South of Empyrea (day only); Untrodden Groves",
+   "items": "Leather hat 1/32; Prayer ring 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "100%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "15%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ダイス・ド・デビル",
+ "romanji": "Daisu do debiru",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/2d/DQVIII_High_Roller.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

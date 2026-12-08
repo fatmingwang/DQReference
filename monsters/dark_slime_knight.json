@@ -1,0 +1,54 @@
+{
+ "name": "Dark slime knight",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_slime_knight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Dark slime knight",
+   "family": "Slime",
+   "rank": "B",
+   "description": "These slimes have been tainted by the villainous knight who ride them.",
+   "weapons": "Spears, Axes, Claws, Staves",
+   "traits": "Psycho, Zammeister",
+   "resistances": "Zammproof",
+   "skill": "Dark Knight",
+   "location": "Infern Isle (Night)",
+   "breeding chart": "Dark slime x Slime knight, Soulspawn x C Rank or lower Slime Monster."
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Dark slime knight",
+   "family": "Slime",
+   "rank": "B",
+   "size": "S",
+   "weapons": "Axes, Spears, Claws, Staves",
+   "traits": "Psycho, Zammeister",
+   "resistances": "Immune to Zam and Blade Blunter",
+   "skill": "Dark Knight",
+   "location": "Necropolis",
+   "breeding chart": "Rotten egg x Soulspawn; Angel slime x Mimic"
+  }
+ ],
+ "kanji": "ダークナイト",
+ "romanji": "dāku naito (Dark Knight)",
+ "first_game": "Caravan Heart",
+ "caption": "Artwork by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/de/DQMJ2_Dark_Slime_Knight.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

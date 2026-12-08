@@ -1,0 +1,82 @@
+{
+ "name": "Extreme killing machine",
+ "source": "https://dragon-quest.org/w/index.php?title=Extreme_killing_machine",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Extreme Killing Machine",
+   "kanji": "キラーマシン3",
+   "romanji": "Kirā mashin 3",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/eb/DQT_Extreme_Killing_Machine.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 130,
+   "hp": 1133,
+   "mp": 395,
+   "move": "2-3",
+   "attack": 556,
+   "defense": 460,
+   "agility": 473,
+   "wisdom": 117,
+   "weight": 50,
+   "bskill1": "Suction Screw",
+   "bskill2": "Heavy Impact*",
+   "bskill3": "Shining Bolt*",
+   "askill1": "Bang Booster / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Pull Option: When attacked by enemy:; Attacks with Suction Screw if within range to counter ; / Shining Bolt Potency +5% / Stats Up",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Turbo Option: Battle start: Greatly raises AGL for 2 turns / Shining Bolt Potency +5% / Stats Up",
+   "lperk1": "Raises spell resistance of inorganic allies, including itself, by 20% in a 5x5 square around it.",
+   "bperk1": "ATK +15; Max HP +30",
+   "bperk2": "Heavy Slayer: Battle Start: Greatly raises ATK for 2 turns; and reduces damage by 50% up to 1 time for 99 turns",
+   "bperk3": "Shining Bolt Potency +2%",
+   "aperk1": "Bang Booster: Raises Move by 1 and raises Bang-type physical potency by 10%.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Immune",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Half Res",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "キラーマシン３",
+ "romanji": "Kirā mashin 3",
+ "first_game": "Monster Battle Road",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/23/DQM_TW3D_Extreme_Killing_Machine.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest: Monster Battle Road",
+  "Dragon Quest: Monster Battle Road II",
+  "Dragon Quest: Monster Battle Road Victory",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest Tact bosses",
+  "Dragon Quest Tact monsters"
+ ]
+}

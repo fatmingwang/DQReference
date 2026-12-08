@@ -1,0 +1,62 @@
+{
+ "name": "Cauldragon",
+ "source": "https://dragon-quest.org/w/index.php?title=Cauldragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Cauldragon",
+   "kanji": "毒つぼドラゴン",
+   "romanji": "Doku Tsuba Doragon",
+   "hp": 1370,
+   "mp": 340,
+   "attack": 690,
+   "defense": 370,
+   "wisdom": 410,
+   "agility": 460,
+   "bestiary": "#086",
+   "rank": "E",
+   "in-game-description": "Poisonous creatures who have ingested all manner of toxicants to keep predators at bay, their venom varying in effect depending on what they eat. Their diet is so unhealthy that a glass of pure spring water will actually upset their stomachs",
+   "talents": "Stinker (lv. 1); Attack Booster I (lv. 20); Sleep Suppressor (lv. 40)",
+   "traits": "Infected Skin (lv. 1); Sleep Twitch (lv. 20); Poisonous Touch (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); High Heal (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "Circle of caprice - Lower Echelon ()",
+   "items": "Antidotal herb (Common); Seed of life (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "25%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "-25%",
+   "light-resist": "25%",
+   "dark-resist": "50%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "毒つぼドラゴン",
+ "romanji": "Doku Tsuba Doragon",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c2/DQM3_Cauldragon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

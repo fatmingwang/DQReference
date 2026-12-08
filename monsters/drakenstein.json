@@ -1,0 +1,63 @@
+{
+ "name": "Drakenstein",
+ "source": "https://dragon-quest.org/w/index.php?title=Drakenstein",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Drakenstein",
+   "bestiaryNumber": 172,
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7b/Putregon.gif",
+    "https://dragon-quest.org/w/images/c/cf/Drakenstein_DQV_PS2.png"
+   ],
+   "hp": 300,
+   "mp": 33,
+   "attack": 190,
+   "defense": 93,
+   "agility": 65,
+   "exp": 670,
+   "gold": 53,
+   "tameRate": "N/A",
+   "spells": "Kacrackle",
+   "skills": "Chilly Breath",
+   "item": "Poison needle 1/32",
+   "locations": "Mt. Zugzwang ; Estark's Labyrinth",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "100%",
+   "cool-breath-resist": "100%",
+   "woosh-resist": "67%",
+   "zap-resist": "20%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "67%",
+   "drain-resist": "100%",
+   "sap-resist": "67%",
+   "poison-resist": "100%",
+   "stun-resist": "67%"
+  }
+ ],
+ "kanji": "スカルドン",
+ "old": "None",
+ "first_game": "DQ5",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/93/DQIII_Drakenstein.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

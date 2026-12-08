@@ -1,0 +1,64 @@
+{
+ "name": "Conklave",
+ "source": "https://dragon-quest.org/w/index.php?title=Conklave",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Conklave",
+   "family": "Demon",
+   "rank": "F",
+   "size": "S",
+   "weapons": "Swords, Spears, Claws, Staves",
+   "traits": "Hit Squad, Talent Scout",
+   "resistances": "Vulnerable to Paralysis, Immune to Decelerate",
+   "skill": "Frizz & Woosh",
+   "location": "Treepidation (rain, night)",
+   "breeding chart": "Winky x Wax murderer; Dracky x Funghoul"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Conklave X",
+   "family": "Demon",
+   "rank": "C",
+   "size": "S",
+   "weapons": "Swords, Spears, Claws, Staves",
+   "traits": "Early Bird, Hit Squad, Yellow-Belly",
+   "resistances": "Vulnerable to Poison, Immune to Decelerate",
+   "skill": "Frizz & Woosh",
+   "location": "-",
+   "breeding chart": "Conklave x Conklave (both level 20 or higher)"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Conklave XY",
+   "family": "Demon",
+   "rank": "S",
+   "size": "S",
+   "weapons": "Swords, Spears, Claws, Staves",
+   "traits": "Psycho, Hit Squad, Tactical Trooper",
+   "resistances": "Vulnerable to Dazzle, Immune to Whack and Decelerate",
+   "skill": "Über Dark Dynamiter",
+   "location": "-",
+   "breeding chart": "Conklave X x Conklave X (both level 50 or higher)"
+  }
+ ],
+ "kanji": "プチット族",
+ "romanji": "Puchitto-zoku",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/19/DQMJ2_Conklave.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Faeries"
+ ]
+}

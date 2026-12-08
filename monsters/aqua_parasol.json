@@ -1,0 +1,69 @@
+{
+ "name": "Aqua parasol",
+ "source": "https://dragon-quest.org/w/index.php?title=Aqua_parasol",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Aquarella",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/67/Aquarella_DQM2_GBC.png"
+   ],
+   "level": 45,
+   "hp": "6/10",
+   "mp": "4/10",
+   "attack": "6/10",
+   "defense": "5/10",
+   "wisdom": "3/10",
+   "agility": "3/10",
+   "family": "Water family",
+   "in-game-description": "Expands its body to startle foes.",
+   "abilities": "Barrier, Geyser, SquallHit",
+   "habitat": "West Cape Cave (Tara's Adventure)",
+   "breeding": "Water family x Bug family",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Weak",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Weak",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "None",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "None",
+   "sap-resist": "None",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "None",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "アクアパラソル",
+ "romanji": "Aqua Parasol",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d3/DQM2-3D_Aqua_parasol_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

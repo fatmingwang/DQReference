@@ -1,0 +1,40 @@
+{
+ "name": "Prince o' thieves",
+ "source": "https://dragon-quest.org/w/index.php?title=Prince_o%27_thieves",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Prince o' thieves",
+   "family": "Demon",
+   "rank": "X",
+   "size": "S",
+   "weapons": "Axes, Spears, Hammers, Staves",
+   "traits": "Tactical Trooper, Intimidating",
+   "resistances": "Vulnerable to Confusion, Immune to Abiliterator, Blade Blunter, Whack, and Inaction",
+   "skill": "Cursader",
+   "location": "Chance encounter",
+   "breeding chart": "-"
+  },
+  {
+   "game": "DQMJ2P",
+   "template": "Enemy",
+   "name": "Prince o' thieves",
+   "console": "DS",
+   "hp": 760,
+   "mp": 360,
+   "bestiaryNumber": 371
+  }
+ ],
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b3/DQMJ2_Prince_o_Thieves.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

@@ -1,0 +1,34 @@
+{
+ "name": "Dual duellers",
+ "source": "https://dragon-quest.org/w/index.php?title=Dual_duellers",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Dual duellers",
+   "family": "Dragon",
+   "rank": "A",
+   "size": "M",
+   "weapons": "Swords, Whips, Spears, Claws, Staves",
+   "traits": "Double Trouble, Hit Squad, Big Hitter, Poisonous Touch",
+   "resistances": "Vulnerable to Sleep, Immune to Abiliterator, Whack, and Decelerate",
+   "skill": "Dual duellers",
+   "location": "-",
+   "breeding chart": "Riptide x Thornella, Dorsal fiend, Mortella, or Exorsus"
+  }
+ ],
+ "kanji": "アサシンブロス",
+ "romanji": "asashin burosu (Assassin Bros)",
+ "first_game": "Dragon Quest Monsters: Joker 2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/31/Dual_Duellers.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

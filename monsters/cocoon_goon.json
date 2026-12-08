@@ -1,0 +1,59 @@
+{
+ "name": "Cocoon goon",
+ "source": "https://dragon-quest.org/w/index.php?title=Cocoon_goon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Cocoon goon",
+   "kanji": "あくまのす",
+   "romanji": "Akumanosu",
+   "bestiaryNumber": 82,
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/be/Cocoongoon_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/b/b2/Cocoon_goon_ds.png"
+   ],
+   "hp": 25,
+   "mp": 5,
+   "attack": 60,
+   "defense": 130,
+   "agility": 5,
+   "exp": 80,
+   "gold": 10,
+   "spells": "Buff",
+   "skills": "Burning Breath; Defend; Desperate attack; Paralysis Attack",
+   "item": "Chain mail( 1/32)",
+   "locations": "Gupta Gupha",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "75%",
+   "bang-resist": "75%",
+   "crack-resist": "75%",
+   "woosh-resist": "75%",
+   "zap-resist": "0%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "75%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "あくまのす",
+ "romanji": "akuma no su",
+ "old": "Ouphnest",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/80/DQIV_Cocoon_Goon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

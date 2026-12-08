@@ -1,0 +1,78 @@
+{
+ "name": "Jade slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Jade_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Jade slime",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6f/Jewel_slime_DQTR_portrait.jpg"
+   ],
+   "treasure": 2,
+   "safekeeping": "100%",
+   "bestiaryNumber": "#06",
+   "family": "Slime",
+   "trivia": "A rare breed of slime that resembles a jewel; They admire their reflection in puddle or pool; Their beauty tends to turn men into fools!",
+   "habitats": "See below",
+   "hp1": 65,
+   "mp1": 21,
+   "strength1": 12,
+   "defence1": 8,
+   "deftness1": 9,
+   "magic1": 14,
+   "hp2": 680,
+   "mp2": 450,
+   "strength2": 350,
+   "defence2": 433,
+   "deftness2": 360,
+   "magic2": 433,
+   "ability1": "Kaboom",
+   "ability2": "Kabuff",
+   "ability3": "Kazap",
+   "ability4": "Multispank",
+   "ability5": "Sacred Slash",
+   "ability6": "Spank-Dunk",
+   "daname": "Meteoric Rise",
+   "target": "Area",
+   "element": "Impact & Explosion",
+   "trait1": "Attention Seeker",
+   "trait2": "Debilitator",
+   "trait3": "Rubber Skin",
+   "trait4": "Shiny Skin",
+   "trait5": "Strange Skin",
+   "fire-resist": "Normal",
+   "water-resist": "Weak",
+   "wind-resist": "Normal",
+   "earth-resist": "Normal",
+   "explosion-resist": "Normal",
+   "ice-resist": "Normal",
+   "electricity-resist": "Strong",
+   "gravity-resist": "Strong",
+   "light-resist": "Strong",
+   "dark-resist": "Weak",
+   "slash-resist": "Normal",
+   "impact-resist": "Quite strong",
+   "piercing-resist": "Quite strong",
+   "sleep-resist": "Normal",
+   "stun-resist": "Normal",
+   "poison-resist": "Weak",
+   "debilitation-resist": "Strong"
+  }
+ ],
+ "kanji": "ヒスイスライム",
+ "romanji": "Hisui suraimu",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/01/Jade_slime_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Bejeweled monsters"
+ ]
+}

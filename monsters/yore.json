@@ -1,0 +1,45 @@
+{
+ "name": "Yore",
+ "source": "https://dragon-quest.org/w/index.php?title=Yore",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 278,
+   "name": "Yore",
+   "family": "???",
+   "hp": 4220,
+   "mp": 255,
+   "attack": 258,
+   "defense": 328,
+   "agility": 148,
+   "experience": 36500,
+   "gold": 4200,
+   "droppedItem": "Aggressence",
+   "description": "An ancient evil confined in a casket beneath Stornway castle three hundred years ago by the King of that bygone age.; ; Had a contract with the evil Empire to wipe out not just the people of Stornway, but the entire population of the world.",
+   "ice": 125,
+   "wind": 150,
+   "blast": 75,
+   "earth": 125,
+   "dark": 50,
+   "light": 75,
+   "drnmp": 100,
+   "attract": 5,
+   "mrdown": 50
+  }
+ ],
+ "kanji": "いにしえの魔神",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/51/Yore.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

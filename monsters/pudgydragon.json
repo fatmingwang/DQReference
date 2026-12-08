@@ -1,0 +1,19 @@
+{
+ "name": "PudgyDragon",
+ "source": "https://dragon-quest.org/w/index.php?title=PudgyDragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "kanji": "ドラドン",
+ "romanji": "Doradon",
+ "first_game": "Dragon Quest Monsters: Caravan Heart",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e8/DQMCH_Dradon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Caravan Heart"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

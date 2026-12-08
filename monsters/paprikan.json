@@ -1,0 +1,68 @@
+{
+ "name": "Paprikan",
+ "source": "https://dragon-quest.org/w/index.php?title=Paprikan",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Paprikan",
+   "kanji": "パプリカン",
+   "romanji": "Papurikan",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0e/HQDQ8-55.gif"
+   ],
+   "hp": 54,
+   "mp": 6,
+   "exp": 47,
+   "gold": 10,
+   "attack": 48,
+   "defense": 45,
+   "agility": 43,
+   "bestiaryNumber": "#055",
+   "family": "Plant",
+   "description": "A pair of psychotic peppers. Their crazed grins belie their wiliness in battle. They can prevent enemies from using spells, and like to pummel their adversaries with body-slams.",
+   "spells": "Fizzle",
+   "skills": "Flee",
+   "locations": "Pickham Region",
+   "items": "Red mould 1/32; Rapier 1/64",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "15%",
+   "poison-resist": "0%",
+   "paralysis-resist": "15%",
+   "shock-resist": "15%",
+   "sleep-resist": "15%",
+   "confusion-resist": "15%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "0%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "0%"
+  }
+ ],
+ "kanji": "パプリカン",
+ "romanji": "Papurikan",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/41/DQVIII_Paprikan.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

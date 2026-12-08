@@ -1,0 +1,41 @@
+{
+ "name": "Great gruffon",
+ "source": "https://dragon-quest.org/w/index.php?title=Great_gruffon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/dd/Greatgruffon_DQIX_DS.png"
+   ],
+   "name": "Great Gruffon",
+   "console": "DS",
+   "hp": 150,
+   "mp": 12,
+   "attack": 120,
+   "defense": 120,
+   "agility": 70,
+   "experience": 1180,
+   "gold": 126,
+   "droppedItem": "Wing of bat (common, 1/8); Fur poncho (rare, 1/64)",
+   "family": "Demon",
+   "bestiaryNumber": 129,
+   "description": "Thick fur means the cold doesn't concern them, and great might makes them formidable when they muster their strength.; ; Brigadiers of the brrearthenwarrior's battalions, they patrol icy parts, checking that they're chilly enough.",
+   "locations": "Snowberia; Cringle Coast; Ocean; Grotto"
+  }
+ ],
+ "kanji": "ビッグボック",
+ "romanji": "biggu bokku",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/2e/Great_Gruffon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

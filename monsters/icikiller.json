@@ -1,0 +1,70 @@
+{
+ "name": "Icikiller",
+ "source": "https://dragon-quest.org/w/index.php?title=Icikiller",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Icikiller",
+   "kanji": "アイスビックル",
+   "romanji": "Aisubikkuru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ee/HQDQ8-169.gif"
+   ],
+   "hp": 198,
+   "mp": 24,
+   "exp": 221,
+   "gold": 78,
+   "attack": 182,
+   "defense": 130,
+   "agility": 91,
+   "bestiaryNumber": "#169",
+   "family": "Humanoid",
+   "description": "Ferocious ice-warriors born and raised in the deep mountain snow. Said to display a hatred of all things warm.",
+   "spells": "Bounce; Midheal",
+   "skills": "None",
+   "locations": "Blizzard Peaks (night only); Herb Grotto",
+   "items": "Titan belt 1/64; Poison moth knife 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "100%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "100%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%",
+   "remake-changes": "Icicle dirk replaces Poison moth knife as rare drop. (Smartphone version only); Iron claws 1/64 replaces Poison moth knife as rare drop. (Nintendo 3DS version only)"
+  }
+ ],
+ "kanji": "アイスビックル",
+ "romanji": "Aisubikkuru",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a9/DQVIII_Icikiller.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest VIII",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": []
+}

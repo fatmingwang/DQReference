@@ -1,0 +1,78 @@
+{
+ "name": "Ruby golem",
+ "source": "https://dragon-quest.org/w/index.php?title=Ruby_golem",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Ruby golem",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7d/Ruby_golem_DQTR_portrait.jpg"
+   ],
+   "treasure": 3,
+   "safekeeping": "95%",
+   "bestiaryNumber": "#42",
+   "family": "Material",
+   "trivia": "They shine with a brilliant crimson hue; They knock down foes with a swing or two; No one knows why they were made, or by who",
+   "habitats": "See below",
+   "hp1": 56,
+   "mp1": 11,
+   "strength1": 20,
+   "defence1": 21,
+   "deftness1": 8,
+   "magic1": 16,
+   "hp2": 857,
+   "mp2": 280,
+   "strength2": 430,
+   "defence2": 500,
+   "deftness2": 350,
+   "magic2": 297,
+   "ability1": "Arms Race",
+   "ability2": "Forbearance",
+   "ability3": "Lava Lamper",
+   "ability4": "Meditation",
+   "ability5": "Multifists",
+   "ability6": "Seismic Smash",
+   "daname": "Ground Slam",
+   "target": "Area",
+   "element": "Impact & Earth",
+   "trait1": "Attention Seeker",
+   "trait2": "Restless Heart",
+   "trait3": "Shiny Skin",
+   "trait4": "Thick Skin",
+   "trait5": "Unhealthy Advantage",
+   "fire-resist": "Strong",
+   "water-resist": "Normal",
+   "wind-resist": "Weak",
+   "earth-resist": "Strong",
+   "explosion-resist": "Strong",
+   "ice-resist": "Weak",
+   "electricity-resist": "Normal",
+   "gravity-resist": "Weak",
+   "light-resist": "Strong",
+   "dark-resist": "Normal",
+   "slash-resist": "Quite strong",
+   "impact-resist": "Normal",
+   "piercing-resist": "Quite strong",
+   "sleep-resist": "Weak",
+   "stun-resist": "Strong",
+   "poison-resist": "Very strong",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "ルビーゴーレム",
+ "romanji": "Rubi goremu",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0d/Ruby_golem_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Bejeweled monsters"
+ ]
+}

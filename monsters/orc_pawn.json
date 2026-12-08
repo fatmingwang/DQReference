@@ -1,0 +1,56 @@
+{
+ "name": "Orc Pawn",
+ "source": "https://dragon-quest.org/w/index.php?title=Orc_Pawn",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "hp": 800,
+   "mp": 30,
+   "attack": 155,
+   "defense": 121,
+   "agility": 70,
+   "exp": 350,
+   "gold": 300,
+   "tameRate": "N/A",
+   "spells": "Kasap",
+   "skills": "None",
+   "item": "Fur cape 1/128",
+   "locations": "Knightmare Towers",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "20%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "67%",
+   "drain-resist": "100%",
+   "sap-resist": "20%",
+   "poison-resist": "100%",
+   "stun-resist": "100%"
+  }
+ ],
+ "kanji": "オークLv.20",
+ "romanji": "Level 20 orc",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Dragon Quest V bosses"
+ ]
+}

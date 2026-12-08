@@ -1,0 +1,68 @@
+{
+ "name": "Dark moth",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_moth",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dark moth",
+   "kanji": "ブラックモス",
+   "romanji": "Burakku mosu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c6/HQDQ8-213.gif"
+   ],
+   "hp": 286,
+   "mp": 100,
+   "exp": 226,
+   "gold": 15,
+   "attack": 170,
+   "defense": 136,
+   "agility": 118,
+   "bestiaryNumber": "#213",
+   "family": "Bug",
+   "description": "Few travellers survive an encounter with these foul MFamiliess, as every beat of their dark wings fills in the air with a poisonous powder.",
+   "spells": "Kazing",
+   "skills": "Venom Mist",
+   "locations": "World of Darkness; Farebury Region (night); Alexandria Region; Maella Region; Land of the Moles; Kingdom of Trodain; Baccarat Region; Arcadia Region",
+   "items": "Rennet powder 1/16; Saint's ashes 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "flame-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "zap-resist": "25%",
+   "troop-resist": "50%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ブラックモス",
+ "romanji": "Burakku mosu",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5d/DQVIII_Dark_Moth.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Butterflies and moths"
+ ]
+}

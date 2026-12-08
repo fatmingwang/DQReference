@@ -1,0 +1,17 @@
+{
+ "name": "Nomegeon",
+ "source": "https://dragon-quest.org/w/index.php?title=Nomegeon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "first_game": "Dragon Quest Swords",
+ "caption": "Ingame art.",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5e/Nomegoen.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Swords"
+ ],
+ "categories": [
+  "Dragon Quest Swords mirror bosses"
+ ]
+}

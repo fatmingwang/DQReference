@@ -1,0 +1,71 @@
+{
+ "name": "Kleptoreptile",
+ "source": "https://dragon-quest.org/w/index.php?title=Kleptoreptile",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Kleptoreptile",
+   "kanji": "ドラゴンロード",
+   "romanji": "Doragonrōdo",
+   "bestiaryNumber": "#581",
+   "family": "Dragon",
+   "description": "Charismatic characters of the dragon world with many faithful followers and fans among their fellow wyrms.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/16/Kleptoreptile_XI_sprite.png"
+   ],
+   "hp": 760,
+   "mp": 75,
+   "attack": 300,
+   "defense": 332,
+   "agility": 251,
+   "exp": 3020,
+   "gold": 620,
+   "spells": "Kasizzle; Kaswoosh; Kathwack",
+   "skills": "Occasionally acts twice per turn; War Cry",
+   "items": "Serpent's soul 1/64; Dragon robe 1/128",
+   "locations": "The Royal Library (third act)",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "25%",
+   "rock-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "-110%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "50%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "50%",
+   "sap-resist": "25%",
+   "blunt-resist": "25%",
+   "deceleratle-resist": "25%",
+   "spooky-aura-anthamatize-resist": "25%",
+   "fizzle-resist": "25%",
+   "stun-resist": "50%",
+   "stumble-resist": "0%",
+   "charm-resist": "0%",
+   "beguile-resist": "50%",
+   "double-down-resist": "25%",
+   "elemental-resist": "25%"
+  }
+ ],
+ "kanji": "ドラゴンロード",
+ "romanji": "Doragonrōdo",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

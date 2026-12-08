@@ -1,0 +1,37 @@
+{
+ "name": "Soul Mole in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Soul_Mole_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Soul Mole in Memoriam",
+   "kanji": "追憶のモグラの子分",
+   "romanji": "Tsuioku no mogura no kobun",
+   "hp": 1440,
+   "mp": "Infinite",
+   "exp": 0,
+   "gold": 0,
+   "attack": 480,
+   "defense": 180,
+   "agility": 155,
+   "bestiaryNumber": 316,
+   "family": "Special (Beast)",
+   "skills": "Desperate attack; Psyche Up; Muster Strength",
+   "locations": "Memories Lane"
+  }
+ ],
+ "kanji": "追憶のモグラの子分",
+ "romanji": "Tsuioku no mogura no kobun",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Beasts",
+  "Dragon Quest VIII bosses"
+ ]
+}

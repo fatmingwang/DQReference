@@ -1,0 +1,61 @@
+{
+ "name": "Pink elephant",
+ "source": "https://dragon-quest.org/w/index.php?title=Pink_elephant",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Pink elephant",
+   "bestiaryNumber": 119,
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/33/DQV_SNES_Pink_Elephant_Sprite.png",
+    "https://dragon-quest.org/w/images/b/bd/Pinkelephant_DQV_PS2.png"
+   ],
+   "hp": 150,
+   "mp": 0,
+   "attack": 137,
+   "defense": 75,
+   "agility": 56,
+   "exp": 264,
+   "gold": 70,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Knocks character back into the Wagon.; Stomp (125% damage); War Cry",
+   "item": "Seed of life 1/64",
+   "locations": "Knick-knackatory area; Central continent",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "67%",
+   "zap-resist": "20%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "20%",
+   "poof-resist": "100%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "67%"
+  }
+ ],
+ "kanji": "ガネーシャ",
+ "romanji": "Ganesha",
+ "old": "None",
+ "first_game": "DQ5",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/ca/GaneshaArt.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Emyu",
+ "source": "https://dragon-quest.org/w/index.php?title=Emyu",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Emyu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/ba/Emyu.png"
+   ],
+   "level": 40,
+   "hp": "5/10",
+   "mp": "4/10",
+   "attack": "5/10",
+   "defense": "4/10",
+   "wisdom": "9/10",
+   "agility": "7/10",
+   "family": "Bird",
+   "in-game-description": "Has eyes on its body and head.",
+   "abilities": "WindBeast, Hustle, Errand",
+   "habitat": "Sky World",
+   "breeding": "KiteHawk x Beast family; MadCondor x MadPecker; MadPecker x BigEye, DarkEye",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Immune",
+   "rock-resist": "Strong",
+   "zap-resist": "Strong",
+   "water-resist": "None",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "Strong",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "None",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "Weak",
+   "snooze-resist": "None",
+   "dazzle-resist": "Weak",
+   "sap-resist": "None",
+   "decelerate-resist": "Weak",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "エミュー",
+ "romanji": "Emyū",
+ "old": "Emyu",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "name": "Conkettes",
+ "source": "https://dragon-quest.org/w/index.php?title=Conkettes",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Conkettes",
+   "family": "Demon",
+   "rank": "A",
+   "size": "S",
+   "weapons": "Swords, Spears, Claws, Staves",
+   "traits": "Psycho, Hit Squad, Comeback Kid",
+   "resistances": "Immune to Frizz, Woosh, and Ban Dance",
+   "skill": "Cure-all",
+   "location": "-",
+   "breeding chart": "Conklave x Thornella or Mortella"
+  },
+  {
+   "game": "DQMJ2P",
+   "template": "Enemy",
+   "name": "Conkettes",
+   "console": "DS",
+   "hp": 740,
+   "mp": 400,
+   "bestiaryNumber": 271
+  }
+ ],
+ "kanji": "プチットガールズ",
+ "romanji": "Puchittogāruzu",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4e/Conkettes_alternative.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Faeries"
+ ]
+}

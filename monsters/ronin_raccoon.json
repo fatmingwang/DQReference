@@ -1,0 +1,63 @@
+{
+ "name": "Ronin raccoon",
+ "source": "https://dragon-quest.org/w/index.php?title=Ronin_raccoon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Ronin raccoon",
+   "kanji": "心眼たぬき",
+   "romanji": "Shingan tanuki",
+   "hp": 1340,
+   "mp": 440,
+   "attack": 560,
+   "defense": 350,
+   "wisdom": 390,
+   "agility": 620,
+   "bestiary": "#274",
+   "rank": "A",
+   "in-game-description": "Proud roaming monsters who generally keep their eyes shut and read their enemy's intent with their inner eye. They are capable of sight and open their eyes when in trouble, but they believe that over-reliance on this sense will drain their strength",
+   "talents": "Vagabond (lv. 1)",
+   "traits": "Ace Evader (lv. 1); Intimidating (lv. 20); Critical Triumph (lv. 40)",
+   "ltraits": "Tactical Trooper (lv. 1); Critical Moment (lv. 1); Crafty Devil (lv. 60)",
+   "habitat": "The Whispwoods ()",
+   "items": "Yggdrasil dew (Common); Seed of strength (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "100%",
+   "earth-resist": "0%",
+   "explosion-resist": "25%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "-25%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "心眼たぬき",
+ "romanji": "Shingan tanuki",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c6/DQM3_Ronin_Raccoon_Art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Walk"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Japanese mythology"
+ ]
+}

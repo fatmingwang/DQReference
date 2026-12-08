@@ -1,0 +1,63 @@
+{
+ "name": "Budding sorcerer",
+ "source": "https://dragon-quest.org/w/index.php?title=Budding_sorcerer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Budding sorcerer",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/10/Eldertree.gif"
+   ],
+   "hp": 33,
+   "mp": 3,
+   "exp": 21,
+   "gold": 16,
+   "attack": 29,
+   "defense": 20,
+   "agility": 13,
+   "tameRate": "NA",
+   "bestiaryNumber": 17,
+   "spells": "Snooze",
+   "skills": "Uses Medicinal herb (30~40 HP)",
+   "items": "Cypress stick 1/64",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "もりじじい",
+ "old": "None",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6f/DQVI_DS_Budding_Sorceror.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

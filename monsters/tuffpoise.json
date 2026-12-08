@@ -1,0 +1,59 @@
+{
+ "name": "Tuffpoise",
+ "source": "https://dragon-quest.org/w/index.php?title=Tuffpoise",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Tuffpoise",
+   "kanji": "ニードルフィン",
+   "romanji": "Nidoru fin",
+   "hp": 1310,
+   "mp": 420,
+   "attack": 530,
+   "defense": 380,
+   "wisdom": 680,
+   "agility": 560,
+   "bestiary": "#192",
+   "rank": "B",
+   "in-game-description": "These seemingly docile sea creatures use their vacant stares to lull their foes into a false sense of security before slamming home their needle-sharp spikes",
+   "talents": "Water Baby (lv. 1)",
+   "traits": "Strangely Alluring (lv. 1); Sizzmeister (lv. 20); Dodge Denier (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Uber Beastbane (lv. 1); Ultra Crafty Splisher (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "75%",
+   "wind-resist": "25%",
+   "earth-resist": "25%",
+   "explosion-resist": "-25%",
+   "ice-resist": "25%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "0%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "-25%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ニードルフィン",
+ "romanji": "Nidoru fin",
+ "old": "Pumpoise",
+ "first_game": "DQM2",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "name": "Merlusc",
+ "source": "https://dragon-quest.org/w/index.php?title=Merlusc",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Merlusc",
+   "kanji": "うみうし",
+   "romanji": "Umiushi",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/5/56/DQII_Sea_slug.png"
+     ],
+     "hp": 32,
+     "mp": "Unlimited",
+     "exp": 30,
+     "gold": 80,
+     "attack": 38,
+     "defense": 11,
+     "agility": 16,
+     "spells": "Poison Attack; Sleep Attack; Critical Hit; Sweet Breath; Call for help. (Sea slug); Flee",
+     "locations": "Zahan seas",
+     "item": "Copper sword 1/32",
+     "evasion": "0/64",
+     "fire-resist": "2/7",
+     "dazzle-resist": "2/7",
+     "snooze-resist": "5/7",
+     "thwack-resist": "3/7",
+     "fizzle-resist": "7/7",
+     "kasap-resist": "1/7"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/b/b5/DQII_Seaslug.png",
+      "https://dragon-quest.org/w/images/6/6e/DQII_SeaSlug_GBC.png",
+      "https://dragon-quest.org/w/images/5/59/DQII_Merlusc_iOS.png",
+      "https://dragon-quest.org/w/images/1/10/DQII_Merlusc_Switch.png"
+     ],
+     "hp": 32,
+     "mp": 0,
+     "exp": 34,
+     "gold": 80,
+     "attack": 38,
+     "defense": 11,
+     "agility": 16,
+     "spells": "Sweet Breath; Flee",
+     "locations": "Zahan seas",
+     "item": "Copper sword 1/32",
+     "evasion": "0/64",
+     "fire-resist": "2/7",
+     "dazzle-resist": "1/7",
+     "snooze-resist": "1/7",
+     "thwack-resist": "3/7",
+     "fizzle-resist": "7/7",
+     "kasap-resist": "0/7"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Merlusc",
+   "kanji": "うみうし",
+   "romanji": "Umiushi",
+   "bestiaryNumber": "#195",
+   "family": "Aquatic & Bug",
+   "description": "Slug-like sea creatures that stick onto passing ships, then slither up the sides to snack on whoever happens to be aboard",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0a/Merlusc_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 97,
+   "mp": 0,
+   "exp": 173,
+   "gold": 14,
+   "attack": 99,
+   "defense": 120,
+   "agility": 47,
+   "spells": "N/A",
+   "skills": "Call for backup.; Poison Attack; Sleep Attack; Sweet Breath",
+   "item": "Medicinal herb (1/64)",
+   "steal": "Holy water (1/8)",
+   "locations": "Ocean",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "-125%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": 5,
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "海うし (Famicom only); うみうし",
+ "romanji": "Umiushi",
+ "old": "Sea Slug; SeaSlug",
+ "first_game": "Dragon Quest II",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3b/DQII_Merlusc.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders 2",
+  "Dragon Quest II",
+  "Dragon Quest II HD-2D Remake",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": []
+}

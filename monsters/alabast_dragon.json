@@ -1,0 +1,47 @@
+{
+ "name": "Alabast dragon",
+ "source": "https://dragon-quest.org/w/index.php?title=Alabast_dragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Alabast dragon",
+   "family": "Dragon",
+   "rank": "S",
+   "description": "This regal deity is known as the Zenith dragon on another plane of existence.",
+   "weapons": "Swords, Axes, Claws, Staves",
+   "traits": "Psycho",
+   "resistances": "Healed by Zap, Cold Breathproof, Whackproof",
+   "skill": "Cleric",
+   "location": "-",
+   "breeding chart": "Mechan-o'-wyrm x Drakulard"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Alabast dragon",
+   "family": "Dragon",
+   "rank": "S",
+   "size": "M",
+   "weapons": "Swords, Axes, Claws, Staves",
+   "traits": "Psycho, Big Hitter, Crafty Fire Breather",
+   "resistances": "Vulnerable to Dazzle. Immune to Cold Breath, Whack, Poison, Confusion, Inaction, Paralysis, and Sleep. Healed by Zap",
+   "skill": "Cleric",
+   "location": "-",
+   "breeding chart": "Mechan-o'-wyrm x Drakulard"
+  }
+ ],
+ "first_game": "DQMJ",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/72/DQMJ_Alabast_Dragon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

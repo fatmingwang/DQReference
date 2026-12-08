@@ -1,0 +1,101 @@
+{
+ "name": "Satyr",
+ "source": "https://dragon-quest.org/w/index.php?title=Satyr",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Satyr",
+   "kanji": "プークプック",
+   "romanji": "Pūkupukku",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/51/HQDQ8-5.gif"
+   ],
+   "hp": 13,
+   "mp": 0,
+   "exp": 3,
+   "gold": 4,
+   "attack": 14,
+   "defense": 9,
+   "agility": 7,
+   "bestiaryNumber": "#005",
+   "family": "Humanoid",
+   "description": "The large horns above each ear fall off and grow back every year. The hornpipes they carry are carved from their old horns.",
+   "spells": "None",
+   "skills": "Counting Sheep",
+   "locations": "Farebury Region (day only)",
+   "items": "Plain clothes 1/16; Wayfarer's clothes 1/64",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "0%",
+   "poison-resist": "0%",
+   "paralysis-resist": "0%",
+   "shock-resist": "15%",
+   "sleep-resist": "15%",
+   "confusion-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "dance-resist": 100,
+   "sap-resist": "0%",
+   "drain-resist": "100%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Satyr",
+   "family": "Beast",
+   "rank": "F",
+   "description": "The sight of one of these beasts dancing all by itself is strangely sorrowful.",
+   "weapons": "Swords, Spears, Hammers, Staves",
+   "traits": "-",
+   "resistances": "Sleepproof",
+   "skill": "Dancer",
+   "location": "Domus Isle Sewer (Night)",
+   "breeding chart": "Mischievous mole x Capsichum"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Satyr",
+   "family": "Beast",
+   "rank": "F",
+   "size": "S",
+   "weapons": "Swords, Hammers, Staves",
+   "traits": "Talent Scout",
+   "resistances": "Immune to Sleep, Vulnerable to Dim",
+   "skill": "Dancer",
+   "location": "Doubtback",
+   "breeding chart": "Mischievous mole x Capsichum or Dracky"
+  }
+ ],
+ "kanji": "プークプック",
+ "romanji": "Pūkupukku",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8f/DQVIII_Satyr.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

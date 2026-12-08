@@ -1,0 +1,58 @@
+{
+ "name": "Gander",
+ "source": "https://dragon-quest.org/w/index.php?title=Gander",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Gander",
+   "kanji": "デスペクテル",
+   "romanji": "Desu Pekuteru",
+   "hp": 1340,
+   "mp": 530,
+   "attack": 540,
+   "defense": 500,
+   "wisdom": 450,
+   "agility": 490,
+   "bestiary": "#398",
+   "rank": "C",
+   "in-game-description": "Monsters who appear to those who are soon to depart this mortal coil. It's believed they can tell the remaining lifespan of living creatures by simply looking at them, giving new meaning to the term 'death stare'",
+   "talents": "Mouth Guard (lv. 1)",
+   "traits": "Dragonsbane (lv. 1); Intimidating (lv. 20); Dodge Denier (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Deadly Touch (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "This MFamilies has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "electricity-resist": "-25%",
+   "light-resist": "-25%",
+   "dark-resist": "50%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "50%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "50%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "-25%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "デスペクテル",
+ "romanji": "Desu Pekuteru",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d7/Gander_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

@@ -1,0 +1,30 @@
+{
+ "name": "King of Kadava",
+ "source": "https://dragon-quest.org/w/index.php?title=King_of_Kadava",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "King of Kadava",
+   "listNumber": 163,
+   "fieldNotes": "This skeletal sovereign is the commander-in-chief of an unstoppable undead army. He is widely admired for deeply respecting the lives of others, even though he has lost his own.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/bd/King_of_kadava_DQH2.png"
+   ],
+   "exp": 3000,
+   "gold": "300g",
+   "markedVersion": "No",
+   "locations": "Story"
+  }
+ ],
+ "first_game": "DQH2",
+ "appears_in": [
+  "Dragon Quest Heroes II"
+ ],
+ "categories": [
+  "Dragon Quest Heroes II bosses",
+  "Dragon Quest Heroes II: Twin Kings and the Prophecy's End characters",
+  "Royalty"
+ ]
+}

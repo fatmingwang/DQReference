@@ -1,0 +1,62 @@
+{
+ "name": "Snake ch-arm-er",
+ "source": "https://dragon-quest.org/w/index.php?title=Snake_ch-arm-er",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Snake ch-arm-er",
+   "bestiaryNumber": 147,
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8a/Snakehand.gif",
+    "https://dragon-quest.org/w/images/8/8e/Snakech-arm-er_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/0/01/Snake_ch_arm_er.png"
+   ],
+   "hp": 131,
+   "mp": 5,
+   "attack": 152,
+   "defense": 100,
+   "agility": 77,
+   "exp": 370,
+   "gold": 82,
+   "tameRate": "N/A",
+   "spells": "Kasnooze",
+   "skills": "Bites character. (125% damage); Sleep Attack",
+   "item": "Serpent sword 1/32",
+   "locations": "Crocodilopolis (x1); Mantleplace area",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "20%",
+   "drain-resist": "20%",
+   "sap-resist": "67%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "へびておとこ",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Snakes"
+ ]
+}

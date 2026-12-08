@@ -1,0 +1,62 @@
+{
+ "name": "String fella",
+ "source": "https://dragon-quest.org/w/index.php?title=String_fella",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "String fella",
+   "kanji": "くみひもこぞう",
+   "hp": 1320,
+   "mp": 420,
+   "attack": 580,
+   "defense": 390,
+   "wisdom": 570,
+   "agility": 540,
+   "bestiary": "#281",
+   "rank": "G",
+   "in-game-description": "Ropey rapscallions prone to loneliness when not tangled up in someone else's business. They need to replace their string regularly, or risk fraying at the seams",
+   "talents": "Vexologist (lv. 1)",
+   "traits": "Ultra Crafty Paralyser (lv. 1); Paralysing Touch (lv. 20); Ace Evader (lv. 40)",
+   "ltraits": "Detox (lv. 1); Tactical Genius (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "25%",
+   "wind-resist": "-25%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "50%",
+   "sleep-resist": "-25%",
+   "paralysis-resist": "0%",
+   "stun-resist": "25%",
+   "poison-resist": "50%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "くみひもこぞう",
+ "romanji": "Kumihimokozou",
+ "old": "None",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/0/08/DQM2_Braid_Boy.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

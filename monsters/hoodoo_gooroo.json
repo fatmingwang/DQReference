@@ -1,0 +1,59 @@
+{
+ "name": "Hoodoo gooroo",
+ "source": "https://dragon-quest.org/w/index.php?title=Hoodoo_gooroo",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Hoodoo gooroo",
+   "kanji": "しりょうつかい",
+   "romanji": "Shiryōkai",
+   "bestiaryNumber": 81,
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/90/Hoodoogooroo_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/f/fb/Hoodoo_gooroo_ds.png"
+   ],
+   "hp": 100,
+   "mp": 10,
+   "attack": 54,
+   "defense": 30,
+   "agility": 55,
+   "exp": 200,
+   "gold": 54,
+   "spells": "Sap; Whack",
+   "skills": "Calls for backup. (Skeleton soldier)",
+   "item": "Iron claw( 1/128)",
+   "locations": "Gupta Gupha (DQ4 Chapters 5 & 6)",
+   "evasion": "1/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "bang-resist": "100%",
+   "crack-resist": "75%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "75%",
+   "fuddle-resist": "25%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "しりょうつかい",
+ "romanji": "Shiryōkai",
+ "old": "Phantom Messenger",
+ "first_game": "Dragon Quest IV",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/31/Hoodoo_gooroo_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

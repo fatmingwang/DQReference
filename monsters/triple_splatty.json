@@ -1,0 +1,62 @@
+{
+ "name": "Triple splatty",
+ "source": "https://dragon-quest.org/w/index.php?title=Triple_splatty",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Triple splatty",
+   "kanji": "バーガースライム",
+   "romanji": "Baga suraimu",
+   "family": "Slime family",
+   "hp": 1340,
+   "mp": 390,
+   "attack": 570,
+   "defense": 510,
+   "wisdom": 490,
+   "agility": 520,
+   "bestiary": 524,
+   "rank": "G",
+   "in-game-description": "The ripe tomato slime, juicy burger slime, and the lightly toasted bun slime are a match made in slime heaven. They might look like a tempting meal in waiting, but they don't appreciate being bitten",
+   "talents": "Taste Buddies (Unique talent)",
+   "traits": "Zapmeister (Lv. 1); Dodge Denier (Lv. 20); Little Menace (Lv. 40)",
+   "ltraits": "Tactical Genius (Lv. 1); Sobering Slap (Lv. 1); Close Scraper (Lv. 60)",
+   "habitat": "Download only",
+   "items": "This monster does not drop items",
+   "synthesis": "This monster cannot be synthesized",
+   "fusions": "This monster doesn't have any unique combination",
+   "fire-resist": "0%",
+   "water-resist": "50%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "バーガースライム",
+ "romanji": "Baga suraimu",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b1/Triple_splatty_artwork.jpeg"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

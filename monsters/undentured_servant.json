@@ -1,0 +1,68 @@
+{
+ "name": "Undentured servant",
+ "source": "https://dragon-quest.org/w/index.php?title=Undentured_servant",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Undentured Servant",
+   "kanji": "どれいへいし",
+   "romanji": "Dorei heishi",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/07/Slavesoldier.gif"
+   ],
+   "hp": 61,
+   "mp": 0,
+   "exp": 87,
+   "gold": 24,
+   "attack": 75,
+   "defense": 43,
+   "agility": 35,
+   "tameRate": "NA",
+   "bestiaryNumber": 64,
+   "spells": "None",
+   "skills": "Leg Sweep",
+   "locations": "Ghent region; Murdaw's Keep; Hazy Heights; Wayfarer's Pass; Aridea region; Hallowed Hollow",
+   "items": "Oaken club 1/64",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "60%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "50%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "60^",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "どれいへいし",
+ "romanji": "Dorei heishi",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/df/DQVI_Undentured_Servant.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Zombie family"
+ ]
+}

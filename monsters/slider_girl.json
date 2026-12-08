@@ -1,0 +1,28 @@
+{
+ "name": "Slider girl",
+ "source": "https://dragon-quest.org/w/index.php?title=Slider_girl",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Slider girl",
+   "console": "DS",
+   "hp": 1000,
+   "mp": 500,
+   "bestiaryNumber": 338
+  }
+ ],
+ "kanji": "スライダーガール",
+ "first_game": "Dragon Quest Monsters: Joker 2 Professional",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c3/DQMJ2_Pro_Slider_Girl.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

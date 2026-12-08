@@ -1,0 +1,72 @@
+{
+ "name": "Dark star (monster)",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_star_%28monster%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dark star",
+   "kanji": "スピンサタン",
+   "romanji": "Supinsatan",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5d/HQDQ8-184.gif"
+   ],
+   "hp": "236*",
+   "mp": 12,
+   "exp": "301*",
+   "gold": "66*",
+   "attack": "196*",
+   "defense": "135*",
+   "agility": "99*",
+   "bestiaryNumber": "#184",
+   "family": "Elemental",
+   "description": "A tiny star system from the World of Darkness. Emits an eerie light that makes enemies more vulnerable to spells.",
+   "spells": "Dazzle",
+   "skills": "Burning Breath; Eerie Light",
+   "locations": "Dark Godbird's Eyrie; After the fall of Black Citadel:; Alexandria Region (day only); Pickham Region; Land of the Moles; East Argonia; Blizzard Peaks (night only)",
+   "items": "Medicinal herb 1/32; Edged boomerang 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%*",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "25%*",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "15%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "スピンサタン",
+ "romanji": "Supinsatan",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fb/DQVIII_Dark_Star.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Elementals"
+ ]
+}

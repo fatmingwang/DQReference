@@ -1,0 +1,74 @@
+{
+ "name": "Tricky Devil",
+ "source": "https://dragon-quest.org/w/index.php?title=Tricky_Devil",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "variant": "Dragon Quest XI",
+   "name": "Tricky Devil",
+   "kanji": "いたずらデビル",
+   "romanji": "Itazura debiru",
+   "bestiaryNumber": "#027",
+   "family": "Demon",
+   "description": "This little monster likes nothing more than hiding in treasure chests and playing pranks on people, but they tend to go off with a whimper rather than a bang. It might be time to change its name...",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6c/Little_devil_XI_sprite.png"
+   ],
+   "hp": 148,
+   "mp": 9,
+   "attack": 38,
+   "defense": 40,
+   "agility": 6,
+   "exp": 102,
+   "gold": 74,
+   "spells": "Heal; Sizz",
+   "skills": "None",
+   "items": "N/a",
+   "locations": "The Manglegrove (first act)",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "-110%",
+   "light-resist": "-110%",
+   "dark-resist": "25%",
+   "zap-resist": "25%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "100%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "いたずらデビル",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/af/MakiMaki.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Demons",
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters"
+ ]
+}

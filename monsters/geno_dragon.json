@@ -1,0 +1,20 @@
+{
+ "name": "Geno dragon",
+ "source": "https://dragon-quest.org/w/index.php?title=Geno_dragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "kanji": "ジェノダーク",
+ "romanji": "jeno dāku (Geno Dark)",
+ "first_game": "Dragon Quest Monsters: Caravan Heart",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/bb/DQMCH_Jenodark.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

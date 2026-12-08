@@ -1,0 +1,59 @@
+{
+ "name": "Cluboon",
+ "source": "https://dragon-quest.org/w/index.php?title=Cluboon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "variant": "Dragon Quest Monsters: Joker",
+   "name": "Cluboon",
+   "family": "Incarni",
+   "rank": "???",
+   "description": "A divine monkey who can command the element of earth.",
+   "weapons": "Swords, Spears, Axes, Claws, Staves",
+   "traits": "Psycho",
+   "resistances": "Vulnerable to Fire, Healed by Earth, Sapproof",
+   "skill": "Cluboon",
+   "location": "Palaish Isle",
+   "breeding chart": "Incarnus x Material family rank B or lower"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Cluboon",
+   "family": "???",
+   "rank": "???",
+   "size": "S",
+   "weapons": "Swords, Axes, Spears, Claws, Staves",
+   "traits": "Psycho, Giant Killer",
+   "resistances": "Vulnerable to Zam, Immune to Sap",
+   "skill": "Cluboon",
+   "location": "-",
+   "breeding chart": "Incarnus x Material family (Rank A or lower)"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Cluboon",
+   "console": "DS",
+   "hp": 820,
+   "mp": 400,
+   "bestiaryNumber": 414
+  }
+ ],
+ "kanji": "グラブゾン",
+ "romanji": "Clubzon",
+ "first_game": "Dragon Quest Monsters: Joker",
+ "caption": "Artwork by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/16/Cluboon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2"
+ ],
+ "categories": []
+}

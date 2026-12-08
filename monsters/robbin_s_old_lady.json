@@ -1,0 +1,32 @@
+{
+ "name": "Robbin's old lady",
+ "source": "https://dragon-quest.org/w/index.php?title=Robbin%27s_old_lady",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Robbin's old lady",
+   "console": "DS",
+   "hp": 1250,
+   "mp": 400,
+   "bestiaryNumber": 370
+  }
+ ],
+ "kanji": "カンダタワイフ",
+ "romanji": "Kandata waifu",
+ "first_game": "Dragon Quest Monsters: Joker 2 Professional",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a4/DQMJ2_Pro_Robbins_Old_Lady.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

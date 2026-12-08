@@ -1,0 +1,35 @@
+{
+ "name": "Freaky tiki",
+ "source": "https://dragon-quest.org/w/index.php?title=Freaky_tiki",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Freaky Tiki",
+   "console": "DS",
+   "hp": 596,
+   "mp": 21,
+   "attack": 442,
+   "defense": 498,
+   "agility": 245,
+   "experience": 5100,
+   "gold": 158,
+   "droppedItem": "Terrible tattoo (common, 1/32); Boss shield (rare, 1/128)",
+   "skills": "Eerie Light; Dazzleflash",
+   "family": "Material",
+   "bestiaryNumber": 221,
+   "description": "Menacing masks with mega defence who enfeeble foes with Eerie Light and Dazzleflash, then dish out some serious damage.; ; The first of their race was made when the mask jumped from the face of an ancient king and came alive under an evil spell.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "まおうのかめん",
+ "romanji": "Demon King's Mask",
+ "first_game": "DQ9",
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

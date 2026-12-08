@@ -1,0 +1,38 @@
+{
+ "name": "Skeleton in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Skeleton_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Skeleton in Memoriam",
+   "kanji": "追憶のがいこつ",
+   "romanji": "Tsuioku no ga ikotsu",
+   "hp": 1460,
+   "mp": "Infinite",
+   "exp": 0,
+   "gold": 0,
+   "attack": 500,
+   "defense": 121,
+   "agility": 125,
+   "bestiaryNumber": 312,
+   "family": "Special (Undead)",
+   "spells": "Kasap",
+   "skills": "Desperate attack; Muster Strength",
+   "locations": "Memories Lane"
+  }
+ ],
+ "kanji": "追憶のがいこつ",
+ "romanji": "Tsuioku no ga ikotsu",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (Nintendo 3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Undead"
+ ]
+}

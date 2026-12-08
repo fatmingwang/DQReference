@@ -1,0 +1,91 @@
+{
+ "name": "Splatterhorn",
+ "source": "https://dragon-quest.org/w/index.php?title=Splatterhorn",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Splatterhorn",
+   "kanji": "ライノキング",
+   "romanji": "Rainokingu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3c/DQVII_Splatterhorn.png"
+   ],
+   "hp": 76,
+   "mp": 0,
+   "exp": "49 (PS1); 74 (3DS)",
+   "gold": "46 (PS1); 63 (3DS)",
+   "attack": 85,
+   "defense": 80,
+   "agility": 61,
+   "tameRate": "1/32",
+   "bestiaryNumber": 83,
+   "spells": "None",
+   "skills": "Muster Strength; Body Slam",
+   "locations": "Nottagen; Pillar of Sulkk",
+   "items": "Stone fangs 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  },
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Dragon Quest IX",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/ab/DQIXSplatterhorn.png"
+   ],
+   "name": "Splatterhorn",
+   "console": "DS",
+   "romanji": "Rainokingu",
+   "hp": 134,
+   "mp": 15,
+   "attack": 120,
+   "defense": 164,
+   "agility": 118,
+   "experience": 980,
+   "gold": 122,
+   "droppedItem": "Magic beast horn 1/16; Magic beast hide 1/32",
+   "skills": "Double Up; Charges at full pelt",
+   "family": "Beast",
+   "bestiaryNumber": 141,
+   "description": "They stoically soak up damage while stacking up strength with Double Up. Deck them with darkness before they strike. The standard splatterhorn greeting is to smash one's horn straight into one's counterpart's countenance.",
+   "locations": "Wormwood Creek; Tower of Nod"
+  }
+ ],
+ "kanji": "ライノキング",
+ "romanji": "Rhino King",
+ "old": "RhinoKing",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9e/DQIX_Splatterhorn.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

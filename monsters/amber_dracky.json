@@ -1,0 +1,78 @@
+{
+ "name": "Amber dracky",
+ "source": "https://dragon-quest.org/w/index.php?title=Amber_dracky",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Amber dracky",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a6/Shiny_dracky_DQTR_portrait.png"
+   ],
+   "treasure": 2,
+   "safekeeping": "100%",
+   "bestiaryNumber": "#12",
+   "family": "Bird",
+   "trivia": "A dracky that's coloured like golden honey; Their disposition, however, is not all that sunny; They're soft, but don't poke them—they won't find it funny!",
+   "habitats": "See below",
+   "hp1": 65,
+   "mp1": 21,
+   "strength1": 14,
+   "defence1": 6,
+   "deftness1": 13,
+   "magic1": 15,
+   "hp2": 720,
+   "mp2": 360,
+   "strength2": 390,
+   "defence2": 393,
+   "deftness2": 485,
+   "magic2": 360,
+   "ability1": "Jet Scream",
+   "ability2": "Lightning Slash",
+   "ability3": "Oomph",
+   "ability4": "Savage Swirlwind",
+   "ability5": "Shadow Slash",
+   "ability6": "Sound Beating",
+   "daname": "Star Shower",
+   "target": "Area",
+   "element": "Light",
+   "trait1": "Attention Seeker",
+   "trait2": "Clown",
+   "trait3": "Double-Sided Fist",
+   "trait4": "Glutton for Punishment",
+   "trait5": "Stunner",
+   "fire-resist": "Normal",
+   "water-resist": "Normal",
+   "wind-resist": "Weak",
+   "earth-resist": "Strong",
+   "explosion-resist": "Weak",
+   "ice-resist": "Normal",
+   "electricity-resist": "Normal",
+   "gravity-resist": "Strong",
+   "light-resist": "Normal",
+   "dark-resist": "Strong",
+   "slash-resist": "Quite strong",
+   "impact-resist": "Quite strong",
+   "piercing-resist": "Normal",
+   "sleep-resist": "Quite strong",
+   "stun-resist": "Normal",
+   "poison-resist": "Normal",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "ドラギアンバー",
+ "romanji": "Doraki anba",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/76/Amber_dracky_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Bejeweled monsters"
+ ]
+}

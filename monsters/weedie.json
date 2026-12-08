@@ -1,0 +1,37 @@
+{
+ "name": "Weedie",
+ "source": "https://dragon-quest.org/w/index.php?title=Weedie",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Weedie",
+   "family": "Slime",
+   "rank": "F",
+   "size": "S",
+   "weapons": "Swords, Whips, Claws, Staves",
+   "traits": "Health Professional, Crafty Whacker",
+   "resistances": "Immune to Ban Dance and Decelerate",
+   "skill": "Woosh & Sizz",
+   "location": "-",
+   "breeding chart": "Bad egg x Ghost; Slime x Mischievous mole"
+  }
+ ],
+ "kanji": "リーファ",
+ "romanji": "rīfa",
+ "first_game": "DQMCH",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dd/DQMJ2_Weedie.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Master of Nu'un",
+ "source": "https://dragon-quest.org/w/index.php?title=Master_of_Nu%27un",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/28/MasterOfNuun.png"
+   ],
+   "bestiaryNumber": 261,
+   "name": "Master of Nu'un",
+   "hp": 796,
+   "mp": 255,
+   "attack": 80,
+   "defense": 78,
+   "agility": 56,
+   "experience": 2904,
+   "gold": 780,
+   "drop": "Lava lump (100%)",
+   "skills": "Lightning",
+   "spells": "Buff, Woosh, Drain Magic",
+   "description": "Jack of Alltrades ate a fygg that had fallen from above in a bid to become god-like, but turned into this hideous beast instead.; ; Jack spent some time thinking up his god name, toying with 'High Jack' and 'Jackrilege' before setting on 'Master of Nu'un'.",
+   "location": "Tower of Trades",
+   "fire": 100,
+   "ice": 100,
+   "wind": 50,
+   "earth": 125,
+   "light": 125,
+   "dark": 50,
+   "blast": 100,
+   "illus": 25,
+   "drnmp": 200,
+   "silent": 25,
+   "petri": 25,
+   "atkdown": 25,
+   "defdown": 100,
+   "agidown": 50,
+   "mrdown": 50,
+   "attract": 5
+  }
+ ],
+ "kanji": "魔神ジャダーマ",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/58/DQIX_Master_Of_Nuun.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

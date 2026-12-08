@@ -1,0 +1,45 @@
+{
+ "name": "Prime slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Prime_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Prime Slime",
+   "console": "DS",
+   "hp": 914,
+   "mp": 24,
+   "attack": 445,
+   "defense": 375,
+   "agility": 432,
+   "experience": 5600,
+   "gold": 178,
+   "droppedItem": "Valkyrie sword (common, 1/64); Falcon blade (rare, 1/128)",
+   "skills": "Multislash; Thunder Slash",
+   "spells": "Oomph",
+   "family": "Slime",
+   "bestiaryNumber": 252,
+   "description": "Legendary slime soldiers who amplify their attack with Oomph, and whose lightning speed lets them attack twice on the trot.; ; Rumors abound about these brutal blobs. Some say they're heaven-sent, others that they're the saviors of slimekind.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "デンガー",
+ "romanji": "Dengā",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/2c/DQIX_Prime_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

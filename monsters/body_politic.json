@@ -1,0 +1,63 @@
+{
+ "name": "Body politic",
+ "source": "https://dragon-quest.org/w/index.php?title=Body_politic",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Body politic",
+   "kanji": "フーラー",
+   "romanji": "Fura",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f3/HQDQ8-223.gif"
+   ],
+   "hp": 564,
+   "mp": 0,
+   "exp": 320,
+   "gold": 60,
+   "attack": 185,
+   "defense": 170,
+   "agility": 104,
+   "bestiaryNumber": "#223",
+   "family": "Humanoid",
+   "description": "The huge and sluggish body politic resists all but the most dedicated attacks.",
+   "locations": "Heavenly Dais",
+   "items": "Hard cheese 1/16; Magic armour 1/64",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "25%",
+   "flame-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "15%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "フーラー",
+ "romanji": "Fura",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5c/DQVIII_Body_Politic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

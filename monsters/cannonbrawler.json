@@ -1,0 +1,59 @@
+{
+ "name": "Cannonbrawler",
+ "source": "https://dragon-quest.org/w/index.php?title=Cannonbrawler",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Cannonbrawler",
+   "kanji": "ランドセーラー",
+   "romanji": "Randosera",
+   "hp": 1360,
+   "mp": 430,
+   "attack": 690,
+   "defense": 380,
+   "wisdom": 350,
+   "agility": 460,
+   "bestiary": "#373",
+   "rank": "F",
+   "in-game-description": "Now their ships are sunk, these salty seafarers are trying to regain their land legs. The urge to roam remains strong for some though, who now dream of traversing the world on the back of their trusty cannons",
+   "talents": "Bang Afficionado (lv. 1); Wisdom Booster I (lv. 20); Sleep Suppressor (lv. 40)",
+   "traits": "Rando-Muster (lv. 1); Bangmeister (lv. 20); Ultra Crafty Banger (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Über Zombiesbane (lv. 1); Last Gasp (lv. 60)",
+   "habitat": "Circle of Fortitude - Every Echelon ()",
+   "items": "Rockbomb shard (Common); Seed of strength (Rare)",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "25%",
+   "ice-resist": "0%",
+   "electricity-resist": "-25%",
+   "light-resist": "-25%",
+   "dark-resist": "75%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "50%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "-25%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "ランドセーラー",
+ "romanji": "Randosera",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e6/Cannonbrawler_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

@@ -1,0 +1,61 @@
+{
+ "name": "Goomulonimbus",
+ "source": "https://dragon-quest.org/w/index.php?title=Goomulonimbus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Goomulonimbus",
+   "kanji": "ふうらいスライム",
+   "romanji": "Fū rai suraimu",
+   "hp": 1340,
+   "mp": 430,
+   "attack": 590,
+   "defense": 260,
+   "wisdom": 450,
+   "agility": 610,
+   "bestiary": "#057",
+   "rank": "B",
+   "in-game-description": "These two are no fair-weather friends――their goo-natured bond is based on a shared love of summoning storms of wind and lightning. Watch out whenever you hear the pounding of drums――that steady tempo might just mean a tempest is coming",
+   "talents": "Vagabond",
+   "traits": "Wooshmeister, Rando-Accel, Ultra Crafty Zapper",
+   "ltraits": "Tactical Genius, Supreme Sidestepper, Collective Punishment",
+   "habitat": "Circle of Caprice, upper echelon",
+   "items": "Medical herb; Blackout earrings",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "0%",
+   "wind-resist": "100%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "50%",
+   "stun-resist": "25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ふうらいスライム",
+ "romanji": "Fū rai suraimu",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/1/11/DQM3_Goomulonimbus_Art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": [
+  "Japanese mythology",
+  "Slimes"
+ ]
+}

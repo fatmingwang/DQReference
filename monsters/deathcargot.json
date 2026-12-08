@@ -1,0 +1,68 @@
+{
+ "name": "Deathcargot",
+ "source": "https://dragon-quest.org/w/index.php?title=Deathcargot",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Deathcargot",
+   "kanji": "つのうしがい",
+   "romanji": "Tsuno ushi gai",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c1/Hornsnail.gif"
+   ],
+   "hp": 32,
+   "mp": 4,
+   "exp": "12 (PS1); 18(3DS)",
+   "gold": "8 (PS1); 12 (3DS)",
+   "attack": 20,
+   "defense": 21,
+   "agility": 8,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#221",
+   "spells": "Crack",
+   "skills": "Body Slam (125% damage); Defending Champion",
+   "locations": "Ocean; Wetlock (during the flood); Cave to Another World (water area)",
+   "items": "Medicinal herb 1/64",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "90%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "15%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "50%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "つのうしがい",
+ "romanji": "Tsuno ushi gai",
+ "old": "HornSnail",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5a/DQVII_Deathcargot.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "name": "Nemeslime",
+ "source": "https://dragon-quest.org/w/index.php?title=Nemeslime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Nemeslime",
+   "family": "Slime",
+   "rank": "S",
+   "size": "S",
+   "weapons": "Swords, Axes, Spears, Staves",
+   "traits": "Tactical Trooper, Imposing",
+   "resistances": "Vulnerable to Frizz and Paralysis, Immune to Crack, Sag, and Sap, Reflects Whack",
+   "skill": "Reaper",
+   "location": "-",
+   "breeding chart": "-"
+  },
+  {
+   "game": "DQMJ2P",
+   "template": "Enemy",
+   "name": "Nemeslime",
+   "console": "DS",
+   "hp": 660,
+   "mp": 400,
+   "bestiaryNumber": 294
+  }
+ ],
+ "kanji": "死神スライダーク",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7d/DQMJ2_Pro_Nemeslime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

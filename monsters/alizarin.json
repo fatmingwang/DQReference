@@ -1,0 +1,71 @@
+{
+ "name": "Alizarin",
+ "source": "https://dragon-quest.org/w/index.php?title=Alizarin",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Alizarin",
+   "kanji": "覇海軍王ジャコラ",
+   "romanji": "Ha kaigun-ō jakora",
+   "bestiaryNumber": "#293",
+   "family": "Dragon",
+   "description": "This Spectral Sentinel and de facto ruler of the seas is so massive that anyone attacked by him remembers little other than an enormous red mass blocking everything else from view.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b3/Alizarin_XI_sprite.png"
+   ],
+   "hp": 4800,
+   "mp": 999,
+   "attack": 380,
+   "defense": 320,
+   "agility": 60,
+   "exp": 18000,
+   "gold": 12000,
+   "spells": "Deceleratle; Maelstrom (wind damage)",
+   "skills": "Crimson Mist (party damage increased by 50%); Hellfire Howl; Rocks the boat (damages and stuns party)",
+   "items": "None",
+   "locations": "Fixed encounters",
+   "evasion": "0/64",
+   "fire-resist": "-110%",
+   "ice-resist": "25%",
+   "wind-resist": "-110%",
+   "rock-resist": "25%",
+   "light-resist": "-110%",
+   "dark-resist": "-150%",
+   "zap-resist": "-200%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "0%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "覇海軍王ジャコラ",
+ "romanji": "Ha kaigun-ō jakora",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c2/DQXI_Alizarin.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

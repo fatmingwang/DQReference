@@ -1,0 +1,59 @@
+{
+ "name": "Voodoo gooroo",
+ "source": "https://dragon-quest.org/w/index.php?title=Voodoo_gooroo",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Voodoo gooroo",
+   "kanji": "ビビンバー",
+   "romanji": "Bibinba",
+   "bestiaryNumber": 110,
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/65/Voodoogooroo_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/a/af/Voodoo_gooroo_ds.png"
+   ],
+   "hp": 100,
+   "mp": 6,
+   "attack": 120,
+   "defense": 70,
+   "agility": 57,
+   "exp": 211,
+   "gold": 88,
+   "spells": "Drain Magic; Sizzle",
+   "skills": "Occasionally acts twice; Sweet Breath",
+   "item": "Staff of Salvation( 1/128)",
+   "locations": "Royal Crypt; Colossus",
+   "evasion": "1/64",
+   "frizz-resist": "75%",
+   "sizz-resist": "75%",
+   "bang-resist": "100%",
+   "crack-resist": "100%",
+   "woosh-resist": "75%",
+   "zap-resist": "25%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "0%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "25%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ビビンバー",
+ "romanji": "Bibinba",
+ "old": "Bebanbar (DQ IV NES)",
+ "first_game": "Dragon Quest IV",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d3/Voodoo_gooroo_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

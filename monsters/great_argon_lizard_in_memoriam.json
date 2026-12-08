@@ -1,0 +1,38 @@
+{
+ "name": "Great Argon Lizard in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Great_Argon_Lizard_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Great Argon Lizard in Memoriam",
+   "kanji": "追憶のアルゴン",
+   "romanji": "Tsuioku no arugon",
+   "hp": 6950,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 615,
+   "defense": 160,
+   "agility": 154,
+   "bestiaryNumber": 317,
+   "family": "Special (Dragon)",
+   "skills": "Acts thrice per turn; Desperate attack; Leaps into the air and attacks (125% damage); Mows down the party; War Cry",
+   "locations": "Memories Lane",
+   "items": "Seed of strength"
+  }
+ ],
+ "kanji": "追憶のアルゴン",
+ "romanji": "Tsuioku no arugon",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Dragons"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "name": "Hood squid",
+ "source": "https://dragon-quest.org/w/index.php?title=Hood_squid",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "HoodSquid",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7b/Hoodsquid.png"
+   ],
+   "level": 45,
+   "hp": "6/10",
+   "mp": "6/10",
+   "attack": "6/10",
+   "defense": "6/10",
+   "wisdom": "4/10",
+   "agility": "5/10",
+   "family": "Water",
+   "in-game-description": "Hides its ugly body in a hood.",
+   "abilities": "BiAttack, CallHelp, LureDance",
+   "habitat": "West Cape Cave",
+   "breeding": "CancerMan x EvilWand, WhaleMage",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Weak",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Weak",
+   "rock-resist": "Weak",
+   "zap-resist": "None",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "None",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "Weak",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "Weak",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Weak",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "イカずきん",
+ "romanji": "Ika zukin",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dc/DQM2_Hood_Squid.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

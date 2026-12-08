@@ -1,0 +1,81 @@
+{
+ "name": "Spiked club",
+ "source": "https://dragon-quest.org/w/index.php?title=Spiked_club",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Spiked club",
+   "kanji": "とげこんぼう",
+   "romanji": "Toge konbō",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0c/Tact_Spiked_Club.png"
+   ],
+   "family": "Beast",
+   "role": "Attack",
+   "lvl": 105,
+   "hp": 686,
+   "mp": 207,
+   "move": "2-3",
+   "attack": 350,
+   "defense": 281,
+   "agility": 286,
+   "wisdom": 100,
+   "weight": 20,
+   "bskill1": "Muster Strength",
+   "bskill2": "Crush Stomp*",
+   "bskill3": "N/a",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Crush Stomp Potency +5% / Stats Up",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Crush Stomp Potency +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "ATK +3",
+   "bperk2": "Crush Stomp Potency +2%",
+   "bperk3": "N/a",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Super Weak",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "とげこんぼう",
+ "romanji": "Toge konbō",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/44/DQMJ3_Spiked_Club.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Faeries",
+  "Rarefied monsters"
+ ]
+}

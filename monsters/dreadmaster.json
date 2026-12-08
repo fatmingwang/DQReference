@@ -1,0 +1,47 @@
+{
+ "name": "Dreadmaster",
+ "source": "https://dragon-quest.org/w/index.php?title=Dreadmaster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f7/Dreadmaster_DQIX_DS.png"
+   ],
+   "name": "Dreadmaster",
+   "console": "DS",
+   "kanji": "魔教師エルシオン",
+   "romanji": "Devilish Master El Shion",
+   "hp": 1680,
+   "mp": 255,
+   "attack": 160,
+   "defense": 170,
+   "agility": 125,
+   "experience": 10000,
+   "gold": 2550,
+   "droppedItem": "Sage's elixir (100%)",
+   "skills": "Double Trouble, Psyche Up",
+   "spells": "Zammle, Crackle",
+   "family": "Humanoid",
+   "bestiaryNumber": 267,
+   "locations": "Swinedimples Academy - The Old School",
+   "description": "Harsh master of old-fashioned teaching techniques who held his extra-curricular sessions in the basement of Swinedimples. He built his academy in the wintry wasteland to toughen up his pupils. The cheap land prices didn't hurt, either...",
+   "silent": 25,
+   "attract": 5,
+   "mrdown": 75
+  }
+ ],
+ "kanji": "魔教師エルシオン",
+ "romanji": "Devilish Master El Shion",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/95/Dreadmaster.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

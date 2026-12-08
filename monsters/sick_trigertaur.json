@@ -1,0 +1,41 @@
+{
+ "name": "Sick trigertaur",
+ "source": "https://dragon-quest.org/w/index.php?title=Sick_trigertaur",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Main series",
+   "name": "Sick trigertaur",
+   "console": "DS",
+   "hp": 480,
+   "mp": 32,
+   "attack": 208,
+   "defense": 222,
+   "agility": 156,
+   "experience": 3600,
+   "gold": 195,
+   "droppedItem": "Horse manure (common, 1/16); Partisan (rare, 1/128)",
+   "skills": "Whistle; Party Pooper",
+   "spells": "Boom",
+   "family": "Beast",
+   "bestiaryNumber": 203,
+   "description": "They enjoy attacks that damage all enemies like Party Pooper and Boom, and like to rub it in by whistling at weakened foes.; Believed until not long ago that they could change forms by holding their tridents aloft and shouting out 'Traaansfooorm!'",
+   "locations": "Realm of the Mighty; Lonely Coast (high ground); Newid Isle (high ground); Grotto"
+  }
+ ],
+ "kanji": "キマライガー",
+ "romanji": "Chimaeliger",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6e/DQIX_Sick_Trigertaur.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

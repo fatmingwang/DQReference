@@ -1,0 +1,62 @@
+{
+ "name": "WarMantis",
+ "source": "https://dragon-quest.org/w/index.php?title=WarMantis",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b8/Warmantis.png"
+   ],
+   "level": 50,
+   "hp": "7/10",
+   "mp": "6/10",
+   "attack": "7/10",
+   "defense": "5/10",
+   "wisdom": "4/10",
+   "agility": "6/10",
+   "family": "Bug",
+   "in-game-description": "Stabs and hacks with its scythes.",
+   "abilities": "GigaSlash, Shears, VacuSlash",
+   "habitat": "Sky World (Cobi's Journey)",
+   "breeding": "Sickler x Devil family",
+   "frizz-resist": "Weak",
+   "sizz-resist": "None",
+   "fire-breath-resist": "Weak",
+   "bang-resist": "None",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Weak",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Weak",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "Weak",
+   "drain-resist": "Weak",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "Weak",
+   "decelerate-resist": "Weak",
+   "fizzle-resist": "Weak",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "Weak",
+   "gobstopper-resist": "Weak",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "カマキリせんし",
+ "romanji": "Horn Beedle",
+ "first_game": "DQM2}",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

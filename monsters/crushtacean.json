@@ -1,0 +1,69 @@
+{
+ "name": "Crushtacean",
+ "source": "https://dragon-quest.org/w/index.php?title=Crushtacean",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Crushtacean",
+   "kanji": "ダークペスカトレ",
+   "bestiaryNumber": "#517",
+   "family": "Nature",
+   "description": "Unrivalled in both ferocity and greed by any other creatures of the deep, they empty the ocean wherever they go of all creatures great and small",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/61/Crushtacean_XI_Sprite.png"
+   ],
+   "hp": 766,
+   "mp": 52,
+   "attack": 265,
+   "defense": 545,
+   "agility": 184,
+   "exp": 3203,
+   "gold": 208,
+   "spells": "Kabuff",
+   "skills": "Acts thrice per turn; Blocks attacks with its claws; Burning Breath; Desperate Attack; Slashes with its claws (125% damage)",
+   "items": "Pitch pearl 1/8; Spectralite 1/32",
+   "locations": "Insula Borealis, third act; Far reaches of the northern sea, third act",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "rock-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "-150%",
+   "drain-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "0%",
+   "charm-resist": "100%",
+   "beguile-resist": "50%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ダークペスカトレ",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/6/63/Crushtacean_official_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Crustaceans"
+ ]
+}

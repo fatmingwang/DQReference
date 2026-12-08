@@ -1,0 +1,100 @@
+{
+ "name": "Godsteed",
+ "source": "https://dragon-quest.org/w/index.php?title=Godsteed",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/23/Godsteed_IX.png"
+   ],
+   "name": "Godsteed",
+   "console": "DS",
+   "hp": 686,
+   "mp": 20,
+   "attack": 575,
+   "defense": 566,
+   "agility": 415,
+   "experience": 6000,
+   "gold": 200,
+   "droppedItem": "Horse manure (common, 1/8); Friendly fan (rare, 1/256)",
+   "skills": "Attacks twice per round.; Blinding Flash; Lullab-Eye",
+   "family": "Beast",
+   "bestiaryNumber": 216,
+   "description": "It's said that when their crystal-clear eyes shine, even the most grizzled veterans will be laid to rest. Beware their bright breath.; ; The shoes that guard their hooves are incredible artefacts made from the same material as platinum king jewels' crowns.",
+   "locations": "Grotto"
+  },
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Godsteed",
+   "kanji": "レジェンドホース",
+   "bestiaryNumber": "#601",
+   "family": "Beast",
+   "description": "If ever you should hear thundering hooves but see no horse in sight, a great blast of wind is sure to follow, heralding the arrival of the godsteed.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5e/Godsteed_XI_sprite.png"
+   ],
+   "hp": 768,
+   "mp": 37,
+   "attack": 327,
+   "defense": 343,
+   "agility": 254,
+   "exp": 2038,
+   "gold": 107,
+   "spells": "Kaswooshle; Co-Kaswooshle",
+   "skills": "Becomes pepped up; Blessed Breath; Whinny",
+   "items": "Horse manure 1/16; Meteorite bracer 1/256",
+   "locations": "The Fierce Forest, third act; Ruby Path of Doom, Definitive Edition only",
+   "evasion": "N/A",
+   "fire-resist": "50%",
+   "ice-resist": "-125%",
+   "wind-resist": "0%",
+   "rock-resist": "25%",
+   "light-resist": "50%",
+   "dark-resist": "-125%",
+   "zap-resist": "25%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "50%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "100%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "レジェンドホース",
+ "romanji": "Legend Horse",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1d/DQIX_Godsteed.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest X",
+  "Dragon Quest XI",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers",
+  "Equine"
+ ],
+ "categories": [
+  "Japanese mythology"
+ ]
+}

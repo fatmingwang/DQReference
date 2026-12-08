@@ -1,0 +1,78 @@
+{
+ "name": "Emerald king slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Emerald_king_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Emerald king slime",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/98/Emerald_king_slime_DQTR_portrait.jpg"
+   ],
+   "treasure": 3,
+   "safekeeping": "90%",
+   "bestiaryNumber": "#37",
+   "family": "Slime",
+   "trivia": "A slime with a colour that's sparkling green; They adore their bodies and want to be seen; Other slimes get jealous of their gemstone sheen",
+   "habitats": "See below",
+   "hp1": 62,
+   "mp1": 17,
+   "strength1": 21,
+   "defence1": 12,
+   "deftness1": 12,
+   "magic1": 13,
+   "hp2": 1001,
+   "mp2": 500,
+   "strength2": 350,
+   "defence2": 433,
+   "deftness2": 285,
+   "magic2": 430,
+   "ability1": "Crystal Crusher",
+   "ability2": "Gum Drop",
+   "ability3": "Kabuff",
+   "ability4": "Kadonkle",
+   "ability5": "King's Gambit",
+   "ability6": "Omniheal",
+   "daname": "Blizzard of Ooze",
+   "target": "Area",
+   "element": "Ice",
+   "trait1": "Attention Seeker",
+   "trait2": "Glutton for Punishment",
+   "trait3": "Safety First",
+   "trait4": "Shiny Skin",
+   "trait5": "Slippery skin",
+   "fire-resist": "Normal",
+   "water-resist": "Normal",
+   "wind-resist": "Strong",
+   "earth-resist": "Weak",
+   "explosion-resist": "Normal",
+   "ice-resist": "Strong",
+   "electricity-resist": "Strong",
+   "gravity-resist": "Weak",
+   "light-resist": "Strong",
+   "dark-resist": "Weak",
+   "slash-resist": "Quite strong",
+   "impact-resist": "Quite strong",
+   "piercing-resist": "Quite strong",
+   "sleep-resist": "Quite strong",
+   "stun-resist": "Strong",
+   "poison-resist": "Weak",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "キングエメラルド",
+ "romanji": "Kingu emerarudo",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fe/Emerald_king_slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Bejeweled monsters"
+ ]
+}

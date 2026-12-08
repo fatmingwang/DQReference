@@ -1,0 +1,65 @@
+{
+ "name": "Abominape",
+ "source": "https://dragon-quest.org/w/index.php?title=Abominape",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Abominape",
+   "kanji": "スノーエイプ",
+   "romanji": "Sunōeipu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/55/HQDQ8-166.gif"
+   ],
+   "hp": 186,
+   "mp": 0,
+   "exp": 202,
+   "gold": 24,
+   "attack": 128,
+   "defense": 110,
+   "agility": 89,
+   "bestiaryNumber": "#166",
+   "family": "Beast",
+   "description": "Ape monsters with fur as white as a blizzard. They pack snow into iceballs and furiously hurl them at enemies. Needless to say, their temper is hotter than their habitat.",
+   "spells": "None",
+   "skills": "Desperate attack; Hurl clumps of ice (44~68 damage); Stares blankly into space (wastes turn)",
+   "locations": "Blizzard Peaks",
+   "items": "Giant mallet 1/32; Chilly cheese 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "50%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "スノーエイプ",
+ "romanji": "Sunōeipu",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/eb/DQVIII_Abominape.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

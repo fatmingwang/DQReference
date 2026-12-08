@@ -1,0 +1,81 @@
+{
+ "name": "Alphyn",
+ "source": "https://dragon-quest.org/w/index.php?title=Alphyn",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Alphyn",
+   "kanji": "キマイラロード",
+   "romanji": "Kimairarōdo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/be/DQT_Alphyn.png"
+   ],
+   "family": "Beast",
+   "role": "Magic",
+   "lvl": 120,
+   "hp": 722,
+   "mp": 356,
+   "move": 4,
+   "attack": 258,
+   "defense": 230,
+   "agility": 416,
+   "wisdom": 303,
+   "weight": 35,
+   "bskill1": "Bang",
+   "bskill2": "Burst Blast*",
+   "bskill3": "Compressed Boom*",
+   "askill1": "Instant Spell Reflect/Stats Up",
+   "askill2": "Frizz Res +25/Stats Up",
+   "askill3": "Compressed Boom Potency +5%/Stats Up",
+   "askill4": "Sizz Res +25/Stats Up",
+   "askill5": "Compressed Boom Potency +5%/Stats Up",
+   "lperk1": "Raises spell potency of beast allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "WIS +10",
+   "bperk2": "Max MP +10",
+   "bperk3": "Compressed Boom Potency +2%",
+   "aperk1": "Instant Spell Reflect: Grants a barrier that reflects spells for 2 turns at battle start.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Super Weak",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Immune",
+   "blind-resist": "Half Res",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "キマイラロード",
+ "romanji": "Kimairarōdo",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f0/DQIX_Alphyn.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

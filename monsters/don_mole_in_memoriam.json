@@ -1,0 +1,38 @@
+{
+ "name": "Don Mole in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Don_Mole_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Don Mole in Memoriam",
+   "kanji": "追憶のモグーラ",
+   "romanji": "Tsuioku no mogūra",
+   "hp": 6400,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 532,
+   "defense": 176,
+   "agility": 164,
+   "bestiaryNumber": 315,
+   "family": "Special (Beast)",
+   "skills": "Acts twice per turn; Desperate attack; Shakes the ground in fury.; Performance; Calls for backup. (Soul Mole in Memoriam)",
+   "locations": "Memories Lane",
+   "items": "Seed of resilience"
+  }
+ ],
+ "kanji": "追憶のモグーラ",
+ "romanji": "Tsuioku no mogūra",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Beasts",
+  "Dragon Quest VIII bosses"
+ ]
+}

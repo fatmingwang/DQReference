@@ -1,0 +1,74 @@
+{
+ "name": "Harmachis",
+ "source": "https://dragon-quest.org/w/index.php?title=Harmachis",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Harmachis",
+   "kanji": "アスタロト",
+   "romanji": "Asutaroto",
+   "bestiaryNumber": "#408",
+   "family": "Demon & Floating",
+   "description": "Capable commanders who are able to oversee of a great many MFamiliess. They're easily worth a thousand standard soldiers, and are always on the lookout for foes worthy of their warlike attentions.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/ca/Harmachis_XI_sprite.png"
+   ],
+   "hp": 4148,
+   "mp": 160,
+   "attack": 405,
+   "defense": 334,
+   "agility": 89,
+   "exp": 7200,
+   "gold": 2400,
+   "spells": "Kafrizzle",
+   "skills": "Acts twice per turn.; Becomes Pepped up]; Crashes weapon down. (125% damage); Desperate attack; Muster Strength",
+   "items": "Gold bar (100%); Apollo's axe 1/8",
+   "locations": "Hotto Steppe, southern whale weigh station (Third Act); Cave to Rendarak",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "25%",
+   "rock-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "50%",
+   "poison-resist": "0%",
+   "paralysis-resist": "50%",
+   "fuddle-resist": "50%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "50%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "75%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "50%",
+   "beguile-resist": "50%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "アスタロト",
+ "romanji": "Asutaroto (Astaroth)",
+ "old": "None",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fc/Harmachis_XI_model.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest X",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

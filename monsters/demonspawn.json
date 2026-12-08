@@ -1,0 +1,60 @@
+{
+ "name": "Demonspawn",
+ "source": "https://dragon-quest.org/w/index.php?title=Demonspawn",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Demonspawn",
+   "kanji": "デーモンスピリット",
+   "romanji": "Dēmonsupiritto",
+   "bestiaryNumber": "#148",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2c/Demonspawn_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/a/a8/Demonspawn_ds.png"
+   ],
+   "hp": 180,
+   "mp": 28,
+   "attack": 135,
+   "defense": 170,
+   "agility": 80,
+   "exp": 586,
+   "gold": 247,
+   "spells": "Fizzle; Kasnooze; Snub",
+   "skills": "Calls for backup (Demonspawn); Paralysis Attack; War Cry; Lingering Malhaze",
+   "item": "Cloak of evasion( 1/256)",
+   "locations": "Doorway to Nadiria; Nadiria Watchtower; Fungeon 4",
+   "evasion": "1/8",
+   "frizz-resist": "25%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "75%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "100%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "デーモンスピリット",
+ "romanji": "Dēmonsupiritto",
+ "old": "Spite Spirit (IV NES)",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/90/DQIV_Demonspawn.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Rivals"
+ ],
+ "categories": []
+}

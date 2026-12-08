@@ -1,0 +1,37 @@
+{
+ "name": "Gallows giant",
+ "source": "https://dragon-quest.org/w/index.php?title=Gallows_giant",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI",
+   "template": "Enemy",
+   "name": "Gallows giant",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4b/Sorrowgiant.gif"
+   ],
+   "console": "DS",
+   "hp": 2800,
+   "mp": 0,
+   "attack": 220,
+   "defense": 150,
+   "agility": 115,
+   "experience": 6300,
+   "gold": 580,
+   "droppedItem": "Mini medal",
+   "skills": "Desperate attack; Lightning; War Cry",
+   "locations": "Gallows Moor"
+  }
+ ],
+ "kanji": "悲しみの巨人",
+ "romanji": "Kanashimi no Kyojin",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest VI bosses"
+ ]
+}

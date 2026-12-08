@@ -1,0 +1,63 @@
+{
+ "name": "Prestidigitator (Dragon Quest V)",
+ "source": "https://dragon-quest.org/w/index.php?title=Prestidigitator_%28Dragon_Quest_V%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Prestidigitator",
+   "bestiaryNumber": 18,
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a9/Prestidigitator_DQV_SNES.gif",
+    "https://dragon-quest.org/w/images/6/63/Prestidigitator_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/8/8e/Prestidigitator_DQV_DS.png"
+   ],
+   "hp": 30,
+   "mp": 9,
+   "attack": 21,
+   "defense": 17,
+   "agility": 19,
+   "exp": 18,
+   "gold": 20,
+   "tameRate": "1/2",
+   "spells": "Crack; Fizzle; Kabuff",
+   "skills": "None",
+   "item": "Magic water 1/32",
+   "locations": "Faerie Lea; Winter Palace; Coburg area (G1); Lodestar Harbour area; Scary Lair; Zoomingale area",
+   "evasion": "1/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "drain-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "まほうつかい",
+ "romanji": "Mahōtsukai",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/64/DQV_DS_Prestidigitator.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

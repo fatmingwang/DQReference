@@ -1,0 +1,148 @@
+{
+ "name": "Brainy badboon",
+ "source": "https://dragon-quest.org/w/index.php?title=Brainy_badboon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Brainy badboon",
+   "kanji": "ヒババンゴ",
+   "romanji": "Hibabango",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/d/da/DQ2_Hibabango.png"
+     ],
+     "hp": 60,
+     "mp": "Infinite",
+     "exp": 81,
+     "gold": 83,
+     "attack": 74,
+     "defense": 29,
+     "agility": 52,
+     "spells": "Dazzle; Kasap",
+     "locations": "Slewse area; Burrowell area; Rendarak",
+     "item": "Chain mail 1/8",
+     "evasion": "1/32",
+     "fire-resist": "0/7",
+     "dazzle-resist": "4/7",
+     "snooze-resist": "2/7",
+     "thwack-resist": "3/7",
+     "fizzle-resist": "1/7",
+     "kasap-resist": "2/7"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/c/cd/DQ2_SNES_Hibabango.png",
+      "https://dragon-quest.org/w/images/b/ba/DQ2_GBC_Hibabango.png",
+      "https://dragon-quest.org/w/images/6/63/DQ2_IOS_Brainy_badboon.png",
+      "https://dragon-quest.org/w/images/f/fe/Brainy_Badboon.webp"
+     ],
+     "hp": 60,
+     "mp": 3,
+     "exp": 81,
+     "gold": 83,
+     "attack": 74,
+     "defense": 29,
+     "agility": 52,
+     "spells": "Dazzle; Kasap",
+     "item": "Chain mail 1/8",
+     "evasion": "1/32",
+     "fire-resist": "0/7",
+     "dazzle-resist": "1/7",
+     "snooze-resist": "1/7",
+     "thwack-resist": "3/7",
+     "fizzle-resist": "1/7",
+     "kasap-resist": "0/7"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Brainy badboon",
+   "kanji": "ヒババンゴ",
+   "romanji": "Hibabango",
+   "bestiaryNumber": "#126",
+   "family": "Beast",
+   "description": "So strong that it can often be seen smashing down trees with its trunk-like arms―having taken the moniker bestowed upon it by its fellow badboons as a slight against its brawn",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/91/Brainy_badboon_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 370,
+   "mp": 24,
+   "exp": 841,
+   "gold": 20,
+   "attack": 204,
+   "defense": 288,
+   "agility": 101,
+   "spells": "Dazzle; Kasap",
+   "skills": "Critical Hit",
+   "item": "Medicinal herb (1/64)",
+   "steal": "Coagulant (1/8)",
+   "locations": "South-Western Slewse region; Slewse region",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "0%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  },
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/92/Brainybadboon_DQIX_DS.png"
+   ],
+   "name": "Brainy badboon",
+   "console": "DS",
+   "hp": 150,
+   "mp": 16,
+   "attack": 120,
+   "defense": 99,
+   "agility": 95,
+   "experience": 800,
+   "gold": 108,
+   "droppedItem": "Magic beast hide (common, 1/32); Raging ruby (rare, 1/64)",
+   "spells": "Dazzle; Kasap",
+   "family": "Beast",
+   "bestiaryNumber": 117,
+   "description": "Astute apes that weaken enemies with Dazzle and Kasap, then smack them silly. Whistle if you want to get them worked up.; ; Big badboons who've breakfasted on raging rubies, giving them superhuman strength and a brain boost to boot.",
+   "locations": "Iluugazar Plains; Mt. Ulzuun; Grotto"
+  }
+ ],
+ "kanji": "ヒババンゴ",
+ "romanji": "Hibabango",
+ "old": "Hibabango (DQII NES and GBC)",
+ "first_game": "Dragon Quest II",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/13/DQII_Brainy_Badboon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders 2",
+  "Dragon Quest II",
+  "Dragon Quest II HD-2D Remake",
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Dragon Quest Builders 2 bosses",
+  "Dragon Quest Tact monsters"
+ ]
+}

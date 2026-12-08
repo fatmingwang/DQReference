@@ -1,0 +1,94 @@
+{
+ "name": "Ice sculpture",
+ "source": "https://dragon-quest.org/w/index.php?title=Ice_sculpture",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Ice sculpture",
+   "kanji": "うごくひょうぞう",
+   "romaji": "Ugoku hyōzō",
+   "listNumber": "#076",
+   "fieldNotes": "Sinister statues carved from ice and animated with arcane energies. They're colder than stone, and twice as tough. They guard the entrance to Mt. Neverest, but secretly wish they could be stationed somewhere a bit more balmy.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/df/Ice_sculpture_DQH2.png"
+   ],
+   "exp": 5000,
+   "gold": "100g",
+   "markedVersion": "Yes",
+   "item": "Ice crystal",
+   "locations": "The Frosty Foothills"
+  },
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Ice Sculpture",
+   "kanji": "うごくひょうぞう",
+   "romanji": "Ugoku hyōzō",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/07/DQT_Ice_Sculpture.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 983,
+   "mp": 232,
+   "move": "2-3",
+   "attack": 446,
+   "defense": 503,
+   "agility": 371,
+   "wisdom": 162,
+   "weight": 35,
+   "bskill1": "Ram",
+   "bskill2": "Insulatle*",
+   "bskill3": "Frozen Multifists*",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Frozen Multifists Potency +5% / Stats Up; Rare Insulate: Rarely greatly raises Breath Res for 4 turns at action start.",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Multifists Potency +5% / AGL +20 / Stats Up",
+   "lperk1": "Raises Crack-type physical potency by 10% for everyone in a 5x5 square around it including the leader.",
+   "bperk1": "Max HP +20",
+   "bperk2": "ATK +10",
+   "bperk3": "Frozen Multifists Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Normal",
+   "poison-resist": "Immune",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Half Res",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "うごくひょうぞう",
+ "romanji": "Ugoku hyōzō",
+ "old": "None",
+ "first_game": "Dragon Quest Heroes II",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/0/07/DQT_Ice_Sculpture.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes II",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Walk"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

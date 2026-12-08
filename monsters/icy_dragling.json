@@ -1,0 +1,80 @@
+{
+ "name": "Icy dragling",
+ "source": "https://dragon-quest.org/w/index.php?title=Icy_dragling",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Icy dragling",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/ff/Icy_dragling_dqtr_portrait.jpg"
+   ],
+   "treasure": 2,
+   "safekeeping": "100%",
+   "bestiaryNumber": "#69",
+   "family": "Dragon",
+   "trivia": "Pretty little dragons that like to amuse; When they eat ice it makes their stomach bruise; They want to get thinner, which gives them the blues",
+   "habitats": "The Hinterquarters; The Snarl",
+   "hp1": 45,
+   "mp1": 25,
+   "strength1": 16,
+   "defence1": 10,
+   "deftness1": 13,
+   "magic1": 21,
+   "hp2": 700,
+   "mp2": 360,
+   "strength2": 370,
+   "defence2": 417,
+   "deftness2": 395,
+   "magic2": 417,
+   "ability1": "Bundle of Energy",
+   "ability2": "C-c-cold Breath",
+   "ability3": "Crystal Formation",
+   "ability4": "Kabuff",
+   "ability5": "Maelstrom",
+   "ability6": "Spitballing",
+   "daname": "Divine Breath",
+   "target": "Area",
+   "element": "Fire",
+   "trait1": "Counter-Debilitaro",
+   "trait2": "Shrinking Violet",
+   "trait3": "Slim Pickings",
+   "trait4": "Slippery Devil",
+   "trait5": "Strange Skin",
+   "fire-resist": "Weak",
+   "water-resist": "Quite strong",
+   "wind-resist": "Quite strong",
+   "earth-resist": "Normal",
+   "explosion-resist": "Weak",
+   "ice-resist": "Very strong",
+   "electricity-resist": "Normal",
+   "gravity-resist": "Quite strong",
+   "light-resist": "Normal",
+   "dark-resist": "Normal",
+   "slash-resist": "Normal",
+   "impact-resist": "Normal",
+   "piercing-resist": "Normal",
+   "sleep-resist": "Strong",
+   "stun-resist": "Normal",
+   "poison-resist": "Normal",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "ピクシードラゴン",
+ "romanji": "Pikushi doragon",
+ "old": "None",
+ "first_game": "Dragon Quest Treasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/82/Icy_dragling_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Treasures",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

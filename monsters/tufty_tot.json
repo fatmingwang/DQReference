@@ -1,0 +1,61 @@
+{
+ "name": "Tufty tot",
+ "source": "https://dragon-quest.org/w/index.php?title=Tufty_tot",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Tufty tot",
+   "kanji": "ケセランパセラン",
+   "romanji": "Kesaranpasaran",
+   "hp": 1310,
+   "mp": 570,
+   "attack": 470,
+   "defense": 360,
+   "wisdom": 710,
+   "agility": 540,
+   "bestiary": "#181",
+   "rank": "C",
+   "in-game-description": "These fluffy dandelion seeds seem to soothe the soul. Little is known about their origins, but some think they're the downy fuzz from flowers which sprout upon the World Tree, Yggdrasil",
+   "talents": "Pop Diva (lv. 1)",
+   "traits": "Snappy Comeback (lv. 1); Sleepy Touch (lv. 20); Hothead (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); High Heal (lv. 1); Critical Mastermind (lv. 60)",
+   "habitat": "Circle of Conquest - Upper Echelon (); Circle of Temper - Upper Echelon (); Circle of Indulgence - Upper Echelon (); Circle of Fortitude - Upper Echelon (); Circle of Caprice - Upper Echelon ()",
+   "items": "Seed of growth (Common); Phoenix philtre (Rare)",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "50%",
+   "explosion-resist": "-25%",
+   "ice-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "50%",
+   "dark-resist": "0%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "-25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ケセランパセラン",
+ "romanji": "Kesaranpasaran",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3c/DQX_Dandelion_Fluff.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

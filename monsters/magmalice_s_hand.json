@@ -1,0 +1,30 @@
+{
+ "name": "Magmalice's hand",
+ "source": "https://dragon-quest.org/w/index.php?title=Magmalice%27s_hand",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Builders",
+   "template": "DQBEnemy",
+   "name": "Magmalice's hand",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/df/Magmalice%27s_hand_builders.png"
+   ],
+   "chapter-3-hp": "50~431",
+   "chapter-3-attack": "25~36",
+   "chapter-3-defense": "0~20",
+   "chapter-3-items": "Seed of life (★★★)",
+   "chapter-3-locations": "Various"
+  }
+ ],
+ "kanji": "マグマハンド",
+ "romanji": "Maguma Aando",
+ "old": "None",
+ "art": [
+  "https://dragon-quest.org/w/images/d/df/Magmalice%27s_hand_builders.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders"
+ ],
+ "categories": []
+}

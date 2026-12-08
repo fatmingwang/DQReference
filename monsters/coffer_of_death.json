@@ -1,0 +1,62 @@
+{
+ "name": "Coffer of death",
+ "source": "https://dragon-quest.org/w/index.php?title=Coffer_of_death",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ83DSEnemy",
+   "name": "Coffer of death",
+   "hp": 444,
+   "mp": 255,
+   "exp": 510,
+   "gold": 288,
+   "attack": 200,
+   "defense": 100,
+   "agility": 300,
+   "bestiaryNumber": "#307",
+   "family": "Material",
+   "description": "A fabled chest that promises to deliver all who encounter it to the hereafter.",
+   "spells": "Thwack",
+   "skills": "Brutal strike; Sweet Breath",
+   "locations": "Altar of Wroth",
+   "items": "Seed of life 1/32",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "flame-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "50%",
+   "crack-resist": "50%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "zap-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ヘルギフト",
+ "romanji": "Herugifuto",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/cb/Coffer_of_Death_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII 3DS",
+  "Dragon Quest Walk"
+ ],
+ "categories": []
+}

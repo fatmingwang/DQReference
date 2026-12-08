@@ -1,0 +1,65 @@
+{
+ "name": "Kee",
+ "source": "https://dragon-quest.org/w/index.php?title=Kee",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Kee",
+   "kanji": "モビルライト",
+   "romanji": "Mobiruraito",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d5/HQDQ8-139.gif"
+   ],
+   "hp": 75,
+   "mp": 10,
+   "exp": 61,
+   "gold": 25,
+   "attack": 71,
+   "defense": 110,
+   "agility": 83,
+   "bestiaryNumber": 139,
+   "family": "Humanoid",
+   "description": "The pompous right arm of the mighty jabberwockee. Never misses a chance to guilt-trip jab, ber, and woc into thanking it for its healing ability.",
+   "spells": "Multiheal",
+   "skills": "None",
+   "locations": "Rydon's Tower",
+   "items": "Antidotal herb 1/16; Steel broadsword 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "25%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "0%",
+   "drain-resist": "15%"
+  }
+ ],
+ "kanji": "モビルライト",
+ "romanji": "Mobiruraito",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e1/DQVIII_Kee.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

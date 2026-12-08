@@ -1,0 +1,62 @@
+{
+ "name": "Legerdeman (Dragon Quest V)",
+ "source": "https://dragon-quest.org/w/index.php?title=Legerdeman_%28Dragon_Quest_V%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Ledgerdeman",
+   "bestiaryNumber": 52,
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fc/Legerdeman_DQV_SNES.png",
+    "https://dragon-quest.org/w/images/8/88/Legerdeman_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/1/18/Legerdeman_DQV_DS.png"
+   ],
+   "hp": 48,
+   "mp": 8,
+   "attack": 54,
+   "defense": 30,
+   "agility": 28,
+   "exp": 45,
+   "gold": 47,
+   "tameRate": "N/A",
+   "spells": "Fizzle; Sizz",
+   "skills": "Flee",
+   "item": "Magic water 1/16",
+   "locations": "Coburg castle dungeon; Abovitall Tower area",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "まどうし",
+ "romanji": "Matōshi",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a6/Legerdeman_DQV_version_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

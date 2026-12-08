@@ -1,0 +1,75 @@
+{
+ "name": "Demon overlord",
+ "source": "https://dragon-quest.org/w/index.php?title=Demon_overlord",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Demon overlord",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b5/Demonoverlord_DQVI_SNES.gif"
+   ],
+   "hp": 792,
+   "mp": 255,
+   "exp": 2160,
+   "gold": 300,
+   "attack": 370,
+   "defense": 153,
+   "agility": 170,
+   "tameRate": "NA",
+   "bestiaryNumber": 171,
+   "spells": "Occasionally starts with Bounce; Kaboom; Kazing",
+   "skills": "Freezing Blizzard; Pyre o' Fire",
+   "locations": "Slimopolis; Fungeon",
+   "items": "Magma staff 1/128",
+   "evasion": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "100%",
+   "woosh-resist": "100%",
+   "zap-resist": "25%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "50%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "50%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "デーモンキング",
+ "romanji": "Demon king",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/71/Demon_Overlord.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VI",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Battle Road II",
+  "Dragon Quest: Monster Battle Road II Legend",
+  "Dragon Quest: Monster Battle Road Victory",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses",
+  "Dragon Quest X bosses"
+ ]
+}

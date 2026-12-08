@@ -1,0 +1,66 @@
+{
+ "name": "Cutterfly",
+ "source": "https://dragon-quest.org/w/index.php?title=Cutterfly",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Cutterfly",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/cb/Evilfly.gif"
+   ],
+   "hp": 152,
+   "mp": 8,
+   "exp": 183,
+   "gold": 118,
+   "attack": 122,
+   "defense": 77,
+   "agility": 98,
+   "tameRate": "NA",
+   "bestiaryNumber": 108,
+   "spells": "Kasap",
+   "skills": "Fuddle Dance; Flee",
+   "items": "Seed of magic 1/256",
+   "evasion": "1/4",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "25%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "50%",
+   "sap-resist": "50%",
+   "poison-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "15%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "100%",
+   "burning-breath-resist": "80%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "イーブルフライ",
+ "romanji": "Ebiru furai",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c2/DQVI_DS_Cutterfly.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragons",
+  "Faeries"
+ ]
+}

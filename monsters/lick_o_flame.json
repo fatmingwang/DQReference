@@ -1,0 +1,63 @@
+{
+ "name": "Lick-o'-flame",
+ "source": "https://dragon-quest.org/w/index.php?title=Lick-o%27-flame",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Lick-o'-flame",
+   "bestiaryNumber": 171,
+   "hp": 125,
+   "mp": 0,
+   "attack": 125,
+   "defense": 115,
+   "agility": 87,
+   "exp": 550,
+   "gold": 95,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Burning Breath; Inferno",
+   "item": "Seed of life 1/64",
+   "locations": "Mt. Zugzwang; Estark's Labyrinth",
+   "evasion": "1/16",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "fire-breath-resist": "100%",
+   "bang-resist": "100%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "67%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "67%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/ba/Lick-o-flame_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/8/8d/Lick-o-flame_DQV_DS.png"
+   ]
+  }
+ ],
+ "kanji": "フレアドラゴン",
+ "romanji": "furea doragon (\"Flare Dragon\")",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e9/DQV_DS_Lick-o%27-Flame.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Ghosts"
+ ]
+}

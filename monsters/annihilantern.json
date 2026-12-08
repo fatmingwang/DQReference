@@ -1,0 +1,65 @@
+{
+ "name": "Annihilantern",
+ "source": "https://dragon-quest.org/w/index.php?title=Annihilantern",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Annihilantern",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fc/Annihilantern_DQVI_SNES.png"
+   ],
+   "hp": 192,
+   "mp": 30,
+   "exp": 396,
+   "gold": 73,
+   "attack": 167,
+   "defense": 167,
+   "agility": 135,
+   "tameRate": "NA",
+   "bestiaryNumber": "#153",
+   "spells": "Hocus Pocus; Kabuff; Oomph",
+   "skills": "Call for help (High djinks)",
+   "items": "Platinum shield 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "bang-resist": "100%",
+   "crack-resist": "100%",
+   "woosh-resist": "100%",
+   "zap-resist": "25%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "50%",
+   "sap-resist": "50%",
+   "poison-resist": "50%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "100%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "まおうのランプ",
+ "romanji": "Demon Lamp",
+ "old": "None",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/12/Annihilantern_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Arabian mythology"
+ ]
+}

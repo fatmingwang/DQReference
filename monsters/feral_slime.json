@@ -1,0 +1,60 @@
+{
+ "name": "Feral slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Feral_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Feral Slime",
+   "kanji": "ジャングラー",
+   "romanji": "Jyangura",
+   "family": "Slime family",
+   "hp": 1390,
+   "mp": 270,
+   "attack": 690,
+   "defense": 380,
+   "wisdom": 450,
+   "agility": 430,
+   "bestiary": 11,
+   "rank": "F",
+   "talents": "Fighter (Guaranteed)",
+   "traits": "Rando-Oomph (Lv. 1); Rando-Accel (Lv. 20); Poisonous Touch (Lv. 40)",
+   "ltraits": "Tactical Genius (Lv. 1); Unhealthy Advantage (Lv. 1); Adrenaline Rush (Lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "This monster does not drop items",
+   "synthesis": "X ; (The parents need to be F rank.)",
+   "fusions": "X =",
+   "fire-resist": "25%",
+   "water-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ジャングラー",
+ "romanji": "Jyangura",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7a/Feral_slime_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

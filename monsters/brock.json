@@ -1,0 +1,64 @@
+{
+ "name": "Brock",
+ "source": "https://dragon-quest.org/w/index.php?title=Brock",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Brock",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/97/Tower_sentry_sprite.png"
+   ],
+   "hp": 1300,
+   "mp": 0,
+   "attack": 115,
+   "defense": 83,
+   "agility": 8,
+   "exp": 110,
+   "gold": 0,
+   "tameRate": "N/A",
+   "bestiaryNumber": "Unnumbered boss",
+   "spells": "None",
+   "skills": "Defend; Selflessness; Mercurial Thrust",
+   "locations": "Arkbolt",
+   "items": "Seed of resilience 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "strike-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "15%",
+   "burning-breath-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "50%",
+   "sap-resist": "100%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "ホリディ",
+ "romanji": "Holiday",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "art": [
+  "https://dragon-quest.org/w/images/0/09/DQ6_human_guard_enemy_stock_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

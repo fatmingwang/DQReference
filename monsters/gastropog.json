@@ -1,0 +1,21 @@
+{
+ "name": "Gastropog",
+ "source": "https://dragon-quest.org/w/index.php?title=Gastropog",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "kanji": "デンデンがえる",
+ "romanji": "Dendengaeru",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e4/DQIX_Gastropog.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

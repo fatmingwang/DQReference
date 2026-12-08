@@ -1,0 +1,82 @@
+{
+ "name": "Lumberin' Jack",
+ "source": "https://dragon-quest.org/w/index.php?title=Lumberin%27_Jack",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Lumberin' Jack",
+   "kanji": "マッドスミス",
+   "romanji": "Maddosumisu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/00/DQT_Lumberin_Jack.png"
+   ],
+   "family": "Undead",
+   "role": "Debuff",
+   "lvl": 120,
+   "hp": 1190,
+   "mp": 377,
+   "move": "2-3",
+   "attack": 263,
+   "defense": 460,
+   "agility": 356,
+   "wisdom": 138,
+   "weight": 35,
+   "bskill1": "Shadow Ball",
+   "bskill2": "Deep Inhale*",
+   "bskill3": "Panic Breath*",
+   "askill1": "Move +1/Stats Up",
+   "askill2": "Zap Res +25/Stats Up",
+   "askill3": "Panic Breath Potency +5%/Stats Up; Stalled Gasp: Triggers Stalled Gasp when attacked and KO'd by enemy if they are within 2 to 4-space range, 1 time per battle.",
+   "askill4": "Bang Res +25/Stats Up",
+   "askill5": "Panic Breath Potency +5%/Stats Up; Confusion Success Rate +5%",
+   "lperk1": "Raises breath potency of undead allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "DEF +15",
+   "bperk3": "Panic Breath Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Half Res",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Half Res",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Super Weak",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "マッドスミス",
+ "romanji": "Maddosumisu",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f7/DQX_Lumberin%27_Jack.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Rarefied monsters",
+  "Zombie family"
+ ]
+}

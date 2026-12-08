@@ -1,0 +1,67 @@
+{
+ "name": "Chargoyle",
+ "source": "https://dragon-quest.org/w/index.php?title=Chargoyle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Chargoyle",
+   "kanji": "ベビーデビル",
+   "romanji": "Bebīdebiru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/25/Chargoyle_DQVII_PSX.png"
+   ],
+   "hp": 95,
+   "mp": 15,
+   "exp": "48 (PS1); 72 (3DS)",
+   "gold": "34 (PS1); 51 (3DS)",
+   "attack": 82,
+   "defense": 69,
+   "agility": 80,
+   "tameRate": "1/64",
+   "bestiaryNumber": 85,
+   "spells": "Sizzle",
+   "skills": "None",
+   "locations": "Pillar of Sulkk 4-6F; Nottagen Cavern; Hubble; Falls Hollow",
+   "items": "Pot lid 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "80%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ベビーデビル",
+ "romanji": "Bebīdebiru",
+ "old": "BabyDevil",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/07/DQVII_Chargoyle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

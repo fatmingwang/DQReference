@@ -1,0 +1,81 @@
+{
+ "name": "Schwarzchuld",
+ "source": "https://dragon-quest.org/w/index.php?title=Schwarzchuld",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Schwarzchuld",
+   "kanji": "シュバルツシュルト",
+   "romanji": "Shubarutsushuruto",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a5/DQT_Schwarzchuld.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 130,
+   "hp": 1118,
+   "mp": 378,
+   "move": "2-3",
+   "attack": 540,
+   "defense": 438,
+   "agility": 387,
+   "wisdom": 221,
+   "weight": 50,
+   "bskill1": "Oomph",
+   "bskill2": "Armour Harmer*",
+   "bskill3": "Icy Spinning Wheel*",
+   "askill1": "Move +1/Stats Up",
+   "askill2": "Zam Res +25/Stats Up",
+   "askill3": "Icy Spinning Wheel Potency +5%/Stats Up",
+   "askill4": "Frizz Res +25/Stats Up",
+   "askill5": "Icy Spinning Wheel Potency +5%/Stats Up",
+   "lperk1": "Lowers DEF of enemies by 20% in a 5x5 square around it.",
+   "bperk1": "Max HP +30; ATK +15",
+   "bperk2": "Desperation Oomph: Greatly raises ATK for 3 turns when HP drops under 20%, up to 1 time per battle.",
+   "bperk3": "Icy Spinning Wheel Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Half Res",
+   "poison-resist": "Immune",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "シュバルツシュルト",
+ "romanji": "Shubarutsushuruto",
+ "first_game": "DQ10",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a5/DQT_Schwarzchuld.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Battle Scanner",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Rarefied monsters"
+ ]
+}

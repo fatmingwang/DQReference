@@ -1,0 +1,69 @@
+{
+ "name": "Leery lantern",
+ "source": "https://dragon-quest.org/w/index.php?title=Leery_lantern",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Leery lantern",
+   "kanji": "おばけこぞう",
+   "romanji": "Obakekozou",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/23/Leery_Lantern_DQTact.png"
+   ],
+   "family": "Demon",
+   "role": "Defence",
+   "lvl": 120,
+   "hp": 1008,
+   "mp": 290,
+   "attack": 328,
+   "defense": 380,
+   "agility": 390,
+   "wisdom": 158,
+   "move": 2,
+   "weight": 35,
+   "bskill1": "Shove",
+   "bskill2": "Selflessness*",
+   "bskill3": "Trick and Trick*",
+   "askill1": "Stats Up / Rare HP Regen.",
+   "askill2": "Stats Up / Sizz Res +25.",
+   "askill3": "Stats Up / Trick and Trick Potency +5%.",
+   "askill4": "Stats Up / Crack Res +25.",
+   "askill5": "Stats Up / Trick and Trick Potency +5%.",
+   "lperk1": "Martial Potency +5%: Raises martial potency by 5%.",
+   "bperk1": "DEF +15",
+   "bperk2": "Max HP +20",
+   "bperk3": "Trick and Trick Potency +2%.",
+   "aperk1": "Rare HP Regen: Action start: Rarely recovers HP.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "snooze-resist": "Half Res",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Super Weak",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Immune",
+   "paralysis-resist": "Super Weak",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Normal"
+  }
+ ],
+ "first_game": "DQTact",
+ "art": [
+  "https://dragon-quest.org/w/images/2/23/Leery_Lantern_DQTact.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

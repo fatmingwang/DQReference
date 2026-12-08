@@ -1,0 +1,81 @@
+{
+ "name": "Bad egg",
+ "source": "https://dragon-quest.org/w/index.php?title=Bad_egg",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Bad egg",
+   "kanji": "タマゴロン",
+   "romanji": "Tamagoron",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d2/Badegg_DQVII_PSX.png"
+   ],
+   "hp": 150,
+   "mp": 0,
+   "exp": "30 (PS1); 45 (3DS)",
+   "gold": "28 (PS1); 42 (3DS)",
+   "attack": 60,
+   "defense": 90,
+   "agility": 78,
+   "tameRate": "1/64",
+   "bestiaryNumber": 60,
+   "skills": "Self destructs (30～45 damage); Hatches into random MFamilies",
+   "locations": "El Monumento de Pomposo; Highendreigh Tower",
+   "items": "Holy water 1/128",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "80%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "15%",
+   "army-resist": "15%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Bad egg",
+   "family": "Slime",
+   "rank": "F",
+   "size": "S",
+   "weapons": "Whips, Hammers, Claws, Staves",
+   "traits": "Crafty Gobstopper",
+   "resistances": "Immune to Woosh and Dim",
+   "skill": "Crack & Sizz",
+   "location": "-",
+   "breeding chart": "Komodo x Ghost; Slime x Dracky"
+  }
+ ],
+ "kanji": "タマゴロン",
+ "romanji": "Tamagoron",
+ "old": "Eggeron; Egg soldier",
+ "first_game": "DQ7",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0f/DQMJ2_Bad_Egg.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

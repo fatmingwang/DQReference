@@ -1,0 +1,34 @@
+{
+ "name": "Peckerel",
+ "source": "https://dragon-quest.org/w/index.php?title=Peckerel",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Peckerel",
+   "console": "DS",
+   "experience": 580,
+   "gold": 132,
+   "droppedItem": "Strong antidote (common, 1/16); Poison needle (rare, 1/64)",
+   "skills": "Assassin's Stab; Paralysis Attack",
+   "family": "Bird family",
+   "bestiaryNumber": 114,
+   "description": "They fly fast at their foes with paralysing attacks, and treat troublesome opponents to an Assassin's Stab.; They're forever forgetting the paralysing poison on the points of their tails, and itching themselves immobile by accident.",
+   "locations": "Iluugazar Plains; Mt Ulbaruun"
+  }
+ ],
+ "kanji": "アサシンエミュー",
+ "romanji": "asashin emiyū",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0f/Dq9ds_monsterart_001.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

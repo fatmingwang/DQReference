@@ -1,0 +1,35 @@
+{
+ "name": "Aquarion",
+ "source": "https://dragon-quest.org/w/index.php?title=Aquarion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Aquarion",
+   "family": "Beast",
+   "rank": "X",
+   "size": "L",
+   "weapons": "Spears, Staves",
+   "traits": "Psycho, Double Trouble, Critical Massacre, Grand Slammer",
+   "resistances": "Vulnerable to Gobstopper, Immune to Whack, Poison, Drain Magic, Confusion, Inaction, Paralysis, Sleep, and Sag",
+   "skill": "Aquarion",
+   "location": "-",
+   "breeding chart": "Megalodon x Gracos x Trode x Rhapthorne II"
+  }
+ ],
+ "kanji": "海王神",
+ "romanji": "Kaiō kami",
+ "first_game": "Dragon Quest Monsters: Joker 2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f2/DQMJ2_Aquarion_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

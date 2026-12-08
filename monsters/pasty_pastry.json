@@ -1,0 +1,58 @@
+{
+ "name": "Pasty pastry",
+ "source": "https://dragon-quest.org/w/index.php?title=Pasty_pastry",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Pasty pastry",
+   "kanji": "コロネホワイト",
+   "romanji": "Korone howaito",
+   "hp": 1390,
+   "mp": 450,
+   "attack": 510,
+   "defense": 400,
+   "wisdom": 630,
+   "agility": 420,
+   "bestiary": "#041",
+   "rank": "C",
+   "in-game-description": "Like the goonache goodie, this strawberry-flavoured slime got itself stuck in beguilingly buttery pastry. Truly, it lives deliciously",
+   "talents": "Pop Diva",
+   "traits": "Detox; Sizzmeister; Heaven-Sent",
+   "ltraits": "Tactical Genius; Strangely Alluring; Collective Punishment",
+   "habitat": "Circle of Indulgence, upper echelon",
+   "items": "Special medicine; Seed of magic",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "50%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "コロネホワイト",
+ "romanji": "Korone howaito",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/6/64/Pasty_pastry_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

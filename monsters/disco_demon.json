@@ -1,0 +1,64 @@
+{
+ "name": "Disco Demon",
+ "source": "https://dragon-quest.org/w/index.php?title=Disco_Demon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Disco Demon",
+   "kanji": "デビルマンボ",
+   "romanji": "Debiru manbo",
+   "bestiaryNumber": "#234",
+   "family": "Demon & Humanoid",
+   "description": "A monster met at the shipwright's shrine, where it had gone in search of sigils",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/27/Disco_demon_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 1375,
+   "mp": 50,
+   "exp": 3360,
+   "gold": 240,
+   "attack": 136,
+   "defense": 157,
+   "agility": 78,
+   "spells": "Drain Magic; Kacrack; Kacrackle",
+   "skills": "Assesses the situation (wastes turn); Hustle Dance",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Shipwright's Shrine",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "75%",
+   "strike-resist": "0%",
+   "dark-resist": "75%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "100%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "25%",
+   "stun-resist": "25%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "デビルマンボ",
+ "romanji": "Debiru manbo",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses",
+  "Dragon Quest II HD-2D Remake characters"
+ ]
+}

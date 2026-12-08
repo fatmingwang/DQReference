@@ -1,0 +1,71 @@
+{
+ "name": "Hooper duper",
+ "source": "https://dragon-quest.org/w/index.php?title=Hooper_duper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Hooper duper",
+   "kanji": "デビルメビウス",
+   "romanji": "Debirumebiusu",
+   "bestiaryNumber": "#419",
+   "family": "Demon",
+   "description": "Cunning creatures who jiggle their hypnotic hips in order to distract foes before slamming them with some serious spellcraft.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8f/Hooper_duper_XI_sprite.png"
+   ],
+   "hp": 808,
+   "mp": 30,
+   "attack": 210,
+   "defense": 243,
+   "agility": 181,
+   "exp": 1680,
+   "gold": 505,
+   "spells": "Kaboom",
+   "skills": "Busts out some simply irresistible dance moves (beguiles entire party)",
+   "items": "Devilry drinker 1/256; Seed of sorcery 1/256",
+   "locations": "The Hotto Steppe (third act); The First Forest - Whale Way Station (third act); Summoned by Malicious grey gordon",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "-125%",
+   "dark-resist": "50%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "-125%",
+   "charm-resist": "25%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "デビルメビウス",
+ "romanji": "Debirumebiusu",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c3/DQXI_Hooper_Duper.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

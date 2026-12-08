@@ -1,0 +1,70 @@
+{
+ "name": "Slaying mantis",
+ "source": "https://dragon-quest.org/w/index.php?title=Slaying_mantis",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Slaying mantis",
+   "kanji": "キラーマンティス",
+   "romanji": "Kirāmantisu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/01/Evlmantis.gif"
+   ],
+   "hp": 64,
+   "mp": 0,
+   "exp": "33 (PS1); 50 (3DS)",
+   "gold": "17 (PS1); 26 (3DS)",
+   "attack": 74,
+   "defense": 70,
+   "agility": 85,
+   "tameRate": "1/32",
+   "bestiaryNumber": "#061",
+   "spells": "None",
+   "skills": "Slashes with its claws (125% damage)",
+   "locations": "El Monumento de Pomposo; Wetlock (past); Hardlypool Tunnel; Highendreigh Tower",
+   "items": "Moonwort bulb 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "80%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "キラーマンティス",
+ "romanji": "Kirāmantisu",
+ "old": "EvlMantis",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a3/DQVII_Slaying_Mantis.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": [
+  "Bugs"
+ ]
+}

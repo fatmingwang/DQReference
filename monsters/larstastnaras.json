@@ -1,0 +1,54 @@
+{
+ "name": "Larstastnaras",
+ "source": "https://dragon-quest.org/w/index.php?title=Larstastnaras",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/83/Larstastnaras.png"
+   ],
+   "name": "Larstastnaras",
+   "console": "DS",
+   "romanji": "Charming Voodoo",
+   "kanji": "呪幻師シャルマナ",
+   "hp": 1562,
+   "mp": 255,
+   "attack": 140,
+   "defense": 150,
+   "agility": 95,
+   "experience": 8200,
+   "gold": 2000,
+   "droppedItem": "Enchanted stone (100%)",
+   "skills": "Flurry flowers (Knocks a Party 9 member down.)",
+   "spells": "Boom; Dazzle; Magic Barrier",
+   "family": "Demon",
+   "bestiaryNumber": 266,
+   "description": "The true form of Sarantsatsral, the wicked witch who tried to take control of the plains by bending Batkhaan's ear.",
+   "location": "Iluugazar Plains - Batsureg",
+   "fire": 125,
+   "ice": 125,
+   "wind": 75,
+   "earth": 50,
+   "light": 150,
+   "blast": 75,
+   "petri": 25,
+   "attract": 5,
+   "mrdown": 75
+  }
+ ],
+ "kanji": "呪幻師シャルマナ",
+ "romanji": "Charming Voodoo",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c6/DQIX_Larstastnaras.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Dragon Quest IX bosses"
+ ]
+}

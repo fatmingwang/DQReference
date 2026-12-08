@@ -1,0 +1,101 @@
+{
+ "name": "Frogface",
+ "source": "https://dragon-quest.org/w/index.php?title=Frogface",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Frogface",
+   "kanji": "じんめんガエル",
+   "romanji": "Jinmengaeru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/51/HQDQ8-24.gif"
+   ],
+   "hp": 36,
+   "mp": 6,
+   "exp": 20,
+   "gold": 13,
+   "attack": 20,
+   "defense": 23,
+   "agility": 13,
+   "bestiaryNumber": "#024",
+   "description": "Although quite weak in frog form, their attacks become far more dangerous when they reveal the human faces on their backs.",
+   "family": "Bug",
+   "spells": "Sizz (when turned over)",
+   "skills": "Flee; Fire Breath (when turned over)",
+   "locations": "Alexandria Region; Tower of Alexandra",
+   "items": "Medicinal herb 1/32; Amor seco essence 1/64",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "20%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "15%",
+   "poison-resist": "0%",
+   "paralysis-resist": "0%",
+   "shock-resist": "15%",
+   "sleep-resist": "15%",
+   "confusion-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "dance-resist": "100%",
+   "sap-resist": "0%",
+   "drain-resist": "50%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Frogface",
+   "family": "Demon",
+   "rank": "E",
+   "description": "Two faces can be better than one, providing they can both breathe underwater.",
+   "weapons": "Spears, Whips, Claws, Staves",
+   "traits": "-",
+   "resistances": "Vulnerable to Frizz, Dazzleproof",
+   "skill": "Healer",
+   "location": "Fert Isle",
+   "breeding chart": "Lump wizard x Khalamari kid"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Frogface",
+   "family": "Demon",
+   "rank": "E",
+   "size": "S",
+   "weapons": "Whips, Spears, Claws",
+   "traits": "-",
+   "resistances": "Vulnerable to Frizz, Immune to Dazzle",
+   "skill": "Healer",
+   "location": "Treepidation (rain)",
+   "breeding chart": "Heedoo voodoo x Cheeky tiki; Dracky x Drohl drone"
+  }
+ ],
+ "kanji": "じんめんガエル",
+ "romanji": "Jinmengaeru",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/2f/DQVIII_Frogface.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

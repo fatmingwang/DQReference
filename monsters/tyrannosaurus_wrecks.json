@@ -1,0 +1,55 @@
+{
+ "name": "Tyrannosaurus Wrecks",
+ "source": "https://dragon-quest.org/w/index.php?title=Tyrannosaurus_Wrecks",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 293,
+   "name": "Tyrannosaurus Wrecks",
+   "hp": 7000,
+   "mp": 255,
+   "attack": 528,
+   "defense": 452,
+   "agility": 239,
+   "experience": 75000,
+   "gold": 2250,
+   "droppedItem": "Gold bar (5%) ; Angel's robe (2%) ; Narspicious (steal)",
+   "description": "A supremely destructive demon who broke free from the book into which he was sealed by a supreme sage ages ago.; ; The wickedest of the Hackson Five. He wanted to destroy the world, but was stopped by a saintly sage.",
+   "wind": 150,
+   "light": 150,
+   "drnmp": 100,
+   "sleep": 25,
+   "attract": 5,
+   "atkdown": 10,
+   "defdown": 25,
+   "agidown": 50,
+   "mrdown": 50,
+   "skills": "Disruptive Wave, Psyche Up, Meditation, Attacks twice per round, Spells always go haywire (critical)",
+   "spells": "Kaboom, Kazam, Kazammle"
+  }
+ ],
+ "kanji": "破壊神フォロボス",
+ "romanji": "God of Destruction Phorobos",
+ "first_game": "Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fb/Tyrannosaurus_Wrecks.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses",
+  "Dragon Quest Tact monsters",
+  "Dragon Quest X bosses"
+ ]
+}

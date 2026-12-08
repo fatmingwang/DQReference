@@ -1,0 +1,75 @@
+{
+ "name": "Demonic knight",
+ "source": "https://dragon-quest.org/w/index.php?title=Demonic_knight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Demonic knight",
+   "kanji": "魔人兵士",
+   "romanji": "Majin heishi",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d0/DQT_Demonic_knight.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1205,
+   "mp": 336,
+   "move": 2,
+   "attack": 482,
+   "defense": 328,
+   "agility": 432,
+   "wisdom": 120,
+   "weight": 35,
+   "bskill1": "Defence",
+   "bskill2": "Sunderbolt Slash*",
+   "bskill3": "Storm Blast*",
+   "askill1": "Golden Assault / Stats Up",
+   "askill2": "Bang Res +25 / Stats Up",
+   "askill3": "Storm Blast Potency +5% / Stats Up; Muster Strength Stance: Triggers Muster Strength when attacked by physical enemy attack up to 3 times per battle.",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Storm Blast Potency +5% / Stats Up; Defence Stance: Triggers Defence when attacked by physical enemy attack up to 3 times per battle.",
+   "lperk1": "Raises Woosh-type physical potency of allies, including himself, by 10% in a 5x5 square around him.",
+   "bperk1": "ATK +10",
+   "bperk2": "Max HP +20",
+   "bperk3": "Storm Blast Potency +2%",
+   "aperk1": "Golden Assault: Raises Move and ATK for three turns, greatly raises DEF for three turns at battle start.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Super Weak",
+   "physical-seal-resist": "Half Res",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Immune",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Half Res",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "魔人兵士",
+ "romanji": "Majin heishi",
+ "first_game": "Dragon Quest X",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d0/DQT_Demonic_knight.png"
+ ],
+ "appears_in": [
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Dragon Quest X bosses"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "Yellowfink",
+ "source": "https://dragon-quest.org/w/index.php?title=Yellowfink",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Yellowfink",
+   "kanji": "イエローフィン",
+   "romanji": "Ierofin",
+   "bestiaryNumber": "#247",
+   "family": "Aquatic & Floating",
+   "description": "Underlings of Mariella's met in the Mermaid's Sanctuary. Their favoured method for fighting foes was to bite down on them with their numerous gnashers in order to inflict fatal damage",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/19/Yellowfink_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 918,
+   "mp": 15,
+   "exp": 3400,
+   "gold": 560,
+   "attack": 197,
+   "defense": 245,
+   "agility": 116,
+   "spells": "N/A",
+   "skills": "Double Up",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Mermaid's Sanctuary",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "-125%",
+   "ice-resist": "-125%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-150%",
+   "drain-magic-resist": "25%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "25%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "イエローフィン",
+ "romanji": "Ierofin",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses"
+ ]
+}

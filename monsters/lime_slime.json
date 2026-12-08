@@ -1,0 +1,77 @@
+{
+ "name": "Lime slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Lime_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Lime slime",
+   "kanji": "ライムスライム",
+   "romanji": "Raimu suraimu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0d/DQT_Lime_Slime.png"
+   ],
+   "family": "Slime",
+   "role": "Support",
+   "lvl": 120,
+   "hp": 623,
+   "mp": 375,
+   "move": 2,
+   "attack": 305,
+   "defense": 273,
+   "agility": 358,
+   "wisdom": 375,
+   "weight": 35,
+   "bskill1": "Woosh",
+   "bskill2": "Magic Veil*",
+   "bskill3": "Zapple*",
+   "askill1": "Zap-type Spell Potency +10% / Stats Up",
+   "askill2": "Bang Res +25 / Stats Up",
+   "askill3": "Zapple Potency +5% / Stats Up",
+   "askill4": "Crack Res +25 / Stats Up",
+   "askill5": "Zapple Potency +5% / Stats Up",
+   "lperk1": "Raises spell potency of slime allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "WIS +10",
+   "bperk2": "Max MP +10",
+   "bperk3": "Zapple Potency +2%",
+   "aperk1": "Zap-type Spell Potency +10%: Raises Zap-type spell potency by 10%.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Normal",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Super Weak",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Immune",
+   "curse-resist": "Half Res",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "ライムスライム",
+ "romanji": "Raimu suraimu",
+ "first_game": "Dragon Quest: Monster Parade",
+ "art": [
+  "https://dragon-quest.org/w/images/a/af/DQM2_3DS_Lime_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Slimes"
+ ]
+}

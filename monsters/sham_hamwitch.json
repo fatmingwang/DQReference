@@ -1,0 +1,83 @@
+{
+ "name": "Sham hamwitch",
+ "source": "https://dragon-quest.org/w/index.php?title=Sham_hamwitch",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Sham hamwitch",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/98/Sham_hamwitch_DQTR_portrait.jpg"
+   ],
+   "treasure": 2,
+   "safekeeping": "100%",
+   "bestiaryNumber": "#19",
+   "family": "Beast",
+   "trivia": "'Alchemist' is their proudly stated vocation; For experiments, the Snarl is their favorite location; Their hats were their debut alchemical creations",
+   "habitats": "The Paternoggin (lower section); The Snarl",
+   "hp1": 37,
+   "mp1": 46,
+   "strength1": 15,
+   "defence1": 8,
+   "deftness1": 5,
+   "magic1": 24,
+   "hp2": 583,
+   "mp2": 570,
+   "strength2": 336,
+   "defence2": 393,
+   "deftness2": 340,
+   "magic2": 490,
+   "ability1": "Cadabra Cannon",
+   "ability2": "Hat-Trick",
+   "ability3": "Kazam",
+   "ability4": "Omniheal",
+   "ability5": "Sage's Breath",
+   "ability6": "We Have Pignition!",
+   "daname": "Hat's Magic",
+   "target": "Area",
+   "element": "Light",
+   "trait1": "Counter-Hypnotist",
+   "trait2": "Safety First",
+   "trait3": "Shrinking Violet",
+   "trait4": "Slim Pickings",
+   "trait5": "Team Player",
+   "fire-resist": "Normal",
+   "water-resist": "Normal",
+   "wind-resist": "Normal",
+   "earth-resist": "Weak",
+   "explosion-resist": "Normal",
+   "ice-resist": "Weak",
+   "electricity-resist": "Normal",
+   "gravity-resist": "Strong",
+   "light-resist": "Strong",
+   "dark-resist": "Strong",
+   "slash-resist": "Weak",
+   "impact-resist": "Normal",
+   "piercing-resist": "Normal",
+   "sleep-resist": "Normal",
+   "stun-resist": "Quite strong",
+   "poison-resist": "Normal",
+   "debilitation-resist": "Quite strong"
+  }
+ ],
+ "kanji": "アルケミストン",
+ "romanji": "Arukemisuton",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9a/DQMJ3_Alchemist_Piggy.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest Treasures",
+  "Dragon Quest Walk",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

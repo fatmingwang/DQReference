@@ -1,0 +1,59 @@
+{
+ "name": "Darkgoyle",
+ "source": "https://dragon-quest.org/w/index.php?title=Darkgoyle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Darkgoyle",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/20/Darkgoyle_DQVI_SNES.gif"
+   ],
+   "hp": 128,
+   "mp": 15,
+   "exp": 135,
+   "gold": 75,
+   "attack": 130,
+   "defense": 72,
+   "agility": 90,
+   "tameRate": "NA",
+   "bestiaryNumber": 87,
+   "spells": "Bang; Frizzle",
+   "skills": "None",
+   "items": "Bamboo spear 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "60%",
+   "bang-resist": "25%",
+   "crack-resist": "100%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "50%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "ダークゴイル",
+ "romanji": "Dark goyle",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

@@ -1,0 +1,59 @@
+{
+ "name": "Dreadstaff",
+ "source": "https://dragon-quest.org/w/index.php?title=Dreadstaff",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Dreadstaff",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e8/Dreadstaff_DQVI_SNES.gif"
+   ],
+   "hp": 368,
+   "mp": 50,
+   "exp": 594,
+   "gold": 162,
+   "attack": 188,
+   "defense": 205,
+   "agility": 135,
+   "tameRate": "NA",
+   "bestiaryNumber": 167,
+   "spells": "Fuddle; Kasap",
+   "skills": "Freezing Blizzard; Kerplunk Dance",
+   "locations": "Mortamor's Dreadlair; Fungeon 6",
+   "items": "Staff of Ghent 1/128",
+   "evasion": "1/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "100%",
+   "woosh-resist": "100%",
+   "zap-resist": "100%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "50%",
+   "drain-resist": "15%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "50%",
+   "sap-resist": "50%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "0%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "100%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "デススタッフ",
+ "romanji": "Death Staff",
+ "old": "None",
+ "first_game": "DQ6",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

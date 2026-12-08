@@ -1,0 +1,81 @@
+{
+ "name": "Darck",
+ "source": "https://dragon-quest.org/w/index.php?title=Darck",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Darck",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ef/Darck_DQM2_GBC.png"
+   ],
+   "level": 60,
+   "hp": "7/10",
+   "mp": "8/10",
+   "attack": "7/10",
+   "defense": "7/10",
+   "wisdom": "6/10",
+   "agility": "5/10",
+   "family": "Q family",
+   "in-game-description": "The collector king of Limbo.",
+   "abilities": "Firebal, Bang, ChargeUp",
+   "habitat": "Monster King's Castle",
+   "breeding": "N/A",
+   "frizz-resist": "None",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "None",
+   "rock-resist": "Weak",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Strong",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Immune",
+   "dazzle-resist": "Immune",
+   "sap-resist": "Immune",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Immune",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Immune",
+   "curse-resist": "Immune"
+  },
+  {
+   "game": "DQMJ2P",
+   "template": "Enemy",
+   "name": "Darck",
+   "console": "DS",
+   "hp": 1000,
+   "mp": 460,
+   "bestiaryNumber": 355
+  }
+ ],
+ "kanji": "ドーク",
+ "romanji": "Dōku",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e0/DQM2_Darck.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest Monsters 2 bosses",
+  "Dragon Quest Monsters 2: Iru and Luca’s Marvelous Mysterious Key bosses"
+ ]
+}

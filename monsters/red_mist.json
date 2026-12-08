@@ -1,0 +1,67 @@
+{
+ "name": "Red mist",
+ "source": "https://dragon-quest.org/w/index.php?title=Red_mist",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Red mist",
+   "kanji": "ブラッドミスト",
+   "bestiaryNumber": "#584",
+   "family": "Elemental & Floating",
+   "description": "Unsettling entities that look like nothing more than the great gouts of gore that fly up around them everywhere they goon the battlefield.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8e/Red_mist_XI_sprite.png"
+   ],
+   "hp": 429,
+   "mp": 25,
+   "attack": 277,
+   "defense": 310,
+   "agility": 251,
+   "exp": 1440,
+   "gold": 347,
+   "skills": "Expels a crimson mist (raises all allies attack, lowers defence); Scorch",
+   "items": "Red wood 1/16; Brain drainer 1/128",
+   "locations": "Hekswood, third act; The Battleground, third act; Cobblestone Tor, third act S edition only; Cave to Rendarak, S edition only",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "-125%",
+   "rock-resist": "50%",
+   "light-resist": "-110%",
+   "dark-resist": "25%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "75%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "75%",
+   "fuddle-resist": "75%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "75%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "25%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "75%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ブラッドミスト",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/4/43/Red_Mist_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

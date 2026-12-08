@@ -1,0 +1,21 @@
+{
+ "name": "Hiptile",
+ "source": "https://dragon-quest.org/w/index.php?title=Hiptile",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "kanji": "ファンキードラゴ",
+ "romanji": "fankii dorago",
+ "first_game": "Dragon Quest X",
+ "caption": "Art for Super Light",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d2/DQMSL_Hiptile.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest X",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": []
+}

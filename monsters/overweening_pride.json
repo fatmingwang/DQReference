@@ -1,0 +1,69 @@
+{
+ "name": "Overweening Pride",
+ "source": "https://dragon-quest.org/w/index.php?title=Overweening_Pride",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Overweening pride",
+   "bestiaryNumber": "#674",
+   "family": "???",
+   "description": "The Luminary's secret self-regard made flesh. Only those who can conquer the darkness within their own hearts can defeat this powerful foe.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c2/Overweening_pride_XI_sprite_XL.png"
+   ],
+   "hp": 12000,
+   "mp": 999,
+   "attack": 590,
+   "defense": 500,
+   "agility": 360,
+   "exp": 16000,
+   "gold": 4800,
+   "spells": "None",
+   "skills": "Acts twice per turn; Becomes pepped up; Breakneck Blitz; Crashes down from above (125% damage + knock down); Critical hit; Guffaws ungraciously (wastes turn); Dire Pyre; Disruptive Wave; Silver Spark; Summons Crimson killing machine, A3G15, or Pandora's box",
+   "items": "None",
+   "locations": "Drustan's labyrinth",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "25%",
+   "rock-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "50%",
+   "zap-resist": "25%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "99%",
+   "dazzle-resist": "75%",
+   "sap-resist": "50%",
+   "blunt-resist": "50%",
+   "deceleratle-resist": "50%",
+   "spooky-aura-anthamatize-resist": "50%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "50%",
+   "elemental-resist": "50%"
+  }
+ ],
+ "kanji": "無明の魔神",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "caption": "XI polygon model",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6f/DQXI_Overweening_Pride.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

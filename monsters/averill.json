@@ -1,0 +1,36 @@
+{
+ "name": "Averill",
+ "source": "https://dragon-quest.org/w/index.php?title=Averill",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI",
+   "template": "Enemy",
+   "variant": "Appearance",
+   "name": "Averill",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9c/Averill_DQVI_SNES.png"
+   ],
+   "console": "DS",
+   "hp": 2000,
+   "mp": 0,
+   "attack": 125,
+   "defense": 110,
+   "agility": 110,
+   "experience": 2200,
+   "gold": 0,
+   "skills": "Double Up; Leg Sweep",
+   "locations": "Forest lake northwest of Greedmore"
+  }
+ ],
+ "kanji": "デビット",
+ "romanji": "debitto (DeWitt)",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest VI bosses"
+ ]
+}

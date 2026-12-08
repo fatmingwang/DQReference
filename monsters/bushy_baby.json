@@ -1,0 +1,79 @@
+{
+ "name": "Bushy baby",
+ "source": "https://dragon-quest.org/w/index.php?title=Bushy_baby",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "variant": "Appearences / Dragon Quest Tact",
+   "name": "Bushy baby",
+   "kanji": "おむつっこり",
+   "romanji": "Omutsukkori",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d6/DQT_Bushy_Baby_icon.png"
+   ],
+   "family": "Nature",
+   "role": "Magic",
+   "lvl": 95,
+   "hp": 456,
+   "mp": 138,
+   "move": 2,
+   "attack": 167,
+   "defense": 152,
+   "agility": 162,
+   "wisdom": 218,
+   "weight": 10,
+   "bskill1": "Heal",
+   "bskill2": "Bang*",
+   "bskill3": "N/a",
+   "askill1": "WIS +5 / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Bang Potency +5% / Stats Up",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Bang Potency +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "Bang Potency +2%",
+   "bperk2": "N/a",
+   "bperk3": "N/a",
+   "aperk1": "WIS +5: Raises WIS by 5.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Half Res",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "おむつっこり",
+ "romanji": "Omutsukkori",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9e/DQX_Bushy_baby.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Plant monsters"
+ ]
+}

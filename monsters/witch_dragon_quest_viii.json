@@ -1,0 +1,68 @@
+{
+ "name": "Witch (Dragon Quest VIII)",
+ "source": "https://dragon-quest.org/w/index.php?title=Witch_%28Dragon_Quest_VIII%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Witch",
+   "kanji": "ウィッチレディ",
+   "romanji": "Witch lady",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fe/HQDQ8-64.gif"
+   ],
+   "hp": 68,
+   "mp": 12,
+   "exp": 66,
+   "gold": 22,
+   "attack": 47,
+   "defense": 62,
+   "agility": 50,
+   "bestiaryNumber": 64,
+   "description": "A sexy she-MFamilies that seduces enemies with her Puff-Puff ability before unleashing a barrage of spells on her hapless foes.",
+   "family": "Demon",
+   "spells": "Fizzle; Swoosh",
+   "skills": "Puff-Puff",
+   "locations": "Pickham Region",
+   "items": "Wizard's staff 1/64; Garter 1/256",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "50%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "15%",
+   "shock-resist": "100%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ウィッチレディ",
+ "romanji": "Witch lady",
+ "old": "None",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f4/DQVIII_Witch.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

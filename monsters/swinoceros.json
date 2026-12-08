@@ -1,0 +1,88 @@
+{
+ "name": "Swinoceros",
+ "source": "https://dragon-quest.org/w/index.php?title=Swinoceros",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Swinoceros",
+   "kanji": "突げきホーン",
+   "romanji": "Totsu geki hōn",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b0/Hornrush.gif"
+   ],
+   "hp": 70,
+   "mp": 0,
+   "exp": "27 (PS1); 41 (3DS)",
+   "gold": "12 (PS1); 18 (3DS)",
+   "attack": 65,
+   "defense": 59,
+   "agility": 35,
+   "tameRate": "1/16",
+   "bestiaryNumber": 43,
+   "spells": "None",
+   "skills": "Focus Strength; Knock Down",
+   "locations": "Alltrades Abbey; Al-Balad; Likeness of the Great Evil",
+   "items": "Stone fangs 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "325%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "90%",
+   "army-resist": "0%"
+  },
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Dragon Quest IX",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5b/Swinoceros.PNG"
+   ],
+   "name": "Swinoceros",
+   "console": "DS",
+   "hp": 120,
+   "mp": 8,
+   "attack": 105,
+   "defense": 121,
+   "agility": 91,
+   "experience": 610,
+   "gold": 102,
+   "droppedItem": "Magic beast horn (common, 1/8); Cowpat (rare, 1/32)",
+   "family": "Beast",
+   "bestiaryNumber": 113,
+   "description": "These raging rhinos love to hit hard with their horns, which often put enemies out of action.",
+   "locations": "Iluugazar Plains; Mt. Ulbaruun"
+  }
+ ],
+ "kanji": "突げきホーン",
+ "romanji": "Totsu Geki hōn",
+ "old": "HornRush",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3d/DQVII_Swinoceros.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

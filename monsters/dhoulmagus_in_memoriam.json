@@ -1,0 +1,77 @@
+{
+ "name": "Dhoulmagus in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Dhoulmagus_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "variant": "First form",
+   "name": "Dhoulmagus in Memoriam",
+   "kanji": "追憶のドルマゲス",
+   "romanji": "Tsuioku no dorumagesu",
+   "hp": 11000,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 702,
+   "defense": 188,
+   "agility": 208,
+   "bestiaryNumber": 329,
+   "family": "Special (???)",
+   "spells": "Kazing; Kacrackle; Kasizzle",
+   "skills": "Acts twice per turn; Desperate attack; Thousands of whips; Throws debris; Thin Air; Disruptive Wave; Lullab-Eye",
+   "locations": "Memories Lane",
+   "items": "Seed of magic"
+  },
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "variant": "First form clone",
+   "name": "Dhoulmagus in Memoriam",
+   "kanji": "追憶のドルマゲス",
+   "romanji": "Tsuioku no dorumagesu",
+   "mp": "Infinite",
+   "exp": 0,
+   "gold": 0,
+   "bestiaryNumber": 329,
+   "family": "Special (???)",
+   "spells": "Multiheal",
+   "skills": "Thousands of whips; Throws debris; Thin Air; Lullab-Eye",
+   "locations": "Memories Lane"
+  },
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "variant": "Second form",
+   "name": "Dhoulmagus in Memoriam",
+   "kanji": "追憶のドルマゲス",
+   "romanji": "Tsuioku no dorumagesu",
+   "hp": 12320,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 830,
+   "defense": 235,
+   "agility": 234,
+   "bestiaryNumber": 330,
+   "family": "Special (???)",
+   "spells": "Kasizzle; Kacrackle; Kaboom",
+   "skills": "Acts thrice per turn; Desperate attack; Claw slash (125% damage); Ultra high-speed combo attack; Sharp feathers; Disruptive Wave; Scorch; War Cry",
+   "locations": "Memories Lane",
+   "items": "Seed of life"
+  }
+ ],
+ "kanji": "追憶のドルマゲス",
+ "romanji": "Tsuioku no dorumagesu",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "???",
+  "Dragon Quest VIII bosses"
+ ]
+}

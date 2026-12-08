@@ -1,0 +1,70 @@
+{
+ "name": "Coralotl",
+ "source": "https://dragon-quest.org/w/index.php?title=Coralotl",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Coralotl",
+   "kanji": "コーラルモンス",
+   "romanji": "Korarumons",
+   "bestiaryNumber": "#499",
+   "family": "Dragon",
+   "description": "Gargantuan sea reptiles who slept on the ocean bed for centuries, and were woken from their slumber when the Dark One returned.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/42/Coralotl_XI_sprite.png"
+   ],
+   "hp": 1800,
+   "mp": 70,
+   "attack": 457,
+   "defense": 350,
+   "agility": 87,
+   "exp": 5050,
+   "gold": 720,
+   "spells": "Kacrackle",
+   "skills": "Acts thrice per turn; Brings forth pillars of water (ice damage to all characters); Spike Strike",
+   "items": "Agate of evolution 1/8; Über agate of evolution 1/32",
+   "locations": "Costa Valor (third act)",
+   "evasion": "0/64",
+   "fire-resist": "0%",
+   "ice-resist": "50%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "100%%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "50%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "75%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "コーラルモンス",
+ "romanji": "Korarumons",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/bb/Coralotl_official_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

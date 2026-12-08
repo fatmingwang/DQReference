@@ -1,0 +1,66 @@
+{
+ "name": "Zaptile",
+ "source": "https://dragon-quest.org/w/index.php?title=Zaptile",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Zaptile",
+   "kanji": "サンダーフロッグ",
+   "romanji": "Sanda furoggu",
+   "hp": 1390,
+   "mp": 390,
+   "attack": 530,
+   "defense": 450,
+   "wisdom": 520,
+   "agility": 460,
+   "bestiary": "#172",
+   "rank": "D",
+   "in-game-description": "These amped-up amphibians store ample supplies of electricity inside their bodies. The unmistakable scent of fried fish follows these frogs around whenever they venture into the water...",
+   "talents": "Zap Afficionado (lv. 1); Zap Ward (lv. 20); Frizz Ward (lv. 40)",
+   "traits": "Insensitive Skin (lv. 1); Zapmeister (lv. 20); Defensive Impulse (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Personal Grudge (lv. 1); Ultra Crafty Zapper (lv. 60)",
+   "habitat": "Circle of - Middle Echelon ()",
+   "items": "Mystery meat (Common); Waterproof belt (Rare)",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "50%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "-25%",
+   "ice-resist": "-25%",
+   "electricity-resist": "100%",
+   "light-resist": "25%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "-25%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "サンダーフロッグ",
+ "romanji": "Sanda furoggu",
+ "first_game": "Dragon Quest X",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Amphibians"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "Thaumaturge",
+ "source": "https://dragon-quest.org/w/index.php?title=Thaumaturge",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Thaumaturge",
+   "bestiaryNumber": 76,
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/02/Thaumaturge_DQV_SNES.gif",
+    "https://dragon-quest.org/w/images/c/cc/Thaumaturge_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/4/4f/Thaumaturge.png"
+   ],
+   "hp": 92,
+   "mp": 12,
+   "attack": 70,
+   "defense": 60,
+   "agility": 56,
+   "exp": 85,
+   "gold": 43,
+   "tameRate": "N/A",
+   "spells": "Bounce; Swoosh",
+   "skills": "Flee",
+   "item": "Holy water 1/16",
+   "locations": "Mostroferrato area",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "100%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "0%",
+   "drain-resist": "100%",
+   "sap-resist": "20%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "グレゴール",
+ "romanji": "Gregor",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/08/Thaumaturge_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

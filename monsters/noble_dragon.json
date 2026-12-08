@@ -1,0 +1,73 @@
+{
+ "name": "Noble dragon",
+ "source": "https://dragon-quest.org/w/index.php?title=Noble_dragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Noble dragon",
+   "kanji": "グランシーザー",
+   "bestiaryNumber": "#453",
+   "family": "Dragon",
+   "description": "Wondrous wyrms whose bodies suck in the power of starlight, giving them powers for which they've been celebrated since time out of mind.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b3/Noble_dragon_XI_sprite.png"
+   ],
+   "hp": 2200,
+   "mp": 108,
+   "attack": 530,
+   "defense": 408,
+   "agility": 160,
+   "exp": 3220,
+   "gold": 530,
+   "spells": "None",
+   "skills": "Bites character. (125% damage); Blessed Breath; Grabs character (125% damage); Starburst Throw; War Cry",
+   "items": "Spectralite 1/8; Shamshir of Light 1/256",
+   "locations": "Path to Trial Isle (third act); The Fierce Forest (third act)",
+   "evasion": "N/A",
+   "fire-resist": "-125%",
+   "ice-resist": "75%",
+   "wind-resist": "25%",
+   "rock-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "75%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "75%",
+   "charm-resist": "100%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "グランシーザー",
+ "romanji": "Guran Shiza",
+ "old": "None",
+ "first_game": "DQMSL",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/33/Noble_dragon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

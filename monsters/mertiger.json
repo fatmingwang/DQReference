@@ -1,0 +1,62 @@
+{
+ "name": "MerTiger",
+ "source": "https://dragon-quest.org/w/index.php?title=MerTiger",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "MerTiger",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/89/Mertiger.png"
+   ],
+   "level": 50,
+   "hp": "7/10",
+   "mp": "3/10",
+   "attack": "8/10",
+   "defense": "7/10",
+   "wisdom": "4/10",
+   "agility": "6/10",
+   "family": "Water",
+   "abilities": "IceBolt, Sleep, WarCry",
+   "breeding": "Merman x GulpBeast, MadCat",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Strong",
+   "rock-resist": "Weak",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "Weak",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Weak",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "None",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Weak",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "マータイガー",
+ "romanji": "Mer Tiger",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

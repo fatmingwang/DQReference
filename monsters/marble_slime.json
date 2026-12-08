@@ -1,0 +1,81 @@
+{
+ "name": "Marble slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Marble_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Marble slime",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0f/Marble_slime_DQTR_portrait.jpg"
+   ],
+   "treasure": 2,
+   "safekeeping": "100%",
+   "bestiaryNumber": "#03",
+   "family": "Slime",
+   "trivia": "A slime that lives in desert lands; Their jiggly bodies contain much sand; With age comes many more sediment bands",
+   "habitats": "The Maneland; The Snarl",
+   "hp1": 63,
+   "mp1": 14,
+   "strength1": 12,
+   "defence1": 9,
+   "deftness1": 10,
+   "magic1": 12,
+   "hp2": 753,
+   "mp2": 285,
+   "strength2": 370,
+   "defence2": 433,
+   "deftness2": 425,
+   "magic2": 413,
+   "ability1": "Craggle",
+   "ability2": "Grounder Pounder",
+   "ability3": "Kablunt",
+   "ability4": "Sandblast",
+   "ability5": "Slime Spank",
+   "ability6": "Spank-Dunk",
+   "daname": "Meteoric Rise",
+   "target": "Area",
+   "element": "Explosion & Blunt",
+   "trait1": "Rubber Skin",
+   "trait2": "Strange Skin",
+   "trait3": "Greedy Guts",
+   "trait4": "Clown",
+   "trait5": "Glutton for Punishment",
+   "trait6": "N/A",
+   "trait7": "N/A",
+   "trait8": "N/A",
+   "fire-resist": "Quite strong",
+   "water-resist": "Weak",
+   "wind-resist": "Weak",
+   "earth-resist": "Strong",
+   "explosion-resist": "Quite strong",
+   "ice-resist": "Normal",
+   "electricity-resist": "Normal",
+   "gravity-resist": "Strong",
+   "light-resist": "Strong",
+   "dark-resist": "Weak",
+   "slash-resist": "Weak",
+   "impact-resist": "Normal",
+   "piercing-resist": "Normal",
+   "sleep-resist": "Normal",
+   "stun-resist": "Normal",
+   "poison-resist": "Weak",
+   "debilitation-resist": "Strong"
+  }
+ ],
+ "kanji": "マーブルスライム",
+ "romanji": "Maburu suraimu",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f3/Marble_slime_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

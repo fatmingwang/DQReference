@@ -1,0 +1,57 @@
+{
+ "name": "King jester slime",
+ "source": "https://dragon-quest.org/w/index.php?title=King_jester_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "King jester slime",
+   "kanji": "キングジョーカー",
+   "romanji": "Kingu jyoka",
+   "hp": 1270,
+   "mp": 510,
+   "attack": 530,
+   "defense": 430,
+   "wisdom": 680,
+   "agility": 570,
+   "bestiary": "#050",
+   "rank": "B",
+   "in-game-description": "Ruler of the jester slimes. This king of comedy will do absolutely anything to get a laugh, and his stand-up sets are a huge draw",
+   "talents": "Agent Provocateur",
+   "traits": "Sobering Slap; Personal Grudge; Absorbent Touch",
+   "ltraits": "Tactical Trooper; Tit for Tat; Rando-Panic",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "75%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "キングジョーカー",
+ "romanji": "Kingu jyoka",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dd/King_jester_slime_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

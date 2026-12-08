@@ -1,0 +1,93 @@
+{
+ "name": "Jum",
+ "source": "https://dragon-quest.org/w/index.php?title=Jum",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Jum",
+   "kanji": "ボル",
+   "romanji": "Boru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4b/HQDQ8-80.gif"
+   ],
+   "hp": 75,
+   "mp": 10,
+   "exp": 60,
+   "gold": 4,
+   "attack": 62,
+   "defense": 68,
+   "agility": 75,
+   "bestiaryNumber": "#80",
+   "family": "Humanoid",
+   "description": "A right-handed MFamilies that wields a sword far too large and heavy for it to handle well.",
+   "spells": "Kabuff",
+   "locations": "Kingdom of Ascantha; Kingdom of Trodain",
+   "items": "Plain cheese 1/16; Copper sword 1/64",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "50%",
+   "crack-resist": "0%",
+   "zap-resist": "25%",
+   "flame-resist": "0%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "15%",
+   "poison-resist": "15%",
+   "paralysis-resist": "15%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "dance-resist": "100%",
+   "sap-resist": "0%",
+   "drain-resist": "15%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Jum",
+   "family": "Material",
+   "rank": "B",
+   "description": "There is a rumour going around that he is boe's twin brother.",
+   "weapons": "Swords, Spears, Hammers, Staves",
+   "traits": "-",
+   "resistances": "Sleepproof",
+   "skill": "Defender",
+   "location": "-",
+   "breeding chart": "Grim rider x Puppeteer; Wrecktor x Shadow"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Jum",
+   "family": "Material",
+   "rank": "B",
+   "size": "S",
+   "weapons": "Swords, Spears, Hammers, Staves",
+   "traits": "-",
+   "resistances": "Vulnerable to Blade Blunter, Immune to Sleep",
+   "skill": "Defender",
+   "location": "-",
+   "breeding chart": "Magmalice x Firebird; Dancing flame x Dark slime"
+  }
+ ],
+ "kanji": "ボル",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/73/DQVIII_Jum.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Dieablo",
+ "source": "https://dragon-quest.org/w/index.php?title=Dieablo",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dieablo",
+   "kanji": "イーブルアイズ",
+   "romanji": "Īburuaizu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8c/HQDQ8-72.gif"
+   ],
+   "hp": 78,
+   "mp": 15,
+   "exp": 72,
+   "gold": 37,
+   "attack": 65,
+   "defense": 70,
+   "agility": 45,
+   "bestiaryNumber": "#072",
+   "family": "Beast",
+   "description": "A monster with a gleaming golden coat. Seems obsessed with collecting shiny objects.",
+   "spells": "Fizzle",
+   "skills": "Rolls a die:; Thin Air Lv. 1 (10 damage to entire party); Thin Air Lv. 6 (60 damage to entire party)",
+   "locations": "Kingdom of Trodain",
+   "items": "Gold bracer 1/64; Gold ring 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "15%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "イーブルアイズ",
+ "romanji": "Īburuaizu",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/17/DQVIII_Dieablo.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

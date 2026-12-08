@@ -1,0 +1,65 @@
+{
+ "name": "Head of state",
+ "source": "https://dragon-quest.org/w/index.php?title=Head_of_state",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Head of state",
+   "kanji": "オーラー",
+   "romanji": "Ora",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0c/HQDQ8-222.gif"
+   ],
+   "hp": 412,
+   "mp": 255,
+   "exp": 320,
+   "gold": 60,
+   "attack": 155,
+   "defense": 152,
+   "agility": 162,
+   "bestiaryNumber": "#222",
+   "family": "Humanoid",
+   "description": "The self-proclaimed brains of the team. Capable of casting both lightning based and healing spells. Boasts of being elected by its fellow party members. In reality, it was handed the position by their father.",
+   "spells": "Kasnooze; Midheal; Omniheal; Swoosh; Zap",
+   "skills": "Combination order",
+   "locations": "Heavenly Dais",
+   "items": "Soft cheese 1/32; Thinking cap 1/64",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "25%",
+   "flame-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "オーラー",
+ "romanji": "Ora",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6f/DQVIII_Head_of_State.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

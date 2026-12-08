@@ -1,0 +1,65 @@
+{
+ "name": "CancerMan (DQM2)",
+ "source": "https://dragon-quest.org/w/index.php?title=CancerMan_%28DQM2%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "CancerMan",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/43/Cancerman_DQM2_GBC.png"
+   ],
+   "level": 45,
+   "hp": "7/10",
+   "mp": "4/10",
+   "attack": "7/10",
+   "defense": "6/10",
+   "wisdom": "5/10",
+   "agility": "5/10",
+   "family": "Water",
+   "abilities": "BeastCut, BoltSlash, RainSlash",
+   "breeding": "Clawster x Clawster, Devil family",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "None",
+   "woosh-resist": "None",
+   "rock-resist": "Weak",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Weak",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "None",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "Weak",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Weak",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "None",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Weak",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "クラブマン",
+ "romanji": "Crabman",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/ba/CancerMan.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

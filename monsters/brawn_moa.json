@@ -1,0 +1,66 @@
+{
+ "name": "Brawn moa",
+ "source": "https://dragon-quest.org/w/index.php?title=Brawn_moa",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Brawn moa",
+   "kanji": "あばれ足鳥",
+   "romanji": "Abare ashi tori",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/eb/Sheepbird.gif"
+   ],
+   "hp": 77,
+   "mp": 0,
+   "exp": "40 (PS1); 60 (3DS)",
+   "gold": "23 (PS1); 35 (3DS)",
+   "attack": 75,
+   "defense": 46,
+   "agility": 58,
+   "tameRate": "1/128",
+   "bestiaryNumber": "#070",
+   "spells": "None",
+   "skills": "None",
+   "locations": "The Tallest Tower; Providence; Falls Hollow",
+   "items": "Seed of agility 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "あばれ足鳥",
+ "romanji": "Abare ashi tori",
+ "old": "SheepBird",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/82/DQVII_Brawn_moa.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

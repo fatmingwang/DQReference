@@ -1,0 +1,49 @@
+{
+ "name": "Fractos",
+ "source": "https://dragon-quest.org/w/index.php?title=Fractos",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Fractos",
+   "listNumber": 171,
+   "fieldNotes": "The fiend who fomented the War of Kings, and brought the Seven Realms to the brink of obliteration. He became a demon, and after biding his time for a thousand years, returned to exact his revenge.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e8/Fractos_DQH2.png"
+   ],
+   "exp": 30000,
+   "gold": "838g",
+   "markedVersion": "No",
+   "locations": "Story"
+  },
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Fractos Unfettered",
+   "listNumber": 172,
+   "fieldNotes": "After plunging the corrupted Cup of Kings into his chest, Fractos took on this ferocious final form.; Now that his strength exceeds that of the gods themselves, he plans to reduce the Seven Realms to rubble.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5b/Fractos_unfettered.png"
+   ],
+   "exp": 30000,
+   "gold": "861g",
+   "markedVersion": "No",
+   "locations": "Story"
+  }
+ ],
+ "kanji": "魔王ザラーム",
+ "romanji": "Maō Zarāmu",
+ "old": "n/a",
+ "first_game": "DQH2",
+ "art": [
+  "https://dragon-quest.org/w/images/8/82/Fractos_Unfettered_Art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes II"
+ ],
+ "categories": [
+  "Dragon Quest Heroes II bosses",
+  "Dragon Quest Heroes II: Twin Kings and the Prophecy's End characters"
+ ]
+}

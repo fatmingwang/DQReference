@@ -1,0 +1,63 @@
+{
+ "name": "First Test",
+ "source": "https://dragon-quest.org/w/index.php?title=First_Test",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "First Test",
+   "kanji": "しれんその1",
+   "romanji": "Shiren sono 1",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8d/Firsttrial.gif",
+    "https://dragon-quest.org/w/images/8/84/DQVI_DS_Scorching_man.png"
+   ],
+   "hp": 1000,
+   "mp": "Infinite",
+   "attack": 90,
+   "defense": 20,
+   "agility": 72,
+   "exp": 550,
+   "gold": 220,
+   "tameRate": "NA",
+   "bestiaryNumber": "Unnumbered boss monster",
+   "spells": "Frizz; Sizz",
+   "skills": "Fuddle Dance; Flame Breath",
+   "locations": "Hallowed Hollow",
+   "items": "Seed of agility 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "bang-resist": "100%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "100%",
+   "sap-resist": "50%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "0%",
+   "fire-breath-resist": "100%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "しれんその1",
+ "romanji": "Shiren sono 1",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

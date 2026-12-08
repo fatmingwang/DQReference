@@ -1,0 +1,62 @@
+{
+ "name": "Inverzon",
+ "source": "https://dragon-quest.org/w/index.php?title=Inverzon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Inverzon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4d/Inverzon.png"
+   ],
+   "level": 35,
+   "hp": "4/10",
+   "mp": "2/10",
+   "attack": "5/10",
+   "defense": "4/10",
+   "wisdom": "2/10",
+   "agility": "3/10",
+   "family": "Zombie",
+   "abilities": "PoisonGas, SideStep, Surround",
+   "habitat": "Pirate Ship (Tara's Adventure)",
+   "breeding": "Hork x Hork",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Weak",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "None",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "None",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "さかさゾンビ",
+ "romanji": "sakasa zombie (Inverted Zombie)",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

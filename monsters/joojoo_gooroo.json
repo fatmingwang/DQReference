@@ -1,0 +1,59 @@
+{
+ "name": "Joojoo gooroo",
+ "source": "https://dragon-quest.org/w/index.php?title=Joojoo_gooroo",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Joojoo gooroo",
+   "kanji": "ブラックマージ",
+   "romanji": "Burakku maji",
+   "bestiaryNumber": 121,
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0d/Joojoogooroo_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/1/11/Joojoo_gooroo_ds.png"
+   ],
+   "hp": 130,
+   "mp": 48,
+   "attack": 132,
+   "defense": 83,
+   "agility": 58,
+   "exp": 477,
+   "gold": 146,
+   "spells": "Kasizzle",
+   "skills": "Burning Breath; Uses an Yggdrasil leaf.",
+   "item": "Glombolero( 1/128)",
+   "locations": "Central Island",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "75%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "75%",
+   "fuddle-resist": "25%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ブラックマージ",
+ "romanji": "Burakku maji",
+ "old": "Wilymage",
+ "first_game": "Dragon Quest IV",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9b/Joojoo_gooroo_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

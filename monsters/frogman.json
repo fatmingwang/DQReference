@@ -1,0 +1,69 @@
+{
+ "name": "Frogman",
+ "source": "https://dragon-quest.org/w/index.php?title=Frogman",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Frogman",
+   "kanji": "ランドゲーロ",
+   "romanji": "Randogēro",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e4/HQDQ8-119.gif"
+   ],
+   "hp": 116,
+   "mp": 16,
+   "exp": 88,
+   "gold": 18,
+   "attack": "83*",
+   "defense": 99,
+   "agility": 47,
+   "bestiaryNumber": "#119",
+   "description": "Frog-monsters with strange patterns covering their bodies. When provoked to reveal the human faces on their backs, they can use powerful spells and ice attacks which damage the whole party.",
+   "family": "Bug",
+   "spells": "Crackle (when turned over)",
+   "skills": "Chilly Breath (when turned over)",
+   "locations": "West Argonia; Princess Minnie's Castle region; Small isle west of Maella Abbey",
+   "items": "Waterweed mould 1/8; Cool cheese 1/128",
+   "evasion": "1/4",
+   "attack-resist": "0%",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "bang-resist": "0%",
+   "woosh-resist": "50%",
+   "crack-resist": "50%",
+   "zap-resist": "0%",
+   "flame-resist": "20%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ランドゲーロ",
+ "romanji": "Randogēro",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d1/DQVIII_Frogman.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

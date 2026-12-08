@@ -1,0 +1,71 @@
+{
+ "name": "Stalagosaur",
+ "source": "https://dragon-quest.org/w/index.php?title=Stalagosaur",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Orligon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/14/Orligon.png"
+   ],
+   "level": 75,
+   "hp": "8/10",
+   "mp": "7/10",
+   "attack": "8/10",
+   "defense": "8/10",
+   "wisdom": "7/10",
+   "agility": "6/10",
+   "family": "Dragon",
+   "in-game-description": "Its body hardened from hibernation",
+   "abilities": "Berserker, StrongD, TwinHits",
+   "breeding": "Divinegon x GigaDraco, GoldGolem",
+   "frizz-resist": "Immune",
+   "sizz-resist": "Immune",
+   "fire-breath-resist": "Immune",
+   "bang-resist": "Immune",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Strong",
+   "rock-resist": "Strong",
+   "zap-resist": "Strong",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "Strong",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "オリハルゴン",
+ "romanji": "Oriharugon",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0d/DQM2-3D_Stalagosaur_Artwork_Icon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest Monsters 2 bosses",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key bosses",
+  "Dragons"
+ ]
+}

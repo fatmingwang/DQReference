@@ -1,0 +1,60 @@
+{
+ "name": "Boogieing buttress",
+ "source": "https://dragon-quest.org/w/index.php?title=Boogieing_buttress",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "name": "Boogieing buttress",
+   "kanji": "デスマーブル",
+   "romanji": "Desumāburu",
+   "hp": 110,
+   "mp": 13,
+   "exp": 81,
+   "gold": 62,
+   "attack": 91,
+   "defense": 85,
+   "agility": 85,
+   "tameRate": "1/64",
+   "bestiaryNumber": "DLC #006",
+   "spells": "Frizzle",
+   "skills": "Weirder Dance",
+   "locations": "Kooky Keep",
+   "items": "Fur cape 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "80%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "50%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "15%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "15%"
+  }
+ ],
+ "kanji": "デスマーブル",
+ "romanji": "Desumāburu",
+ "first_game": "Dragon Quest VII",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6b/DQVII_Boogieing_buttress.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII 3DS"
+ ],
+ "categories": []
+}

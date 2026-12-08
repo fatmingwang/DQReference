@@ -1,0 +1,65 @@
+{
+ "name": "Prison guard",
+ "source": "https://dragon-quest.org/w/index.php?title=Prison_guard",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Prison Guard",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d7/Prisonguard.gif"
+   ],
+   "hp": 750,
+   "mp": 0,
+   "exp": 500,
+   "gold": 580,
+   "attack": 210,
+   "defense": 150,
+   "agility": 100,
+   "tameRate": "NA",
+   "bestiaryNumber": "Unnumbered boss monster",
+   "spells": "None",
+   "skills": "Flails weapon(125% damage); Violent slash(125% damage); Stone's Throw; Sandstorm",
+   "locations": "Gallows Moor",
+   "items": "Medicinal herb 1/4096",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "25%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "100%",
+   "poison-resist": 1005,
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "ろうごくへい",
+ "romanji": "Rō goku hei",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/21/DQVIDS_Animated_armour_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Necromancer",
+ "source": "https://dragon-quest.org/w/index.php?title=Necromancer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Necromancer",
+   "bestiaryNumber": 129,
+   "hp": 132,
+   "mp": 30,
+   "attack": 98,
+   "defense": 115,
+   "agility": 75,
+   "exp": 325,
+   "gold": 90,
+   "tameRate": "N/A",
+   "spells": "Bounce; Fizzle; Zing",
+   "skills": "None",
+   "item": "Prayer ring 1/64",
+   "locations": "Estuary Sanctuary; Central Continent",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "20%",
+   "poof-resist": "67%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "67%",
+   "drain-resist": "67%",
+   "sap-resist": "20%",
+   "poison-resist": "67%",
+   "stun-resist": "67%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/86/Necromancer_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/5/5d/Necromancer.png"
+   ]
+  }
+ ],
+ "kanji": "ネクロマンサー",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/40/DQV_Necromancer.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Phantasm",
+ "source": "https://dragon-quest.org/w/index.php?title=Phantasm",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest III HD-2D Remake",
+   "template": "DQ3HD2DEnemy",
+   "name": "Phantasm",
+   "kanji": "ファントム",
+   "romanji": "Fantomu",
+   "bestiaryNumber": "#149",
+   "family": "Floating",
+   "description": "Despicable spirits that turned Theddon into a village of death. They grow stronger each day by gorging on the anguish of any wandering souls they can catch",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/97/Phantasm_DQ_III_HD_sprite.png"
+   ],
+   "hp": 340,
+   "mp": 230,
+   "exp": 1060,
+   "gold": 32,
+   "attack": 108,
+   "defense": 198,
+   "agility": 74,
+   "spells": "Bang",
+   "skills": "Call for backup (phantasm); Paralysis Attack; Spooky Aura",
+   "item": "None",
+   "locations": "Theddon, at night",
+   "evasion": "1/8",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "25%",
+   "ice-resist": "-125%",
+   "wind-resist": "0%",
+   "strike-resist": "25%",
+   "lightning-resist": "-150%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "100%",
+   "snooze-resist": "100%",
+   "stumble-resist": "100%",
+   "stun-resist": "100%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ファントム",
+ "romanji": "Fantomu",
+ "old": "None",
+ "first_game": "DQ3HD",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dd/Phantasm_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest III HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest III HD-2D Remake bosses"
+ ]
+}

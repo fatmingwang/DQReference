@@ -1,0 +1,26 @@
+{
+ "name": "Tactical wizard",
+ "source": "https://dragon-quest.org/w/index.php?title=Tactical_wizard",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Tactical wizard",
+   "listNumber": 20,
+   "fieldNotes": "A scheming spellcaster spotted in Dawnsholm who uses his high IQ to manoeuvre monster mobs.; He may or may not be a magus who sold his soul to a demon, but one thing is certain: he has excellent taste in robes.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4d/Tactical_wizard_DQH_series.png"
+   ],
+   "exp": 85,
+   "gold": "200g",
+   "item": "None",
+   "locations": "Fire Place (Grudge Match: Green Dragon), The Lion's Den (Grudge Match: Feral Feline)"
+  }
+ ],
+ "first_game": "DQH",
+ "appears_in": [
+  "Dragon Quest Heroes"
+ ],
+ "categories": []
+}

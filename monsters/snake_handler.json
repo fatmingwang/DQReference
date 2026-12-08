@@ -1,0 +1,63 @@
+{
+ "name": "Snake handler",
+ "source": "https://dragon-quest.org/w/index.php?title=Snake_handler",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Snake handler",
+   "bestiaryNumber": 164,
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/46/Snakehandler_DQV_SNES.gif",
+    "https://dragon-quest.org/w/images/6/69/Snakehandler_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/e/ed/Snake_handler.png"
+   ],
+   "hp": 170,
+   "mp": 20,
+   "attack": 160,
+   "defense": 164,
+   "agility": 88,
+   "exp": 640,
+   "gold": 110,
+   "tameRate": "N/A",
+   "spells": "Absorb Magic; Kasizzle",
+   "skills": "Uses Yggdrasil leaf",
+   "item": "Legerdemantle 1/64",
+   "locations": "Crocodilopolis; Mt. Zugzwang",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "100%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "67%",
+   "zap-resist": "100%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "67%",
+   "drain-resist": "20%",
+   "sap-resist": "67%",
+   "poison-resist": "20%",
+   "stun-resist": "20%"
+  }
+ ],
+ "kanji": "ダークシャーマン",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c0/DQV_Snake_Handler.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Snakes"
+ ]
+}

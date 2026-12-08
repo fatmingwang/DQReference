@@ -1,0 +1,28 @@
+{
+ "name": "Sinisculpture",
+ "source": "https://dragon-quest.org/w/index.php?title=Sinisculpture",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI",
+   "template": "Enemy",
+   "name": "Sinisculpture",
+   "console": "DS",
+   "hp": 184,
+   "mp": 0,
+   "attack": 145,
+   "defense": 135,
+   "agility": 90,
+   "experience": 260,
+   "gold": 52,
+   "droppedItem": "Stone axe",
+   "bestiaryNumber": 102,
+   "skills": "Burning Breath"
+  }
+ ],
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

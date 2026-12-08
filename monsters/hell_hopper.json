@@ -1,0 +1,61 @@
+{
+ "name": "Hell hopper",
+ "source": "https://dragon-quest.org/w/index.php?title=Hell_hopper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Hell hopper",
+   "kanji": "ケムンクルス",
+   "romanji": "Kemunkurusu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b8/HQDQ8-216.gif"
+   ],
+   "hp": 163,
+   "mp": 255,
+   "exp": 52,
+   "gold": 20,
+   "attack": 279,
+   "defense": 166,
+   "agility": 130,
+   "bestiaryNumber": "#216",
+   "family": "Material",
+   "description": "A strange pair of monsters living together in a symbiotic relationship. Said to drop an exceedingly rare pair of shoes when defeated.",
+   "spells": "Ban Dance; Bounce; Fizzle; Kaboom",
+   "skills": "None",
+   "locations": "Dragovian Path",
+   "items": "Moon's mercy 1/32; Elevating shoes 1/256",
+   "evasion": "1/4",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "100%",
+   "crack-resist": "0%",
+   "zap-resist": "25%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "25%",
+   "troop-resist": "25%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "15%"
+  }
+ ],
+ "kanji": "ケムンクルス",
+ "romanji": "Kemunkurusu",
+ "first_game": "Dragon Quest VIII",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

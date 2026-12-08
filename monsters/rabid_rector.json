@@ -1,0 +1,58 @@
+{
+ "name": "Rabid rector",
+ "source": "https://dragon-quest.org/w/index.php?title=Rabid_rector",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Rabid rector",
+   "kanji": "スカイシーカー",
+   "romanji": "Sukai shika",
+   "hp": 1340,
+   "mp": 700,
+   "attack": 360,
+   "defense": 310,
+   "wisdom": 770,
+   "agility": 520,
+   "bestiary": "#421",
+   "rank": "A",
+   "in-game-description": "Mysterious men of the cloth who are believed to be able to leap through space and time. They generally float about among the clouds, causing much excitement among those enthused by unidentified flying objects",
+   "talents": "Walking Disaster (lv. 1)",
+   "traits": "Late Bloomer (lv. 1); Rando-Ping (lv. 20); Critical Theorist (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Snappy Comeback (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "0%",
+   "electricity-resist": "-25%",
+   "light-resist": "50%",
+   "dark-resist": "0%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "50%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "-25%",
+   "stun-resist": "25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "スカイシーカー",
+ "romanji": "Sukai shika",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/3/39/Rabid_rector_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

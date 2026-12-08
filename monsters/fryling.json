@@ -1,0 +1,68 @@
+{
+ "name": "Fryling",
+ "source": "https://dragon-quest.org/w/index.php?title=Fryling",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Fryling",
+   "kanji": "よろい竜",
+   "romanji": "Yoroi ryū",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4c/Armorgon_DQVII_PSX.png"
+   ],
+   "hp": 90,
+   "mp": 0,
+   "exp": "46 (PS1); 69 (3DS)",
+   "gold": "20 (PS1); 30 (3DS)",
+   "attack": 69,
+   "defense": 80,
+   "agility": 58,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#075",
+   "spells": "None",
+   "skills": "Flame Breath; Call for backup (Armoured wartoise)",
+   "locations": "Mountaintop Tunnel; Pillar of Sulkk; Falls Hollow",
+   "items": "Boomerang W 1/256",
+   "evasion": "0/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "60%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "0%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "15%"
+  }
+ ],
+ "kanji": "よろい竜",
+ "romanji": "Yoroi ryū",
+ "old": "Armorgon",
+ "first_game": "DQ7",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/69/DQVII_ArmorDragon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

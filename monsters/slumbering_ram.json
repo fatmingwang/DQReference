@@ -1,0 +1,68 @@
+{
+ "name": "Slumbering ram",
+ "source": "https://dragon-quest.org/w/index.php?title=Slumbering_ram",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Slumbering ram",
+   "kanji": "ラリホーン",
+   "romanji": "Rarihōrn",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a9/Sleephorn.gif",
+    "https://dragon-quest.org/w/images/c/c4/Slumbering_ram_DQVI_DS.png"
+   ],
+   "hp": 130,
+   "mp": 13,
+   "attack": 95,
+   "defense": 78,
+   "agility": 47,
+   "exp": 85,
+   "gold": 30,
+   "tameRate": "N/A",
+   "bestiaryNumber": "#063",
+   "spells": "Snooze; Kasnooze",
+   "skills": "None",
+   "locations": "Well south of Alltrades Abbey region; Murdaw's Keep; Hazy Heights; Arkbolt region; Hallowed Hollow",
+   "items": "Moonwort bulb 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "strike-resist": "15%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "burning-breath-resist": "90%",
+   "fuddle-resist": "15%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "50%",
+   "sap-resist": "15%",
+   "fizzle-resist": "15%",
+   "drain-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "army-resist": "0%",
+   "remake-changes": "HP reduced to 103."
+  }
+ ],
+ "kanji": "ラリホーン",
+ "romanji": "Rarihōrn",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/97/DQVI_DS_Slumbering_Ram.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

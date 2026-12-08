@@ -1,0 +1,66 @@
+{
+ "name": "Puppetor",
+ "source": "https://dragon-quest.org/w/index.php?title=Puppetor",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Puppetor",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5b/Puppetor.png"
+   ],
+   "level": 35,
+   "hp": "4/10",
+   "mp": "5/10",
+   "attack": "4/10",
+   "defense": "3/10",
+   "wisdom": "6/10",
+   "agility": "4/10",
+   "family": "Material",
+   "abilities": "LureDance, OddDance, Pheromone",
+   "habitat": "Ice Tower",
+   "breeding": "Material family x Gremlin",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "None",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "None",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Weak",
+   "dazzle-resist": "Weak",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "Weak",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "None",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "フィアーパペット",
+ "romanji": "Fire Puppet",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8e/DQM2_Puppetor.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

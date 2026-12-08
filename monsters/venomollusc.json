@@ -1,0 +1,63 @@
+{
+ "name": "Venomollusc",
+ "source": "https://dragon-quest.org/w/index.php?title=Venomollusc",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Venomollusc",
+   "kanji": "ヨミフラシ",
+   "romanji": "Yomifurashi",
+   "bestiaryNumber": "#250",
+   "family": "Aquatic & Bug",
+   "description": "Underlings of Mariella's met in the Mermaid's Sanctuary. These monstrous molluscs were possessed of potent poison, with which they liked to sap their enemies' strength",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/55/Venomollusc_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 758,
+   "mp": 48,
+   "exp": 1400,
+   "gold": 170,
+   "attack": 172,
+   "defense": 248,
+   "agility": 44,
+   "spells": "Buff; Fuddle; Whack",
+   "skills": "N/A",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Mermaids' Sanctuary",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "-125%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "0%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ヨミフラシ",
+ "romanji": "Yomifurashi",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses"
+ ]
+}

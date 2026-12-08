@@ -1,0 +1,67 @@
+{
+ "name": "Octavian",
+ "source": "https://dragon-quest.org/w/index.php?title=Octavian",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Octavian",
+   "kanji": "オクトネイビー",
+   "romanji": "Okuto neibi",
+   "bestiaryNumber": "#274",
+   "family": "Aquatic & Undead",
+   "description": "Captain of a ghost ship crewed by the spirits and skeletons of long-lost sailors. It silently roams the seas, attacking treasure-hunters and taking their booty for its own",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e6/Octavian_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 7500,
+   "mp": 888,
+   "exp": 176176,
+   "gold": 7600,
+   "attack": 443,
+   "defense": 516,
+   "agility": 333,
+   "spells": "Acceleratle; Bounce; Oomph",
+   "skills": "Cop Out; Cutting Edge; Defending Champion; Helm Splitter; Mercurial Thrust; Multislice; Muster Strength; Recovers HP per turn",
+   "item": "Ripple of Disruption scroll (100%)",
+   "steal": "Thanatos' shield (1/16)",
+   "locations": "Ghost Ship",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "-125%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "25%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "25%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "25%",
+   "sap-resist": "100%"
+  }
+ ],
+ "kanji": "オクトネイビー",
+ "romanji": "Okuto neibi",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "art": [
+  "https://dragon-quest.org/w/images/9/96/Octavian.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Cephalopods",
+  "Dragon Quest II HD-2D Remake bosses"
+ ]
+}

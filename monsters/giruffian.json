@@ -1,0 +1,62 @@
+{
+ "name": "Giruffian",
+ "source": "https://dragon-quest.org/w/index.php?title=Giruffian",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Giruffian",
+   "kanji": "ジラフマスター",
+   "romanji": "Jirafu masta",
+   "hp": 1350,
+   "mp": 340,
+   "attack": 580,
+   "defense": 510,
+   "wisdom": 610,
+   "agility": 440,
+   "bestiary": "#243",
+   "rank": "D",
+   "in-game-description": "As calves, these creatures are known as girascals. Those with a nose for mischief become girapscallions as adolescents. Only the biggest and toughest become giruffians - the rest are merely giriff-raff",
+   "talents": "Martial Maven (lv. 1)",
+   "traits": "Stunning Touch (lv. 1); Critical Triumph (lv. 20); Ace Evader (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Sizzmeister (lv. 1); Ultra Crafty Sizzer (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ジラフマスター",
+ "romanji": "Jirafu masta",
+ "old": "None",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/c/cb/Giruffian_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Rivals",
+  "Dragon Quest X",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": []
+}

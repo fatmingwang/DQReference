@@ -1,0 +1,71 @@
+{
+ "name": "Trickstar",
+ "source": "https://dragon-quest.org/w/index.php?title=Trickstar",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Trickstar",
+   "kanji": "マージスター",
+   "romanji": "Mājisutā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f6/Magestar_DQVII_PSX.png"
+   ],
+   "hp": 240,
+   "mp": 50,
+   "exp": "115 (PS1); 173 (3DS)",
+   "gold": "80 (PS1); 120 (3DS)",
+   "attack": 135,
+   "defense": 95,
+   "agility": 120,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#271",
+   "spells": "Multiheal",
+   "skills": "Fuddle Dance",
+   "locations": "Ocean near Estard Island (after the Demon King's resurrection)",
+   "items": "Prayer ring 1/128",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "50%",
+   "sap-resist": "0%",
+   "poison-resist": "50%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "マージスター",
+ "romanji": "Mājisutā",
+ "old": "MageStar",
+ "first_game": "DQ7",
+ "caption": "Arrt by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f1/DQVII_MageStar.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VII",
+  "Dragon Quest X",
+  "Torneko's Great Adventure 3: Mysterious Dungeon"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

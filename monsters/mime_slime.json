@@ -1,0 +1,68 @@
+{
+ "name": "Mime slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Mime_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "MimeSlime",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8a/Mimeslime.png"
+   ],
+   "level": 40,
+   "hp": "6/10",
+   "mp": "7/10",
+   "attack": "4/10",
+   "defense": "4/10",
+   "wisdom": "6/10",
+   "agility": "5/10",
+   "family": "slime",
+   "in-game-description": "Prefers to make its enemies laugh.",
+   "abilities": "Ahh, Panicall, LoveRain",
+   "habitat": "Only available via breeding",
+   "breeding": "Healer x 1EyeClown, EvilWand, TreeBoy; WonderEgg x Devil family",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "Weak",
+   "bang-resist": "Weak",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Weak",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Strong",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "Weak",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Strong",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "None",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "ピエロスライム",
+ "romanji": "Clown Slime",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6d/DQM2_MimeSlime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

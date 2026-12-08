@@ -1,0 +1,27 @@
+{
+ "name": "Gadis",
+ "source": "https://dragon-quest.org/w/index.php?title=Gadis",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Gadis",
+   "console": "DS",
+   "hp": 1900,
+   "mp": 600,
+   "bestiaryNumber": 393
+  }
+ ],
+ "kanji": "ガーディス",
+ "first_game": "Dragon Quest: Monster Battle Road: Victory",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4e/Toriyama_Gadis.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2 Pro"
+ ],
+ "categories": []
+}

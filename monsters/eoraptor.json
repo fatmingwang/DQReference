@@ -1,0 +1,60 @@
+{
+ "name": "Eoraptor",
+ "source": "https://dragon-quest.org/w/index.php?title=Eoraptor",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Eoraptor",
+   "kanji": "テラノザース",
+   "romanji": "Teranozāsu",
+   "bestiaryNumber": 91,
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e4/Eoraptor_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/7/7a/Eoraptor_ds.png"
+   ],
+   "hp": 90,
+   "mp": 10,
+   "attack": 85,
+   "defense": 75,
+   "agility": 40,
+   "exp": 116,
+   "gold": 45,
+   "spells": "None",
+   "skills": "Flees",
+   "item": "Bronze armor( 1/64)",
+   "locations": "Cascade Cave region ; Burland region (Chapter 5); Femiscyra region ; Cove's Cove; Rosehill region",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "25%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "25%",
+   "sap-resist": "75%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "テラノザース",
+ "romanji": "Teranozāsu",
+ "old": "Tyrannosaur",
+ "first_game": "DQ4",
+ "art": [
+  "https://dragon-quest.org/w/images/5/59/DQIV_DS_Eoraptor.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

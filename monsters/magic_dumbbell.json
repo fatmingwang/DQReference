@@ -1,0 +1,65 @@
+{
+ "name": "Magic dumbbell",
+ "source": "https://dragon-quest.org/w/index.php?title=Magic_dumbbell",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Magic dumbbell",
+   "kanji": "マージリンリン",
+   "romanji": "Majirinrin",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/44/HQDQ8-121.gif"
+   ],
+   "hp": 78,
+   "mp": 14,
+   "exp": 41,
+   "gold": 9,
+   "attack": "84 (128 when leveled)",
+   "defense": 90,
+   "agility": "60 (73 when leveled)",
+   "bestiaryNumber": "#121",
+   "family": "Material",
+   "description": "In groups, these otherwise silly looking monsters are capable of playing melodies that can lay low even experienced adventurers.",
+   "spells": "Drain Magic (when leveled up); Frizzle (when leveled up)",
+   "skills": "Call for help.; Curse-inducing song.; Laugh (Waste turn.); Level-up song",
+   "locations": "West Argonia",
+   "items": "Red mould (common); Rapier (rare)",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "50%",
+   "crack-resist": "50%",
+   "zap-resist": "25%",
+   "flame-resist": "25%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "15%"
+  }
+ ],
+ "kanji": "マージリンリン",
+ "romanji": "Majirinrin",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/13/DQVIII_Magic_Dumbbell.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

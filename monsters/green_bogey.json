@@ -1,0 +1,58 @@
+{
+ "name": "Green bogey",
+ "source": "https://dragon-quest.org/w/index.php?title=Green_bogey",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Green bogey",
+   "kanji": "キラーシャドー",
+   "romanji": "Kira shyado",
+   "hp": 1280,
+   "mp": 560,
+   "attack": 580,
+   "defense": 430,
+   "wisdom": 630,
+   "agility": 500,
+   "bestiary": "#488",
+   "rank": "B",
+   "in-game-description": "Spirits that are very much in touch with their emotions. This manifests itself externally, producing the dashing colouration you see. Be warned, however, as their colour indicates their mood - use it to judge whether a curse or a cuddle is coming your way!",
+   "talents": "Hater (lv. 1)",
+   "traits": "Ultra Crafty Whacker (lv. 1); Ultra Crafty Paralyser (lv. 20); Spongy Skin (lv. 40)",
+   "ltraits": "Tactical Trooper (lv. 1); Insult to Injury (lv. 1); Rando-Panic (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "25%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "-25%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "25%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "0%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "キラーシャドー",
+ "romanji": "Kira shyado",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/6/65/Green_bogey_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

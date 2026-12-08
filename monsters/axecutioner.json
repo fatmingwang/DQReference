@@ -1,0 +1,69 @@
+{
+ "name": "Axecutioner",
+ "source": "https://dragon-quest.org/w/index.php?title=Axecutioner",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Axecutioner",
+   "kanji": "ブッチョマン",
+   "romanji": "Bucchoman",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/bc/Butchman_DQVII_PSX.gif"
+   ],
+   "hp": 150,
+   "mp": 5,
+   "exp": "83 (PS1); 125 (3DS)",
+   "gold": "57 (PS1); 86 (3DS)",
+   "attack": 100,
+   "defense": 78,
+   "agility": 81,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#117",
+   "spells": "Crack",
+   "skills": "Dazzleflash",
+   "locations": "Den of the Dwarves; The Beacon",
+   "items": "Iron axe 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "15%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "50%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "50%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ブッチョマン",
+ "romanji": "Bucchoman",
+ "old": "ButchMan",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3e/ButchMan.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

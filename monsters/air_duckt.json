@@ -1,0 +1,62 @@
+{
+ "name": "Air duckt",
+ "source": "https://dragon-quest.org/w/index.php?title=Air_duckt",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Air duckt",
+   "bestiaryNumber": 117,
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/05/Air_duckt_snes.png",
+    "https://dragon-quest.org/w/images/4/4f/Airduckt_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/0/01/Airduckt_DQV_DS.png"
+   ],
+   "hp": 119,
+   "mp": 10,
+   "attack": 89,
+   "defense": 73,
+   "agility": 64,
+   "exp": 217,
+   "gold": 60,
+   "tameRate": "N/A",
+   "spells": "Fuddle",
+   "skills": "None",
+   "item": "Cherub chime 1/64",
+   "locations": "Knightmare Towers; Stairway to Zenithia",
+   "evasion": "1/16",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "67%",
+   "drain-resist": "67%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "67%"
+  }
+ ],
+ "kanji": "バルーン",
+ "romanji": "Balloon",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/1/17/Air_duckt_modern_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

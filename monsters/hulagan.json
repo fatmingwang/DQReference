@@ -1,0 +1,65 @@
+{
+ "name": "Hulagan",
+ "source": "https://dragon-quest.org/w/index.php?title=Hulagan",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Hulagan",
+   "bestiaryNumber": 57,
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fe/Hulagan_DQV_SNES.gif",
+    "https://dragon-quest.org/w/images/e/e0/Hulagan_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/0/0c/Hulagan.png"
+   ],
+   "hp": 58,
+   "mp": 0,
+   "attack": 49,
+   "defense": 37,
+   "agility": 32,
+   "exp": 55,
+   "gold": 42,
+   "tameRate": "1/16",
+   "spells": "None",
+   "skills": "Desperate attack; Sultry Dance",
+   "item": "Leather kilt 1/32",
+   "locations": "Abovitall Tower; Scary Lair area",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "20%"
+  }
+ ],
+ "kanji": "エンプーサ",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/03/DQV_DS_Hulagan.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

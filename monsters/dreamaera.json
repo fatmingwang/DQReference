@@ -1,0 +1,64 @@
+{
+ "name": "Dreamaera",
+ "source": "https://dragon-quest.org/w/index.php?title=Dreamaera",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Dreamaera",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b7/Dreamaera_DQVI_DS.png"
+   ],
+   "hp": 93,
+   "mp": 17,
+   "exp": 123,
+   "gold": 78,
+   "attack": 103,
+   "defense": 73,
+   "agility": 94,
+   "tameRate": "1/32",
+   "bestiaryNumber": 91,
+   "spells": "Midheal",
+   "skills": "Cool Breath",
+   "locations": "The Spiegelspire; Chateau de Sass region",
+   "items": "Chimaera wing 1/32",
+   "evasion": "1/16",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "50%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "50%",
+   "sap-resist": "15%",
+   "poison-resist": "15%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "キメイラ",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/ab/DQVI_DS_Dreamaera.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

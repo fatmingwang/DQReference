@@ -1,0 +1,48 @@
+{
+ "name": "Trialblazer",
+ "source": "https://dragon-quest.org/w/index.php?title=Trialblazer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Trialblazer (Killing machine-type)",
+   "kanji": "試練の番人(キラーマシン)",
+   "romanji": "Shiren no bannin (Kiraa mashin)",
+   "listNumber": 108,
+   "fieldNotes": "A target for trialists trying to boost the upper limit of their tension-building ability to twenty. The energy enveloping its formidable frame protects it against all attacks except coups de grâce.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f1/Killing_machine_DQH_series.png"
+   ],
+   "exp": 75,
+   "gold": "144g",
+   "item": "Platinum ore, Mirrorstone",
+   "locations": "The Serpent's Lair (Grudge Match: Surly Serpent)"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Trialblazer (Type G0-type)",
+   "kanji": "試練の番人(タイプG)",
+   "romanji": "Shiren no bannin (Taipu G)",
+   "listNumber": 109,
+   "fieldNotes": "A target for trialists trying to boost the upper limit of their tension-building ability to a hundred. The energy enveloping its formidable frame protects it against all attacks except coups de grâce.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1e/Type_g0_DQH_series.png"
+   ],
+   "exp": 90,
+   "gold": "172g",
+   "item": "Platinum ore, Mirrorstone",
+   "locations": "The Serpent's Lair (Grudge Match: Surly Serpent)"
+  }
+ ],
+ "kanji": "試練の番人",
+ "romanji": "Shiren no bannin",
+ "first_game": "DQH",
+ "appears_in": [
+  "Dragon Quest Heroes"
+ ],
+ "categories": [
+  "Dragon Quest Heroes: The World Tree's Woe and the Blight Below bosses"
+ ]
+}

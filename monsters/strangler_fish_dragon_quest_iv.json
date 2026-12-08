@@ -1,0 +1,60 @@
+{
+ "name": "Strangler fish (Dragon Quest IV)",
+ "source": "https://dragon-quest.org/w/index.php?title=Strangler_fish_%28Dragon_Quest_IV%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Strangler fish",
+   "kanji": "ピラニアン",
+   "romanji": "Piranian",
+   "bestiaryNumber": 177,
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4b/Stranglerfish_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/2/29/Strangler_fish_ds.png"
+   ],
+   "hp": 55,
+   "mp": 3,
+   "attack": 58,
+   "defense": 30,
+   "agility": 50,
+   "exp": 80,
+   "gold": 43,
+   "spells": "Kasap (fails); Sap",
+   "skills": "None",
+   "item": "Chain sickle( 1/64)",
+   "locations": "Ocean near Havre Léon",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "25%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ピラニアン",
+ "old": "Piranian, Angleron",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/01/Strangler_fish_%28DQIV%29.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

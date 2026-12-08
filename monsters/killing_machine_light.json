@@ -1,0 +1,75 @@
+{
+ "name": "Killing machine light",
+ "source": "https://dragon-quest.org/w/index.php?title=Killing_machine_light",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Killing machine light",
+   "kanji": "キラーマシンライト",
+   "romanji": "Kirā mashin raito",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f4/DQT_Killing_Machine_Lite.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 100,
+   "hp": 517,
+   "mp": 185,
+   "move": 2,
+   "attack": 291,
+   "defense": 255,
+   "agility": 197,
+   "wisdom": 110,
+   "weight": 15,
+   "bskill1": "Flame Slash",
+   "bskill2": "Sizzling Slash*",
+   "bskill3": "N/a",
+   "askill1": "ATK +5 / Stats Up",
+   "askill2": "Zam Res +25 / Stats Up",
+   "askill3": "Sizzling Slash Potency +5% / Stats Up",
+   "askill4": "Woosh Res +25 / Stats Up",
+   "askill5": "Sizzling Slash Potency +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "Sizzling Slash Potency +2%",
+   "bperk2": "N/a",
+   "bperk3": "N/a",
+   "aperk1": "ATK +5: Raises ATK by 5.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Half Res",
+   "poison-resist": "Immune",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "キラーマシンライト",
+ "romanji": "Kirā mashin raito",
+ "first_game": "DQMSL",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fb/DQMSL_Killing_machine_light.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

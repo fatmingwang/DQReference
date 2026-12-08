@@ -1,0 +1,66 @@
+{
+ "name": "Wisp-o'-smoke",
+ "source": "https://dragon-quest.org/w/index.php?title=Wisp-o%27-smoke",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Wisp-o'-smoke",
+   "bestiaryNumber": 70,
+   "hp": 35,
+   "mp": 8,
+   "attack": 68,
+   "defense": 58,
+   "agility": 46,
+   "exp": 77,
+   "gold": 17,
+   "tameRate": "N/A",
+   "spells": "Sizzle",
+   "skills": "None",
+   "item": "Magic water 1/8",
+   "locations": "Scary Lair; Scuttlebutt area; Stockenbarrel area ; Tunnel south of Zoomingale",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "100%",
+   "fire-breath-resist": "100%",
+   "bang-resist": "20%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "0%",
+   "drain-resist": "67%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "20%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/32/Wisposmoke_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/c/c6/Wisp_o_smoke.png"
+   ]
+  }
+ ],
+ "kanji": "デススパーク",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/ba/DQV_DS_Wisp-o%27-Smoke.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Ghosts"
+ ]
+}

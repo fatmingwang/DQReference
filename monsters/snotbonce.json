@@ -1,0 +1,74 @@
+{
+ "name": "Snotbonce",
+ "source": "https://dragon-quest.org/w/index.php?title=Snotbonce",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "variant": "Dragon Quest XI",
+   "name": "Snotbonce",
+   "kanji": "グリンバングル",
+   "romanji": "Gurinbanguru",
+   "bestiaryNumber": "#424",
+   "family": "Demon",
+   "description": "Supposedly holy beasts from an ancient tale. In truth, they were just tricking people into worshipping them in order to feed their egos.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/54/Snotbonce_XI_sprite.png"
+   ],
+   "hp": 320,
+   "mp": 20,
+   "attack": 237,
+   "defense": 219,
+   "agility": 186,
+   "exp": 1103,
+   "gold": 301,
+   "spells": "None",
+   "skills": "Become Pepped up; Call for backup (Snotbonce or Bilebonnet); Just Claws (Pep power, with Bilebonnet)",
+   "items": "Twisted talons 1/16; Sunny citrine 1/64",
+   "locations": "The Emerald Coast (third act); The Kingsbarrow (third act)",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "50%",
+   "wind-resist": "50%",
+   "rock-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "50%",
+   "drain-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "50%",
+   "poison-resist": "25%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "0%",
+   "charm-resist": "100%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "グリンバングル",
+ "romanji": "Gurinbanguru",
+ "old": "None",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a5/DQXI_Snotbonce.png"
+ ],
+ "appears_in": [
+  "Dragon Quest X",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

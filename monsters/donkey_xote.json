@@ -1,0 +1,67 @@
+{
+ "name": "Donkey xote",
+ "source": "https://dragon-quest.org/w/index.php?title=Donkey_xote",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Donkey xote",
+   "kanji": "ドンガンバ",
+   "romanji": "Donganba",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7e/Quixotron.gif"
+   ],
+   "hp": 97,
+   "mp": 0,
+   "exp": "61 (PS1); 92 (3DS)",
+   "gold": "48 (PS1); 72 (3DS)",
+   "attack": 90,
+   "defense": 62,
+   "agility": 63,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#100",
+   "skills": "Body Slam; Focus Strength; Misses",
+   "locations": "Aeolus Vale",
+   "items": "Iron armour 1/128",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "90%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "15%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ドンガンバ",
+ "romanji": "Donganba",
+ "old": "Quixotron",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/58/Donkey_Xote.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

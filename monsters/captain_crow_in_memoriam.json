@@ -1,0 +1,38 @@
+{
+ "name": "Captain Crow in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Captain_Crow_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Captain Crow in Memoriam",
+   "kanji": "追憶のクロウ",
+   "romanji": "Tsuioku no kurō",
+   "hp": 8400,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 686,
+   "defense": 222,
+   "agility": 190,
+   "bestiaryNumber": 318,
+   "family": "Special (Undead)",
+   "skills": "Acts thrice per turn; Sword slash (125% damage); Disruptive Wave; Psyche Up; Thin Air",
+   "locations": "Memories Lane",
+   "items": "Seed of life"
+  }
+ ],
+ "kanji": "追憶のクロウ",
+ "romanji": "Tsuioku no kurō",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Undead"
+ ]
+}

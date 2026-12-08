@@ -1,0 +1,74 @@
+{
+ "name": "Togamihime",
+ "source": "https://dragon-quest.org/w/index.php?title=Togamihime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "War Goddess Togamihime",
+   "kanji": "軍神トガミヒメ軍神トガミヒメ",
+   "romanji": "Gunshin Togamihime",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7a/DQT_War_Goddess_Togamihime.png"
+   ],
+   "family": "???",
+   "role": "Support",
+   "lvl": 130,
+   "hp": 1310,
+   "mp": 556,
+   "move": 2,
+   "attack": 223,
+   "defense": 402,
+   "agility": 512,
+   "wisdom": 281,
+   "weight": 50,
+   "bskill1": "Prayer Whistle",
+   "bskill2": "Life Whistle*",
+   "bskill3": "War Goddess Whistle*",
+   "askill1": "Soil's Judgement / Stats Up",
+   "askill2": "Woosh Res +25 / Stats Up",
+   "askill3": "Wind's Judgement: When any other ally makes a breath attack: Attacks with Wind's Judgement if enemy is within 1 to 4-space range / Martial MP Cost -5% / Stats Up",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Auto MP Regen (S): Action start: Restores 4% of max MP / Martial MP Cost -5% / Stats Up",
+   "lperk1": "Raises martial potency/recovery of all allies, including herself, by 10% in a 5x5 square around her.",
+   "bperk1": "Heavenly Raiment: Battle start: Raises AGL and Move for 3 turns",
+   "bperk2": "Max MP +15; Max HP +30",
+   "bperk3": "Martial MP Cost -2%",
+   "aperk1": "Soil's Judgement: hen any other ally makes a martial attack: Attacks with Soil's Judgement if enemy is within 1 to 4-space range",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Half Res",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "軍神トガミヒメ",
+ "romanji": "Gunshin Togamihime",
+ "first_game": "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c0/DM2-3D_War_Goddess_Togamihime_Artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

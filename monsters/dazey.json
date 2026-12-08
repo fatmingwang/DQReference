@@ -1,0 +1,68 @@
+{
+ "name": "Dazey",
+ "source": "https://dragon-quest.org/w/index.php?title=Dazey",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Dazey",
+   "bestiaryNumber": "#675",
+   "family": "Nature",
+   "description": "A fleur fatale found in the Neverglade, where it puffs out stupendously soporific pollen in order to send enemies to sleep",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/af/Dazey_XI_sprite.png"
+   ],
+   "hp": 995,
+   "mp": 114,
+   "attack": 183,
+   "defense": 156,
+   "agility": 75,
+   "exp": 1700,
+   "gold": 220,
+   "spells": "Bang",
+   "skills": "Occasionally acts twice.; Death Dance; Desperate attack; Sleep Attack; Sweet Breath",
+   "items": "None",
+   "locations": "Neverglade (S: Definitive Edition)",
+   "evasion": "N/A",
+   "fire-resist": "-125%",
+   "ice-resist": "-110%",
+   "wind-resist": "0%",
+   "rock-resist": "25%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "25%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "fuddle-resist": "50%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "100%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "100%",
+   "stumble-resist": "0%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "まどろみそう",
+ "old": "None",
+ "first_game": "DQ11",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d2/DQXI_Chewlip.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

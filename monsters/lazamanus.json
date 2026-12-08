@@ -1,0 +1,62 @@
+{
+ "name": "Lazamanus",
+ "source": "https://dragon-quest.org/w/index.php?title=Lazamanus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Lazamanus",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3f/Lazamanus.png"
+   ],
+   "level": 75,
+   "hp": "7/10",
+   "mp": "5/10",
+   "attack": "9/10",
+   "defense": "5/10",
+   "wisdom": "5/10",
+   "agility": "7/10",
+   "family": "Zombie",
+   "abilities": "K.O Dance, LifeDance, TakeMagic",
+   "breeding": "WhiteKing x DracoLord",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Strong",
+   "rock-resist": "Weak",
+   "zap-resist": "Weak",
+   "water-resist": "Weak",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Weak",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Weak",
+   "decelerate-resist": "Weak",
+   "fizzle-resist": "Weak",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "Weak",
+   "gobstopper-resist": "Weak",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "ラザマナス",
+ "romanji": "Razamanasu",
+ "old": "Lazamanus",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

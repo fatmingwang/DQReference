@@ -1,0 +1,70 @@
+{
+ "name": "Solaris",
+ "source": "https://dragon-quest.org/w/index.php?title=Solaris",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Solaris",
+   "kanji": "ヘルプラネット",
+   "romanji": "Herupuranetto",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/af/DQVIII_PS2_Solaris.png"
+   ],
+   "hp": 457,
+   "mp": 0,
+   "exp": 468,
+   "gold": 86,
+   "attack": 331,
+   "defense": 203,
+   "agility": 129,
+   "bestiaryNumber": "#231",
+   "family": "Elemental",
+   "description": "A mad planet with evil ambitions. Calls forth meteor storms to destroy any who dare oppose it.",
+   "spells": "None",
+   "skills": "Starfall",
+   "locations": "Heavenly Dais",
+   "items": "Moonwort bulb 1/16; Seed of skill 1/64",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "bang-resist": "50%",
+   "woosh-resist": "50%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "100%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "100%",
+   "remake-changes": "Stellar fan 1/128 is now the rare drop, replacing Moonwort bulb."
+  }
+ ],
+ "kanji": "ヘルプラネット",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/ca/DQVIII_Solaris.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Rover",
+ "source": "https://dragon-quest.org/w/index.php?title=Rover",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 279,
+   "name": "Rover",
+   "family": "Beast",
+   "hp": 5000,
+   "mp": 50,
+   "attack": 325,
+   "defense": 278,
+   "agility": 152,
+   "experience": 42500,
+   "gold": 3750,
+   "skills": "Chilly Breath, Stomp",
+   "drop": "Magic beast hide",
+   "description": "Vicious guard dog of the Inntouchables. Only heeds the instructions of the innfamous Al Capinne.; ; Was left as a pup on Al Capinne's doorstep. He raised the little rascal, and watched him grow into a deadly drastic drackal!",
+   "fire": 150,
+   "ice": 50,
+   "light": 150,
+   "dark": 50,
+   "drnmp": 100,
+   "petri": 25,
+   "illus": 25,
+   "attract": 15,
+   "mrdown": 50
+  }
+ ],
+ "kanji": "ギャングアニマル",
+ "first_game": "DQ9",
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Siren",
+ "source": "https://dragon-quest.org/w/index.php?title=Siren",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Siren",
+   "kanji": "デスセイレス",
+   "romanji": "Desuseiresu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fb/HQDQ8-254.gif"
+   ],
+   "hp": 112,
+   "mp": 16,
+   "exp": 123,
+   "gold": 43,
+   "attack": 27,
+   "defense": 86,
+   "agility": 63,
+   "bestiaryNumber": "#254",
+   "description": "Evil mermaids that seduce and lure unwary sailors to their deaths with the tantalizing promise of Puff-Puff delights.",
+   "family": "Aquatic",
+   "spells": "Sizzle",
+   "skills": "Puff-Puff; Sultry Dance; Psyche Up; Raises tension higher and higher (increases Tension by three stages)",
+   "locations": "The Ocean",
+   "items": "Coral hairpin 1/32; Wizard's staff 1/64",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "25%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "shock-resist": "100%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "50%",
+   "remake-changes": "Fishnet stockings 1/64 replaces Wizard's staff as rare drop."
+  }
+ ],
+ "kanji": "デスセイレス",
+ "romanji": "Desuseiresu",
+ "old": "None",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/22/DQVIII_Siren.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

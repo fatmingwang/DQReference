@@ -1,0 +1,78 @@
+{
+ "name": "Great muddy hand",
+ "source": "https://dragon-quest.org/w/index.php?title=Great_muddy_hand",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Great muddy hand",
+   "kanji": "ギガハンド",
+   "romanji": "Gigahando",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6d/DQT_Great_Muddy_Hand.png"
+   ],
+   "family": "Inorganic",
+   "role": "Debuff",
+   "lvl": 120,
+   "hp": 1182,
+   "mp": 318,
+   "move": 2,
+   "attack": 310,
+   "defense": 375,
+   "agility": 375,
+   "wisdom": 187,
+   "weight": 35,
+   "bskill1": "Ram",
+   "bskill2": "Rake*",
+   "bskill3": "Shocking Hand*",
+   "askill1": "Finger Fiddle/Stats Up",
+   "askill2": "Woosh Res +25/Stats Up",
+   "askill3": "Shocking Hand Potency +5%/Stats Up; Stun Success Rate +5%",
+   "askill4": "Zap Res +25/Stats Up",
+   "askill5": "Shocking Hand Potency +5%/Stats Up; Stun Success Rate +5%",
+   "lperk1": "Raises martial potency/effects of allies, including itself, by 5% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "ATK +10",
+   "bperk3": "Shocking Hand Potency +2%",
+   "aperk1": "Finger Fiddle: Raises martial potency/effects for 3 turns on action start on odd turns until turn 10.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Half Res",
+   "poison-resist": "Immune",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "ギガハンド",
+ "romanji": "Gigahando",
+ "old": "None",
+ "first_game": "DQM3D",
+ "caption": "Terry's Wonderland 3D official art",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c9/DQM3D_Great_Muddy_Hand.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

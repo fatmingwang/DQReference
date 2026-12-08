@@ -1,0 +1,71 @@
+{
+ "name": "Frost wyvine",
+ "source": "https://dragon-quest.org/w/index.php?title=Frost_wyvine",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Frost wyvine",
+   "kanji": "樹氷の竜",
+   "romanji": "Juhyō no ryū",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/01/HQDQ8-172.gif"
+   ],
+   "hp": 286,
+   "mp": 30,
+   "exp": 326,
+   "gold": 62,
+   "attack": 190,
+   "defense": 130,
+   "agility": 86,
+   "bestiaryNumber": "#172",
+   "family": "Dragon",
+   "description": "Born from silver frost, these ice-monsters live to punish those who hate snow and blizzards.",
+   "spells": "Multiheal",
+   "skills": "Unleashes its thorns (stun party member for one turn)",
+   "locations": "Blizzard Peaks; Herb Grotto",
+   "items": "Dragon scale 1/64; Chain whip 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "100%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "100%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "100%",
+   "remake-changes": "Icicle dirk 1/128 replaces Chain whip as rare drop."
+  }
+ ],
+ "kanji": "樹氷の竜",
+ "romanji": "Juhyō no ryū",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c8/DQVIII_Frost_Wyvine.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

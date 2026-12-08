@@ -1,0 +1,63 @@
+{
+ "name": "Time burrm",
+ "source": "https://dragon-quest.org/w/index.php?title=Time_burrm",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Time burrm",
+   "bestiaryNumber": 17,
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/33/Spiny.gif",
+    "https://dragon-quest.org/w/images/e/e4/Timeburrm_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/3/38/Time_burrm.png"
+   ],
+   "hp": 22,
+   "mp": 0,
+   "attack": 21,
+   "defense": 30,
+   "agility": 16,
+   "exp": 15,
+   "gold": 9,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Self-destruct (5~10 damage to all)",
+   "item": "Medicinal herb 1/8",
+   "locations": "Dwarf's Den",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": 0,
+   "bang-resist": "67%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "0%",
+   "zap-resist": "67%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "スピニー",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Hypermalediction",
+ "source": "https://dragon-quest.org/w/index.php?title=Hypermalediction",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Hypermalediction",
+   "kanji": "カースビエル",
+   "romanji": "Kasubieru",
+   "bestiaryNumber": "#264",
+   "family": "Demon",
+   "description": "A monster met in the cave leading to Rendarak, capable of firing off flurries of spells that would have floored any average fighter",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0d/Hypermalediction_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 2175,
+   "mp": 225,
+   "exp": 12660,
+   "gold": 4000,
+   "attack": 286,
+   "defense": 336,
+   "agility": 113,
+   "spells": "Acceleratle; Dazzle; Drain Magic; Kafrizz; Kasap",
+   "skills": "Ripple of Disruption",
+   "item": "Kacrackle scroll (100%)",
+   "steal": "N/A",
+   "locations": "Passage to Rendarak",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "25%",
+   "ice-resist": "75%",
+   "wind-resist": "75%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-150%",
+   "drain-magic-resist": "25%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "25%",
+   "stun-resist": "25%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "カースビエル",
+ "romanji": "Kasubieru",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses",
+  "Dragon Quest II HD-2D Remake characters"
+ ]
+}

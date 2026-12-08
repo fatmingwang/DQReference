@@ -1,0 +1,68 @@
+{
+ "name": "Grumpy grublin",
+ "source": "https://dragon-quest.org/w/index.php?title=Grumpy_grublin",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Grumpy Grublin",
+   "kanji": "ゲキオコボルト",
+   "romanji": "Gekiokoboruto",
+   "bestiaryNumber": "#398",
+   "family": "Humanoid",
+   "description": "Legendary sourpusses said to be born when a grublin's gruffness boils over into outright rage. Suffice it to say, they're famously foul-tempered.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+   ],
+   "hp": 351,
+   "mp": 18,
+   "attack": 204,
+   "defense": 236,
+   "agility": 163,
+   "exp": 1353,
+   "gold": 323,
+   "spells": "Bounce",
+   "skills": "Blocks attack with shield; Grows ever more angry (increases Attack and Agility); Gets Pepped up; Calls for backup (Grumpy Grublin, Horknight watchman); Double Decker (Pep power, with Grumpy Grublin)",
+   "items": "Fire blade 1/128; Flame shield 1/128",
+   "locations": "Heliodor Region (third act)",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "25%",
+   "stumble-resist": "0%",
+   "charm-resist": "0%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ゲキオコボルト",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

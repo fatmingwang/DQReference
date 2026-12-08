@@ -1,0 +1,68 @@
+{
+ "name": "See angel",
+ "source": "https://dragon-quest.org/w/index.php?title=See_angel",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "See Angel",
+   "kanji": "マリンフェアリー",
+   "romanji": "Marin feari",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/84/DQVIII_PS2_See_angel.png"
+   ],
+   "hp": 82,
+   "mp": 15,
+   "exp": 78,
+   "gold": 18,
+   "attack": 46,
+   "defense": 16,
+   "agility": 70,
+   "bestiaryNumber": "#243",
+   "family": "Aquatic",
+   "description": "Expert healers of the sea. Focus your attacks on these monsters first, as they are capable of resurrecting fallen allies.",
+   "spells": "Acceleratle; Multiheal; Zing",
+   "skills": "Flee",
+   "locations": "Ocean",
+   "items": "Amor seco essence 1/32; Bunny tail 1/64",
+   "evasion": "1/4",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "50%",
+   "woosh-resist": "0%",
+   "crack-resist": "50%",
+   "zap-resist": "50%",
+   "flame-resist": "50%",
+   "ice-resist": "50%",
+   "grapple-resist": "50%",
+   "troop-resist": "50%",
+   "death-resist": "50%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "15%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "マリンフェアリー",
+ "romanji": "Marin feari",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1d/See_Angel.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

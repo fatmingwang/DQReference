@@ -1,0 +1,54 @@
+{
+ "name": "Horny devil",
+ "source": "https://dragon-quest.org/w/index.php?title=Horny_devil",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Horny devil",
+   "kanji": "とんがりあたま",
+   "romanji": "Tongariatama",
+   "bestiaryNumber": 47,
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2c/Hornydevil_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/9/93/Horny_devil_ds.png"
+   ],
+   "hp": 14,
+   "mp": 0,
+   "attack": 13,
+   "defense": 13,
+   "agility": 7,
+   "exp": 7,
+   "gold": 11,
+   "spells": "None",
+   "skills": "Poison Attack",
+   "item": "Antidotal herb( 1/64)",
+   "locations": "Gupta Gupha region (DQ4 Chapter 4); Auld Well, remakes only (DQ4 Chapters 5 & 6)",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist-": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "とんがりあたま",
+ "old": "Angel head (IV NES)",
+ "first_game": "DQ4",
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

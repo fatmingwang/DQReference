@@ -1,0 +1,61 @@
+{
+ "name": "Machismogre",
+ "source": "https://dragon-quest.org/w/index.php?title=Machismogre",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "name": "Machismogre",
+   "kanji": "マッスルオーガ",
+   "romanji": "Massuru ōga",
+   "hp": 300,
+   "mp": 24,
+   "exp": 324,
+   "gold": 216,
+   "attack": 166,
+   "defense": 180,
+   "agility": 75,
+   "tameRate": "1/64",
+   "bestiaryNumber": "DLC #025",
+   "spells": "None",
+   "skills": "Knuckle Sandwich; Double Up",
+   "locations": "Muscle Mountain",
+   "items": "Mighty armlet 1/256",
+   "evasion": "0/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "50%",
+   "sap-resist": "0%",
+   "poison-resist": "50%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "15%",
+   "cool-breath-resist": "15%",
+   "strike-resist": "15%",
+   "burning-breath-resist": "80%",
+   "army-resist": "50%"
+  }
+ ],
+ "kanji": "マッスルオーガ",
+ "romanji": "Massuru ōga",
+ "first_game": "Dragon Quest VII",
+ "caption": "Appearance in VIIs 'The Big Book of Beasts' in the remake",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4a/DQVII_Machismogre.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII 3DS"
+ ],
+ "categories": []
+}

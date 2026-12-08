@@ -1,0 +1,70 @@
+{
+ "name": "Bingo bango bongo",
+ "source": "https://dragon-quest.org/w/index.php?title=Bingo_bango_bongo",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Bingo bango bongo",
+   "kanji": "コンガオンガ",
+   "romanji": "Kongaonga",
+   "bestiaryNumber": "#524",
+   "family": "Material",
+   "description": "Inspired by the Dark One, these demonic drummers composed a blistering beat with which to welcome the end of the world.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/ce/Bingo_bango_bongo_XI_sprite.png"
+   ],
+   "hp": 509,
+   "mp": 45,
+   "attack": 306,
+   "defense": 329,
+   "agility": 190,
+   "exp": 1800,
+   "gold": 460,
+   "spells": "None",
+   "skills": "Becomes pepped up; Calls for backup (Bingo bango bongo or Archbashop); Bangs out a demoralising drumbeat (lowers entire party's Defence by one stage); Plays a peppy beat (Peps up all enemies); Bangs out a killer beat (envenomates, paralyses, or instantly kills entire party); Numb Drum (Pep power, with Bingo bango bongo)",
+   "items": "Fatalistick 1/8; Night stick 1/32",
+   "locations": "The Hotto Steppe (postgame); Insula Centralis (postgame)",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "25%",
+   "rock-resist": "25%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "50%",
+   "stumble-resist": "100%",
+   "charm-resist": "25%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "コンガオンガ",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/32/DQXI_Bingo_Bango_Bongo.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

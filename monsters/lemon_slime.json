@@ -1,0 +1,75 @@
+{
+ "name": "Lemon slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Lemon_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Lemon slime",
+   "kanji": "レモンスライム",
+   "romanji": "Remon suraimu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/af/DQT_Lemon_Slime.png"
+   ],
+   "family": "Slime",
+   "role": "Support",
+   "lvl": 110,
+   "hp": 557,
+   "mp": 335,
+   "move": 2,
+   "attack": 278,
+   "defense": 186,
+   "agility": 321,
+   "wisdom": 288,
+   "weight": 25,
+   "bskill1": "Magic Barrier",
+   "bskill2": "Sizzle*",
+   "bskill3": "Glacier*",
+   "askill1": "Crack-type Martial Potency +5% / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Glacier Potency +5% / Stats Up",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Glacier Potency +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "Max MP +5",
+   "bperk2": "Glacier Potency +2%",
+   "bperk3": "N/a",
+   "aperk1": "Crack-type Martial Potency +5%: Raises Crack-type martial potency by 5%.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Super Weak",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Immune",
+   "curse-resist": "Half Res",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "レモンスライム",
+ "romanji": "Remon suraimu",
+ "first_game": "Dragon Quest: Monster Parade",
+ "art": [
+  "https://dragon-quest.org/w/images/8/83/DQM2_3DS_Lemon_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Slimes"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "Toxic turnip",
+ "source": "https://dragon-quest.org/w/index.php?title=Toxic_turnip",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Toxic turnip",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/18/Poisoncarrot.gif"
+   ],
+   "hp": 73,
+   "mp": 0,
+   "exp": 94,
+   "gold": 33,
+   "attack": 81,
+   "defense": 40,
+   "agility": 57,
+   "tameRate": "NA",
+   "bestiaryNumber": 70,
+   "spells": "None",
+   "skills": "Poison Attack; Poison Breath",
+   "locations": "Wayfarer's Pass; Desert Underpass; Aridea; Isle o' Smiles; Clearvale (Lower World); Destiny's Drop; Well south of Alltrades Abbey; The Spiegelspire; Sorceria; Weaver's Peak (Lower World); Slimopolis",
+   "items": "Antidotal herb 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "60%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "60%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "15%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ポイズンキャロット",
+ "romanji": "Poison carrot",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VI",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

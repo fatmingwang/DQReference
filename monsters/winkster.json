@@ -1,0 +1,67 @@
+{
+ "name": "Winkster",
+ "source": "https://dragon-quest.org/w/index.php?title=Winkster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Winkster",
+   "kanji": "みならいあくま",
+   "romanji": "Minarai akuma",
+   "bestiaryNumber": "#010",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f2/Sizarmage_DQIV_NES.png",
+    "https://dragon-quest.org/w/images/b/b3/Winkster_ds.png"
+   ],
+   "hp": 17,
+   "mp": 2,
+   "attack": 16,
+   "defense": 10,
+   "agility": 7,
+   "exp": 11,
+   "gold": 13,
+   "spells": "Frizz",
+   "skills": "None",
+   "item": "Cypress stick 1/32",
+   "locations": "Auld Well (DQ4 Chapter 1); Aubout du Monde region (DQ4 Chapter 4); Endor region (DQ4 Chapters 5 & 6)",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "75%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "0%",
+   "drain-magic-resist": "25%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "みならいあくま",
+ "romanji": "Minarai akuma",
+ "old": "Sizarmage",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/25/DQIV_Winkster.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest IX",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

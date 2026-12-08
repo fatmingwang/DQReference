@@ -1,0 +1,76 @@
+{
+ "name": "Clawde",
+ "source": "https://dragon-quest.org/w/index.php?title=Clawde",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Clawde",
+   "kanji": "チョメ",
+   "romanji": "Chome",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b2/DQT_Clawde.png"
+   ],
+   "family": "Beast",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 757,
+   "mp": 280,
+   "move": 4,
+   "attack": 511,
+   "defense": 225,
+   "agility": 410,
+   "wisdom": 193,
+   "weight": 35,
+   "bskill1": "Groom Fur",
+   "bskill2": "Raging Roar*",
+   "bskill3": "Paw Stomp*",
+   "askill1": "Beastly Potential / Stats Up",
+   "askill2": "Bang Res +25 / Stats Up",
+   "askill3": "Paw Stomp Potency +5% / Stats Up",
+   "askill4": "Zap Res +25 / Stats Up",
+   "askill5": "Paw Stomp Potency +5% / Stats Up",
+   "lperk1": "Raises physical potency of beast allies, including himself, by 10% in a 5x5 square around him.",
+   "bperk1": "ATK +10",
+   "bperk2": "AGL +15",
+   "bperk3": "Paw Stomp Potency +2%",
+   "aperk1": "Beastly Potential: Raises ATK and AGL for 99 turns when HP drops under 50%, up to 1 time per battle.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zam-resist": "Normal",
+   "zap-resist": "Half Res",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Super Weak",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Immune",
+   "blind-resist": "Half Res",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "チョメ",
+ "romanji": "Chome",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/7/71/DQX_Clawde.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Dragon Quest Tact characters",
+  "Dragon Quest Tact monsters",
+  "Dragon Quest X characters"
+ ]
+}

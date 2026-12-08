@@ -1,0 +1,71 @@
+{
+ "name": "Coconut slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Coconut_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "TropicGel",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/91/Tropicgel.png"
+   ],
+   "level": 40,
+   "hp": "5/10",
+   "mp": "5/10",
+   "attack": "4/10",
+   "defense": "5/10",
+   "wisdom": "5/10",
+   "agility": "5/10",
+   "family": "Slime",
+   "in-game-description": "A cheerful slime that loves heat.",
+   "abilities": "LushLicks, MPass, SleepAir",
+   "habitat": "Sea World",
+   "breeding": "Slime x Mommonja, PillowRat; TreeSlime x Beast family; WonderEgg x Plant family",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "Weak",
+   "bang-resist": "None",
+   "crack-resist": "None",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "None",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Strong",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Strong",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "None",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "トロピカルスライム",
+ "romanji": "Tropical Slime",
+ "old": "TropicGel",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b4/DQM2_TropicGel.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Slimes"
+ ]
+}

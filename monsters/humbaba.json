@@ -1,0 +1,58 @@
+{
+ "name": "Humbaba",
+ "source": "https://dragon-quest.org/w/index.php?title=Humbaba",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Humbaba",
+   "kanji": "ハンババ",
+   "romanji": "Hanbaba",
+   "bestiaryNumber": 98,
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6d/Humbaba_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/4/46/Humbaba_ds.png"
+   ],
+   "hp": 90,
+   "mp": 0,
+   "attack": 109,
+   "defense": 79,
+   "agility": 30,
+   "exp": 144,
+   "gold": 76,
+   "spells": "None",
+   "skills": "Flame Ball; Paralysis Attack",
+   "item": "Moonwort bulb( 1/32)",
+   "locations": "Royal Crypt",
+   "evasion": "0/32",
+   "frizz-resist": "75%",
+   "sizz-resist": "75%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "sap-resist": "75%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ハンババ",
+ "old": "Hambalba",
+ "first_game": "DQ4",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

@@ -1,0 +1,65 @@
+{
+ "name": "Hippoblockomus",
+ "source": "https://dragon-quest.org/w/index.php?title=Hippoblockomus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Hippoblockomus",
+   "bestiaryNumber": 111,
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1c/Shieldhippo.gif",
+    "https://dragon-quest.org/w/images/d/d8/Hippoblockomus_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/b/b6/Hippoblockomus.png"
+   ],
+   "hp": 100,
+   "mp": 0,
+   "attack": 105,
+   "defense": 120,
+   "agility": 45,
+   "exp": 202,
+   "gold": 60,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Defend",
+   "item": "Iron shield 1/16",
+   "locations": "Knightmare Towers",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "67%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "67%",
+   "zap-resist": "20%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "20%"
+  }
+ ],
+ "kanji": "シールドヒッポ",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4a/Hippoblockomus_modern.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V",
+  "Dragon Quest: Monster Battle Road II",
+  "Dragon Quest: Monster Battle Road II Legend"
+ ],
+ "categories": []
+}

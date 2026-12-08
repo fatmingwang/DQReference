@@ -1,0 +1,65 @@
+{
+ "name": "Dark sea-diva",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_sea-diva",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dark sea-diva",
+   "kanji": "ヘドロイド",
+   "romanji": "Hedoroido",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c7/HQDQ8-187.gif"
+   ],
+   "hp": 236,
+   "mp": 25,
+   "exp": 287,
+   "gold": 61,
+   "attack": 188,
+   "defense": 98,
+   "agility": 99,
+   "bestiaryNumber": "#187",
+   "family": "Demon",
+   "description": "Born from the toxic sludge of the dark seas. Prevents foes from attacking by singing funny songs and making them laugh.",
+   "spells": "Kasap; Oomph",
+   "skills": "Silly Song",
+   "locations": "World of Darkness; Dark Godbird's Eyrie",
+   "items": "Waterweed mould 1/16; Leather cape 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "15%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "100%",
+   "drain-resist": "15%"
+  }
+ ],
+ "kanji": "ヘドロイド",
+ "romanji": "Hedoroido",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f3/DQVIII_Dark_sea_diva.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

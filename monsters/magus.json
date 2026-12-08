@@ -1,0 +1,166 @@
+{
+ "name": "Magus",
+ "source": "https://dragon-quest.org/w/index.php?title=Magus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Magus",
+   "kanji": "まじゅつし",
+   "romanji": "Majutsushi",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/f/f4/Magus_DQII_NES.png"
+     ],
+     "hp": 15,
+     "mp": "Unlimited",
+     "exp": 8,
+     "gold": 10,
+     "attack": 17,
+     "defense": 11,
+     "agility": 11,
+     "spells": "Sizz",
+     "locations": "Wellspring of the Hero region; Cannock region; Lake Cave; Gwaelin's Gate; Moonahan region",
+     "item": "Cypress stick ( 1/8)",
+     "evasion": "0/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "1/7",
+     "snooze-resist": "0/7",
+     "thwack-resist": "1/7",
+     "fizzle-resist": "0/7",
+     "kasap-resist": "0/7"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/f/f7/DQ2-SNES-MAGUS.png",
+      "https://dragon-quest.org/w/images/b/b9/DQ2-GBC-MAGUS.png",
+      "https://dragon-quest.org/w/images/c/c5/DQII_Magus_iOS.png",
+      "https://dragon-quest.org/w/images/4/4f/Magus_Erdrick_Trilogy_Switch.png"
+     ],
+     "hp": 15,
+     "mp": 5,
+     "exp": 10,
+     "gold": 10,
+     "attack": 17,
+     "defense": 11,
+     "agility": 11,
+     "spells": "Sizz",
+     "locations": "Wellspring of the Hero; Cannock region; Lake Cave; Gwaelin's Gate; Moonahan region",
+     "item": "Cypress stick ( 1/8)",
+     "evasion": "0/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "1/7",
+     "snooze-resist": "0/7",
+     "thwack-resist": "1/7",
+     "fizzle-resist": "0/7",
+     "kasap-resist": "0/7"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Magus",
+   "kanji": "まじゅつし",
+   "romaji": "Majutsushi",
+   "bestiaryNumber": "#011",
+   "family": "Humanoid",
+   "description": "These masked monsters are masters of magic, though they display little dedication to the study of the dark arts. Indeed, it is to avoid hard work that the lazy devils learn each and every spell that might make their lives easier",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/73/Magus_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 28,
+   "mp": 5,
+   "exp": 8,
+   "gold": 7,
+   "attack": 20,
+   "defense": 29,
+   "agility": 11,
+   "spells": "Sizz",
+   "skills": "N/A",
+   "item": "Wizard's staff (1/64)",
+   "steal": "Holy water (1/8)",
+   "locations": "Wellspring of the Hero region; Wellspring of the Hero",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "25%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "25%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Magus",
+   "kanji": "まじゅつし",
+   "romanji": "Majutsushi",
+   "listNumber": "#003",
+   "fieldNotes": "These minor ministers to a dark deity are middling magicians...and incompetent close combatants. Having been deprived of staffs for a lengthy spell, they prefer to keep a low profile, mixing it up with magic from afar.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/19/Magus_DQH_series.png"
+   ],
+   "exp": 9,
+   "gold": "12g",
+   "item": "Thinkincense, Butterfly wing, Classic scholar's specs recipe",
+   "locations": "Arba Castle (Recruit), Caliburgh Meadow (Recruit), Colissea (Recruit), Colissean Desert (Recruit), Fire Place (Showdown: Green Dragon)"
+  },
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Magus",
+   "kanji": "まじゅつし",
+   "romaji": "Majutsushi",
+   "listNumber": "#029",
+   "fieldNotes": "These minor ministers to a dark deity are middling magicians...and incompetent close combatants. Having been deprived of staffs for a lengthy spell, they prefer to keep a low profile, mixing it up with magic from afar.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/19/Magus_DQH_series.png"
+   ],
+   "exp": 40,
+   "gold": "12g",
+   "markedVersion": "Yes",
+   "item": "Cottontop, Butterfly wing",
+   "locations": "The Battle of the Wildwood"
+  }
+ ],
+ "kanji": "まじゅつし; 魔術師",
+ "romanji": "Majutsushi",
+ "old": "Magician (II NES); Sorcerer (II GBC)",
+ "first_game": "Dragon Quest II",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/79/DQII_Magus.png"
+ ],
+ "appears_in": [
+  "A Hero's Bonds",
+  "Dragon Quest Builders 2",
+  "Dragon Quest Heroes",
+  "Dragon Quest Heroes II",
+  "Dragon Quest II",
+  "Dragon Quest II HD-2D Remake",
+  "Dragon Quest IX",
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": []
+}

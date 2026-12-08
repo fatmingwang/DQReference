@@ -1,0 +1,67 @@
+{
+ "name": "Hotbog",
+ "source": "https://dragon-quest.org/w/index.php?title=Hotbog",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Hotbog",
+   "bestiaryNumber": 86,
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1e/Mudlooper.gif",
+    "https://dragon-quest.org/w/images/c/c4/Hotbog_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/0/09/Hotbog.png"
+   ],
+   "hp": 83,
+   "mp": 4,
+   "attack": 91,
+   "defense": 35,
+   "agility": 40,
+   "exp": 120,
+   "gold": 31,
+   "tameRate": "N/A",
+   "spells": "Buff",
+   "skills": "None",
+   "item": "Seed of resilience 1/64",
+   "locations": "Mount Magmageddon; Cataract Caves; Helmunaptra area",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "20%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "67%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "20%"
+  }
+ ],
+ "kanji": "マドルーパー",
+ "old": "None",
+ "first_game": "DQ5",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8e/DQMJ3_Hotbog.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": []
+}

@@ -1,0 +1,103 @@
+{
+ "name": "Sagittar",
+ "source": "https://dragon-quest.org/w/index.php?title=Sagittar",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Sagittar",
+   "family": "Material",
+   "rank": "X",
+   "size": "L",
+   "weapons": "Staves",
+   "traits": "Double Trouble, Early Bird, Hit Squad, Grand Slammer",
+   "resistances": "Vulnerable to Abiliterator, Immune to Bang, Zap, Whack, Poison, Confusion, Inaction, Paralysis, and Sleep",
+   "skill": "Sagittar",
+   "location": "-",
+   "breeding chart": "Trauminator x Overkilling machine x Killing machine x Trap box"
+  },
+  {
+   "game": "DQMSL",
+   "template": "Enemy",
+   "name": "Sagittar",
+   "hp": 610,
+   "mp": 205,
+   "attack": 450,
+   "defense": 440,
+   "agility": 410,
+   "family": "Machine",
+   "bestiaryNumber": 878
+  },
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Sagittar",
+   "kanji": "サージタウス",
+   "romanji": "Sājitausu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6e/DQT_Sagittar.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1175,
+   "mp": 358,
+   "move": 2,
+   "attack": 518,
+   "defense": 356,
+   "agility": 457,
+   "wisdom": 121,
+   "weight": 50,
+   "bskill1": "Blacken Blues",
+   "bskill2": "Brutal Deluge*",
+   "bskill3": "Thunder Bow*",
+   "askill1": "Sub-Engine / Stats Up",
+   "askill2": "Crack Res +25 / Stats Up",
+   "askill3": "Thunder Bow Potency +5% / Stats Up; Brain Bolt: Very rarely stuns when making a physical attack.",
+   "askill4": "Bang Res +25 / Stats Up",
+   "askill5": "Thunder Bow Potency +5% / Stats Up; Physical Critical Hit Rate +3% / Stun Success Rate +5%",
+   "lperk1": "Raises ATK of inorganic allies, including itself, by 20% in a 5x5 square around it.",
+   "bperk1": "AGL +20; ATK +15",
+   "bperk2": "Mega Warrior: Greatly raises ATK and evasion rate for 2 turns at battle start.",
+   "bperk3": "Thunder Bow Potency +2%",
+   "aperk1": "Sub-Engine: Raises AGL and Move for 3 turns at action start on even turns until turn 10.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Normal",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Half Res",
+   "poison-resist": "Immune",
+   "physical-seal-resist": "Half Res",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "サージタウス",
+ "romanji": "Sājitausu",
+ "first_game": "DQMJ2",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3e/Sagittar.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Dragon Quest Monsters: Joker 2 bosses",
+  "Dragon Quest Tact monsters"
+ ]
+}

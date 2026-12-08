@@ -1,0 +1,63 @@
+{
+ "name": "Goonache goodie",
+ "source": "https://dragon-quest.org/w/index.php?title=Goonache_goodie",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Goonache goodie",
+   "kanji": "スライムコロネ",
+   "romanji": "Suraimu Korone",
+   "family": "Slime family",
+   "hp": 1390,
+   "mp": 450,
+   "attack": 560,
+   "defense": 420,
+   "wisdom": 420,
+   "agility": 510,
+   "bestiary": 2,
+   "rank": "G",
+   "in-game-description": "Enticed or perhaps entranced by the alluring aroma, this is what becomes of chocoslimes who pop their heads inside tempting pockets of pastry only to find themselves firmly stuck",
+   "talents": "Sweet-Talker (Guaranteed); Defence Booster I (Potential Scouting)",
+   "traits": "Strangely Alluring (Lv. 1); Bigger Upper (Lv. 20); Benefaction (Lv. 40)",
+   "ltraits": "Tactical Genius (Lv. 1); Echonomist (Lv. 1); Wizardly Wind (Lv. 60)",
+   "habitat": "Circle of Indulgence - Lower Echelon ( , while sunny); Circle of Indulgence - Middle Echelon ( , while sunny)",
+   "items": "Strong medicine (Common); Seed of Skill (Rare)",
+   "synthesis": "X",
+   "fusions": "X = ; X =",
+   "fire-resist": "25%",
+   "water-resist": "50%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "スライムコロネ",
+ "romanji": "Suraimu Korone",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5b/DQM3_Goonache_goodie_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Ultraviolent ray",
+ "source": "https://dragon-quest.org/w/index.php?title=Ultraviolent_ray",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Ultraviolent ray",
+   "kanji": "シャークマンタ",
+   "romanji": "Shākumanta",
+   "bestiaryNumber": 187,
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/97/Ultraviolent_ray_nes.png",
+    "https://dragon-quest.org/w/images/c/c7/Ultraviolent_ray_ds.png"
+   ],
+   "hp": 72,
+   "mp": 0,
+   "attack": 72,
+   "defense": 35,
+   "agility": 39,
+   "exp": 103,
+   "gold": 38,
+   "spells": "None",
+   "skills": "None",
+   "item": "Seed of agility( 1/128)",
+   "locations": "Ocean near Zamoksva",
+   "evasion": "1/32",
+   "frizz-resist": "25%",
+   "sizz-resist": "75%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "シャークマンタ",
+ "old": "Batoidei",
+ "first_game": "DQ4",
+ "art": [
+  "https://dragon-quest.org/w/images/4/44/Ultraviolent_Ray_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

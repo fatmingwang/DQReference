@@ -1,0 +1,40 @@
+{
+ "name": "Apeckalypse",
+ "source": "https://dragon-quest.org/w/index.php?title=Apeckalypse",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Apeckalypse",
+   "console": "DS",
+   "hp": 130,
+   "mp": 9,
+   "attack": 118,
+   "defense": 118,
+   "agility": 121,
+   "experience": 740,
+   "gold": 114,
+   "droppedItem": "Manky mud (common, 1/32); Assassin's dagger (rare, 1/128)",
+   "skills": "War Cry; Venom Mist; Envenomating Attack",
+   "spells": "None",
+   "family": "Bird",
+   "bestiaryNumber": 128,
+   "description": "Blighted birds that live on poisonous plants. They frighten foes with War Cry, and vex them with venomous attacks. ; Profuse, protected plumage keeps out even the most crippling cold. Originally from the legendary Peckerel Mountains.",
+   "locations": "Snowberia; Snowberian Coast; Grotto"
+  }
+ ],
+ "kanji": "ランドンクイナ",
+ "romanji": "randon kuina",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3e/DQIX_Apeckalypse.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

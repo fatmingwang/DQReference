@@ -1,0 +1,29 @@
+{
+ "name": "Lionidas",
+ "source": "https://dragon-quest.org/w/index.php?title=Lionidas",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Lionidas",
+   "listNumber": 169,
+   "fieldNotes": "One of the four gruesome guardians who watch over the entrance to the throne room of the Black Manse. His master, Fractos, keeps him hungry for human flesh, so his tummy is always rumbling.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2a/Lionidas_DQH2.png"
+   ],
+   "exp": 20000,
+   "gold": "500g",
+   "markedVersion": "No",
+   "locations": "Story"
+  }
+ ],
+ "first_game": "DQH2",
+ "appears_in": [
+  "Dragon Quest Heroes II"
+ ],
+ "categories": [
+  "Dragon Quest Heroes II bosses",
+  "Dragon Quest Heroes II: Twin Kings and the Prophecy's End characters"
+ ]
+}

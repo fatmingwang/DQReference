@@ -1,0 +1,60 @@
+{
+ "name": "Grim keeper (Dragon Quest VI)",
+ "source": "https://dragon-quest.org/w/index.php?title=Grim_keeper_%28Dragon_Quest_VI%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Grim keeper",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/27/Grim_keeper_skely.png"
+   ],
+   "hp": 520,
+   "mp": 0,
+   "attack": 92,
+   "defense": 75,
+   "agility": 37,
+   "exp": 530,
+   "gold": 150,
+   "tameRate": "N/A",
+   "bestiaryNumber": "Unnumbered boss",
+   "spells": "None",
+   "skills": "Call for back up (Healslime); Flails weapon wildly (125% damage); Poison Attack; Venom Mist",
+   "locations": "Murdaw's Keep",
+   "items": "Seed of life 1/32",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "fire-breath-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "strike-resist": "60%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "100%",
+   "burning-breath-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "15%",
+   "sap-resist": "50%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "じごくのもんばん(DQVI)",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

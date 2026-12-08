@@ -1,0 +1,100 @@
+{
+ "name": "Schleiman tank",
+ "source": "https://dragon-quest.org/w/index.php?title=Schleiman_tank",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Schleiman tank",
+   "family": "Slime",
+   "rank": "A",
+   "size": "L",
+   "weapons": "Staves",
+   "traits": "Double Trouble, Last Word, Grand Slammer, Giant Killer",
+   "resistances": "Vulnerable to Gobstopper, Immune to Zap, Poison, Confusion, Inaction, Paralysis, Sleep, and Abiliterator, Reflects Whack",
+   "skill": "Flute Warrior",
+   "location": "-",
+   "breeding chart": "-"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Schleiman tank",
+   "console": "DS",
+   "hp": 1700,
+   "mp": 240,
+   "bestiaryNumber": 318
+  },
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Famed Schleiman Tank",
+   "kanji": "勇車スラリンガル",
+   "romanji": "Yūsha Suraringu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/68/DQT_Famed_Schleiman_Tank.png"
+   ],
+   "family": "Slime",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1161,
+   "mp": 461,
+   "move": 2,
+   "attack": 351,
+   "defense": 490,
+   "agility": 330,
+   "wisdom": 243,
+   "weight": 50,
+   "bskill1": "Smoke Grenade",
+   "bskill2": "Fusillade",
+   "bskill3": "Slimecannon",
+   "askill1": "Cover Fire / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Slimecannon Potency +5% / Stats Up; Spell Reflect Shield: Grants a barrier that reflects spells for 2 turns at battle start.",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Slimecannon Potency +5% / Stats Up; Cannon Upgrade: Occasionally raises Martial Potency for 1 turn at action start.",
+   "lperk1": "Raises martial potency of allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "Max HP +30; Max MP +15",
+   "bperk2": "Slime Tank Rush!: Raises AGL and Move for 3 turns at ation start on odd-numbered turns until turn 10.",
+   "bperk3": "Slimecannon Potency +2%",
+   "aperk1": "Cover Fire: Occasionally follows up with Fusillade if attack target is within follow-up range.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Immune",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "スラリンガル",
+ "romanji": "Suraringu",
+ "first_game": "Dragon Quest Heroes: Rocket Slime",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ef/DQHRS_Schleiman_Tank.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

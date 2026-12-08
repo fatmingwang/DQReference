@@ -1,0 +1,58 @@
+{
+ "name": "Ruffled goon",
+ "source": "https://dragon-quest.org/w/index.php?title=Ruffled_goon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Ruffled goon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f9/DQVI_Peep_sprite.png"
+   ],
+   "hp": 27,
+   "mp": 8,
+   "exp": 22,
+   "gold": 18,
+   "attack": 28,
+   "defense": 31,
+   "agility": 7,
+   "tameRate": "NA",
+   "bestiaryNumber": 24,
+   "spells": "Kasap",
+   "skills": "None",
+   "items": "Medicinal herb 1/32",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "25%",
+   "whack-resist": "15%",
+   "poof-resist": "80%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "50%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ピーポ",
+ "romanji": "Pīpo",
+ "old": "Peep",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

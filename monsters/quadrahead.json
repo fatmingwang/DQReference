@@ -1,0 +1,64 @@
+{
+ "name": "Quadrahead",
+ "source": "https://dragon-quest.org/w/index.php?title=Quadrahead",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Quadrahead",
+   "bestiaryNumber": 145,
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d4/Ogrehead.gif",
+    "https://dragon-quest.org/w/images/2/2b/Quadrahead_DQV_PS2.png"
+   ],
+   "hp": 109,
+   "mp": 25,
+   "attack": 103,
+   "defense": 230,
+   "agility": 90,
+   "exp": 390,
+   "gold": 112,
+   "tameRate": "N/A",
+   "spells": "Buff; Dazzle; Fizzle; Sap",
+   "skills": "Change the Party 5's tactics",
+   "item": "Seed of magic 1/64",
+   "locations": "Neverglade; Talon Tower",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "20%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "20%",
+   "zap-resist": "20%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "0%",
+   "drain-resist": "67%",
+   "sap-resist": "20%",
+   "poison-resist": "67%",
+   "stun-resist": "100%%"
+  }
+ ],
+ "kanji": "オーガヘッド",
+ "romanji": "ōga heddo (Ogre Head)",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/da/DQV_Quadrahead.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

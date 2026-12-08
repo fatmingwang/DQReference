@@ -1,0 +1,63 @@
+{
+ "name": "Religious nut",
+ "source": "https://dragon-quest.org/w/index.php?title=Religious_nut",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "name": "Religious nut",
+   "kanji": "ピコプリースト",
+   "romanji": "Pikopurīsuto",
+   "hp": 111,
+   "mp": 15,
+   "exp": 99,
+   "gold": 54,
+   "attack": 90,
+   "defense": 99,
+   "agility": 57,
+   "tameRate": "1/32",
+   "bestiaryNumber": "DLC #079",
+   "spells": "Midheal; Multiheal; Omniheal (fails)",
+   "skills": "None",
+   "locations": "Tough Nuts",
+   "items": "Holy water 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "50%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ピコプリースト",
+ "romanji": "Pikopurīsuto",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/78/DQVII_Religious_nut.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Faeries"
+ ]
+}

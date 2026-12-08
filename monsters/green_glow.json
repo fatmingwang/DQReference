@@ -1,0 +1,78 @@
+{
+ "name": "Green glow",
+ "source": "https://dragon-quest.org/w/index.php?title=Green_glow",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "variant": "Dragon Quest Tact",
+   "name": "Green glow",
+   "kanji": "エレメングリーン",
+   "romanji": "Eremengurīn",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/15/DQT_Green_Glow.png"
+   ],
+   "family": "Inorganic",
+   "role": "Debuff",
+   "lvl": 110,
+   "hp": 908,
+   "mp": 310,
+   "move": 2,
+   "attack": 218,
+   "defense": 303,
+   "agility": 382,
+   "wisdom": 156,
+   "weight": 25,
+   "bskill1": "Burning Breath",
+   "bskill2": "Kabuff*",
+   "bskill3": "Acid Breath*",
+   "askill1": "Breath MP Cost -5% / Stats Up",
+   "askill2": "Woosh Res +25 / Stats Up",
+   "askill3": "Acid Breath Potency +5% / Stats Up",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Acid Breath Potency +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "Max HP +15",
+   "bperk2": "Acid Breath Potency +2%",
+   "bperk3": "N/a",
+   "aperk1": "Breath MP Cost -5%: Lowers breath MP cost by 5%.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Normal",
+   "poison-resist": "Half Res",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Super Weak",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Half Res",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "エレメングリーン",
+ "romanji": "Eremengurīn",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/76/DQX_Spirit_Flame.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Dragon Quest X bosses",
+  "Elementals"
+ ]
+}

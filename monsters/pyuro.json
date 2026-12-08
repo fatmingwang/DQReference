@@ -1,0 +1,68 @@
+{
+ "name": "Pyuro",
+ "source": "https://dragon-quest.org/w/index.php?title=Pyuro",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Pyuro",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/33/Pyuro.png"
+   ],
+   "level": 40,
+   "hp": "4/10",
+   "mp": "4/10",
+   "attack": "4/10",
+   "defense": "4/10",
+   "wisdom": "5/10",
+   "agility": "6/10",
+   "family": "Bug",
+   "in-game-description": "Stabs and sucks with its mouth.",
+   "abilities": "Speed, MouthShut, WindBeast",
+   "habitat": "Sea World (Tara's Adventure)",
+   "breeding": "Bug family x Water family",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "None",
+   "rock-resist": "Strong",
+   "zap-resist": "None",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "Strong",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "None",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "None",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "None",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "ピューロ",
+ "romanji": "Pyūro",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5d/DQM2-3D_Pyuro_Artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

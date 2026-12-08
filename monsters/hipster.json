@@ -1,0 +1,65 @@
+{
+ "name": "Hipster",
+ "source": "https://dragon-quest.org/w/index.php?title=Hipster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Hipster",
+   "kanji": "ノックヒップ",
+   "romanji": "Nokkuhippu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a2/HQDQ8-70.gif"
+   ],
+   "hp": 70,
+   "mp": 8,
+   "exp": 69,
+   "gold": 16,
+   "attack": 70,
+   "defense": 63,
+   "agility": 50,
+   "bestiaryNumber": "#070",
+   "family": "Demon",
+   "description": "A gorgeous hunk of a demon that spins and uses its thorny tail as a whip.",
+   "spells": "None",
+   "skills": "Sultry Dance; Points at character (Curses party member for a single turn)",
+   "locations": "Pickham Region; Kingdom of Trodain (night only)",
+   "items": "Red mould 1/16; Wing of bat 1/64",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "15%",
+   "dance-resist": "15%",
+   "sap-resist": "15%",
+   "drain-resist": "15%"
+  }
+ ],
+ "kanji": "ノックヒップ",
+ "romanji": "Nokkuhippu",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9e/DQVIII_Hipster.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

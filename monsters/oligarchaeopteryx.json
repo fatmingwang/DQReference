@@ -1,0 +1,67 @@
+{
+ "name": "Oligarchaeopteryx",
+ "source": "https://dragon-quest.org/w/index.php?title=Oligarchaeopteryx",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Oligarchaeopteryx",
+   "kanji": "とかげどり",
+   "romanji": "Tokagedori",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/af/Lizrdbird.gif"
+   ],
+   "hp": 90,
+   "mp": 0,
+   "exp": "47 (PS1); 71 (3DS)",
+   "gold": "23 (PS1); 35 (3DS)",
+   "attack": 79,
+   "defense": 58,
+   "agility": 72,
+   "tameRate": "1/64",
+   "bestiaryNumber": 84,
+   "spells": "None",
+   "skills": "Slashes with its claws (125% damage); Fuddle Dance",
+   "locations": "Pillar of Sulkk; Nottagen Cavern; Falls Hollow",
+   "items": "Leather hat 1/128",
+   "evasion": "2/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "0%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "とかげどり",
+ "romanji": "Tokagedori",
+ "old": "LizrdBird",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/68/Oligarchaeopteryx.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

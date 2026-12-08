@@ -1,0 +1,70 @@
+{
+ "name": "Psaroid",
+ "source": "https://dragon-quest.org/w/index.php?title=Psaroid",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Psaroid",
+   "kanji": "ピサロバーン",
+   "romanji": "Pisarobān",
+   "bestiaryNumber": 719,
+   "family": "??? family",
+   "description": "More mechanoid than monster, this dragon has freed itself from its fleshy prison, gaining untold power in the process. It may appear to be a robot, but make no mistake-it has transcended both man and machine.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fa/Psaroid_sprite.png"
+   ],
+   "hp": 6000,
+   "mp": 673,
+   "attack": 480,
+   "defense": 520,
+   "agility": 100,
+   "exp": 14000,
+   "gold": 7000,
+   "spells": "Kazam; Thwack",
+   "skills": "Belches out a barrage of iron balls; C-c-cold Breath; Desperate attack; Gets pepped up; Sweet Breath",
+   "items": "None",
+   "locations": "Hall of Remembrance",
+   "evasion": "0/64",
+   "fire-resist": "50%",
+   "ice-resist": "50%",
+   "wind-resist": "50%",
+   "rock-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "50%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "50%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ピサロバーン",
+ "romanji": "Pisarobān",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/4/46/DQXIS_Psaroid.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters"
+ ]
+}

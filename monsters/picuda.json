@@ -1,0 +1,63 @@
+{
+ "name": "Picuda",
+ "source": "https://dragon-quest.org/w/index.php?title=Picuda",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Picuda",
+   "kanji": "バラクーダ",
+   "romanji": "Barakūda",
+   "bestiaryNumber": 190,
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a8/Picuda_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/3/36/Piranhan.gif"
+   ],
+   "hp": 120,
+   "mp": 10,
+   "attack": 88,
+   "defense": 77,
+   "agility": 47,
+   "exp": 165,
+   "gold": 69,
+   "spells": "Frizzle; Kabuff",
+   "skills": "None",
+   "item": "Iron fan( 1/128)",
+   "locations": "Ocean near Riverton; Ocean near Minikin's Dominion; Cascade Cave; Fungeon 4",
+   "evasion": "1/32",
+   "frizz-resist": "75%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "バラクーダ",
+ "romanji": "Barakuda",
+ "old": "Balakooda",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/28/DQIV_Picuda_modern.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest VII",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": []
+}

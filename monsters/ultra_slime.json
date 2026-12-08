@@ -1,0 +1,48 @@
+{
+ "name": "Ultra slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Ultra_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Ultra slime",
+   "family": "Slime",
+   "rank": "A",
+   "size": "S",
+   "weapons": "Swords, Axes, Spears, Staves",
+   "traits": "Early Bird, Giant Killer, Close Scraper, Foot Dragger",
+   "resistances": "Vulnerable to Whack, Immune to Woosh, Sag, and Sap",
+   "skill": "Cleric",
+   "location": "-",
+   "breeding chart": "-"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Ultra slime",
+   "console": "DS",
+   "hp": 720,
+   "mp": 400,
+   "bestiaryNumber": 286
+  }
+ ],
+ "kanji": "スライダーヒーロー",
+ "romanji": "Suraida hiro",
+ "first_game": "Dragon Quest Monsters: Joker 2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5c/DQMJ2_Ultra_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

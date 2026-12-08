@@ -1,0 +1,59 @@
+{
+ "name": "Airbagon",
+ "source": "https://dragon-quest.org/w/index.php?title=Airbagon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Airbagon",
+   "kanji": "はじけドーラ",
+   "romanji": "Hajike dora",
+   "hp": 1410,
+   "mp": 290,
+   "attack": 590,
+   "defense": 670,
+   "wisdom": 340,
+   "agility": 390,
+   "bestiary": "#068",
+   "rank": "G",
+   "in-game-description": "Dragons who love giving humans a good fright by inflating themselves and then making themselves burst. In order to get the biggest bang they can, they inhale huge volumes of air but occasionally wimp out before they pop",
+   "talents": "Bang Afficionado (lv. 1); HP Booster I (lv. 40); Crack Ward (lv. 60)",
+   "traits": "Insta-Bounce (lv. 1); Detox (lv. 1); Spongy Skin (lv. 60)",
+   "ltraits": "Tactical Genius (lv. 1); Parting Gift (lv. 40); Collective Punishment (lv. 60)",
+   "habitat": "Circle of Temper - Lower & Middle Echelons (); Circle of Fortitude - All Echelons ( )",
+   "items": "Rockbomb shard (Common); Seed of skill (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "はじけドーラ",
+ "romanji": "Hajike dora",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a2/Airbagon_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

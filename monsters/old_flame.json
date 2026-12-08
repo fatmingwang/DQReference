@@ -1,0 +1,75 @@
+{
+ "name": "Old flame",
+ "source": "https://dragon-quest.org/w/index.php?title=Old_flame",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Old flame",
+   "kanji": "エルダーフレイム",
+   "romanji": "Erudāfureimu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/43/DQT_Old_Flame.png"
+   ],
+   "family": "Inorganic",
+   "role": "Magic",
+   "lvl": 120,
+   "hp": 817,
+   "mp": 410,
+   "move": 2,
+   "attack": 378,
+   "defense": 322,
+   "agility": 305,
+   "wisdom": 380,
+   "weight": 35,
+   "bskill1": "Rolling Frizz",
+   "bskill2": "Frizzforce*",
+   "bskill3": "Flame Burst*",
+   "askill1": "Embers of Obsession / Stats Up",
+   "askill2": "Woosh Res +25 / Stats Up",
+   "askill3": "Flame Burst Potency +5% / Stats Up; Sporadic Focus Magic: Occasionally raises WIS for 1 turn at action start.",
+   "askill4": "Frizz Res +25 / Stats Up",
+   "askill5": "Flame Burst Potency +5% / Stats Up; Decisive Conflagration: Massively raises spell potency/recovery for 1 turn when user's HP drops to 1% or less, 1 time per battle",
+   "lperk1": "Raises Frizz-type potency of inorganic allies, including himself, by 10% in a 5x5 square around him.",
+   "bperk1": "Max MP +10",
+   "bperk2": "WIS +10",
+   "bperk3": "Flame Burst Potency +2%",
+   "aperk1": "Flames of Obsession: Preserves HP at 1 before HP hits 0, 1 time per battle.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Immune",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Half Res",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "エルダーフレイム",
+ "romanji": "Erudāfureimu",
+ "first_game": "DQ10",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/4/43/DQT_Old_Flame.png"
+ ],
+ "appears_in": [
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Elementals"
+ ]
+}

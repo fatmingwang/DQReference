@@ -1,0 +1,61 @@
+{
+ "name": "Wrecktor (Dragon Quest V)",
+ "source": "https://dragon-quest.org/w/index.php?title=Wrecktor_%28Dragon_Quest_V%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Wrecktor",
+   "bestiaryNumber": 155,
+   "hp": 179,
+   "mp": 80,
+   "attack": 165,
+   "defense": 123,
+   "agility": 75,
+   "exp": 550,
+   "gold": 117,
+   "tameRate": "N/A",
+   "spells": "Bounce; Kazing",
+   "skills": "Occasionally acts twice per turn.",
+   "item": "Mini medal 1/128",
+   "locations": "Crocodilopolis; Mt. Zugzwang",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "67%",
+   "zap-resist": "20%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "67%",
+   "drain-resist": "67%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "20%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d0/Wrecktor_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/0/02/Wrecktor.png"
+   ]
+  }
+ ],
+ "kanji": "あくましんかん",
+ "romanji": "Devil priest",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7e/DQV_Wrecktor.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

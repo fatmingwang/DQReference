@@ -1,0 +1,41 @@
+{
+ "name": "Barriearthenwarrior",
+ "source": "https://dragon-quest.org/w/index.php?title=Barriearthenwarrior",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "float": "left",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/aa/DQIX_NDS_Barriearthen_warrior.png"
+   ],
+   "name": "Barriearthenwarrior",
+   "console": "DS",
+   "hp": 512,
+   "mp": 18,
+   "attack": 432,
+   "defense": 596,
+   "agility": 239,
+   "experience": 5120,
+   "gold": 176,
+   "droppedItem": "Royal soil (common, 1/16); Warrior's sword (rare, 1/128)",
+   "skills": "Critical strike",
+   "spells": "Oomph",
+   "family": "Material",
+   "bestiaryNumber": 240,
+   "description": "Hard horsemen who may not say much, but whose actions speak louder than words. They soup up sub-par strength with Oomph.; ; Built by ancient sages who sank their spellcraft into sculpting statues strong enough to smash the soldiers of the underworld.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ちていのばんにん",
+ "romanji": "Guardian of Earth",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Material family"
+ ]
+}

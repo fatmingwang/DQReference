@@ -1,0 +1,59 @@
+{
+ "name": "Gastank",
+ "source": "https://dragon-quest.org/w/index.php?title=Gastank",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Gastank",
+   "bestiaryNumber": 89,
+   "hp": 112,
+   "mp": 0,
+   "attack": 75,
+   "defense": 40,
+   "agility": 23,
+   "exp": 115,
+   "gold": 40,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Flee; Poison Breath",
+   "item": "Antidotal herb 1/8",
+   "locations": "Cataract Caves",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "20%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9f/Gastank_DQV_PS2.png"
+   ]
+  }
+ ],
+ "kanji": "ガスダンゴ",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1d/DQV_Gastank.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

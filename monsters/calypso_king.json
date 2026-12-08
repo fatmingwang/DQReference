@@ -1,0 +1,59 @@
+{
+ "name": "Calypso king",
+ "source": "https://dragon-quest.org/w/index.php?title=Calypso_king",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Calypso king",
+   "kanji": "トロピカキング",
+   "romanji": "Toropika kingu",
+   "hp": 1360,
+   "mp": 470,
+   "attack": 630,
+   "defense": 610,
+   "wisdom": 300,
+   "agility": 410,
+   "bestiary": "#246",
+   "rank": "D",
+   "in-game-description": "Molekind royalty and ruler of a balmy island in the tropical south. A poet and serial day-dreamer, his head tends to be in the clouds, rather than the dirt. He conveys his orders to his subjects via self-penned sonnets",
+   "talents": "Hottie (lv. 1)",
+   "traits": "Bigger Upper (lv. 1); Static Discharge (lv. 20); Splishmeister (lv. 40)",
+   "ltraits": "Tactical Commander (lv. 1); Decontaminate (lv. 1); Last Gasp (lv. 60)",
+   "habitat": "Circle of Indulgence - Middle Echelon ()",
+   "items": "Medicinal herb (Common); Endure ring (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "25%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "0%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "トロピカキング",
+ "romanji": "Toropika kingu",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/2/29/Calypso_king_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

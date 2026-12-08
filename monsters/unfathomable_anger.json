@@ -1,0 +1,70 @@
+{
+ "name": "Unfathomable Anger",
+ "source": "https://dragon-quest.org/w/index.php?title=Unfathomable_Anger",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Unfathomable anger",
+   "kanji": "憤怒の海獣",
+   "bestiaryNumber": "#642",
+   "family": "Dragon",
+   "description": "The Luminary's untrammeled rage made flesh. A deep sea beast that seethes and roils with boiling fury, its mere presence can call forth devastating storms, even from hundreds of fathoms beneath the surface.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b3/Alizarin_XI_sprite.png"
+   ],
+   "hp": 7500,
+   "mp": 999,
+   "attack": 770,
+   "defense": 380,
+   "agility": 105,
+   "exp": 8000,
+   "gold": 4000,
+   "spells": "Deceleratle; Maelstrom; Oomphle",
+   "skills": "Crimson Mist; Infernorb; Rocks the boat (damages and stumbles party); Poison Attack",
+   "items": "None",
+   "locations": "Drustan's labyrinth, The Disciple's Trial",
+   "evasion": "N/A",
+   "fire-resist": "-110%",
+   "ice-resist": "25%",
+   "wind-resist": "-110%",
+   "rock-resist": "25%",
+   "light-resist": "-110%",
+   "dark-resist": "-150%",
+   "zap-resist": "-150%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "75%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "0%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "憤怒の海獣",
+ "romanji": "Fundo no kaijū",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c2/DQXI_Alizarin.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

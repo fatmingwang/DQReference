@@ -1,0 +1,34 @@
+{
+ "name": "Robbin' huddle (DQM Joker 2)",
+ "source": "https://dragon-quest.org/w/index.php?title=Robbin%27_huddle_%28DQM_Joker_2%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Robbin' huddle",
+   "family": "Demon",
+   "rank": "C",
+   "size": "S",
+   "weapons": "Swords, Whips, Claws, Staves",
+   "traits": "Hit Squad, Yellow-Belly",
+   "resistances": "Immune to Drain Magic and Inaction",
+   "skill": "Guerrilla",
+   "location": "Chance encounter",
+   "breeding chart": "-"
+  }
+ ],
+ "kanji": "カンダタ子分 (DQM Joker 2)",
+ "romanji": "Kandata kobun",
+ "old": "None",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d4/DQMJ2_Robbin_Huddle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

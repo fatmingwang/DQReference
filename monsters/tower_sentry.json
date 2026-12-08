@@ -1,0 +1,63 @@
+{
+ "name": "Tower sentry",
+ "source": "https://dragon-quest.org/w/index.php?title=Tower_sentry",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Tower sentry",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/97/Tower_sentry_sprite.png"
+   ],
+   "hp": 150,
+   "mp": 0,
+   "attack": 34,
+   "defense": 32,
+   "agility": 22,
+   "exp": 95,
+   "gold": 0,
+   "tameRate": "N/A",
+   "bestiaryNumber": "Unnumbered boss",
+   "spells": "None",
+   "skills": "Muster Strength",
+   "locations": "Gardsbane Tower",
+   "items": "Medicinal herb 1/32",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "strike-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "100%",
+   "burning-breath-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "100%",
+   "sap-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "とうのへいたい",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "art": [
+  "https://dragon-quest.org/w/images/0/09/DQ6_human_guard_enemy_stock_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

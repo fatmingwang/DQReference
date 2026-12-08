@@ -1,0 +1,78 @@
+{
+ "name": "Onyxterminator",
+ "source": "https://dragon-quest.org/w/index.php?title=Onyxterminator",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Onyxterminator",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e4/Onyxterminator_dqtr_portrait.png"
+   ],
+   "treasure": 3,
+   "safekeeping": "90%",
+   "bestiaryNumber": "#55",
+   "family": "Machine",
+   "trivia": "A robot whose body gleams quite sublimely; They take down their foes in a manner most timely; They wax all their armour to keep it so shiny",
+   "habitats": "See below",
+   "hp1": 62,
+   "mp1": 17,
+   "strength1": 14,
+   "defence1": 10,
+   "deftness1": 11,
+   "magic1": 7,
+   "hp2": 813,
+   "mp2": 320,
+   "strength2": 376,
+   "defence2": 500,
+   "deftness2": 425,
+   "magic2": 300,
+   "ability1": "Bigshot Bomb",
+   "ability2": "Blast Slash",
+   "ability3": "Black Blades",
+   "ability4": "Cut-Throat Laser",
+   "ability5": "Laser Cannon",
+   "ability6": "Rain Bow",
+   "daname": "Full Beam",
+   "target": "Area",
+   "element": "Light",
+   "trait1": "Attention Seeker",
+   "trait2": "Debilitator",
+   "trait3": "Glutton for Punishment",
+   "trait4": "Shiny Skin",
+   "trait5": "Thick SKin",
+   "fire-resist": "Normal",
+   "water-resist": "Weak",
+   "wind-resist": "Quite strong",
+   "earth-resist": "Quite strong",
+   "explosion-resist": "Strong",
+   "ice-resist": "Quite strong",
+   "electricity-resist": "Weak",
+   "gravity-resist": "Normal",
+   "light-resist": "Quite strong",
+   "dark-resist": "Quite strong",
+   "slash-resist": "Quite strong",
+   "impact-resist": "Normal",
+   "piercing-resist": "Quite strong",
+   "sleep-resist": "Strong",
+   "stun-resist": "Normal",
+   "poison-resist": "Very strong",
+   "debilitation-resist": "Weak"
+  }
+ ],
+ "kanji": "モビルオニキス",
+ "romanji": "Mobiruonikisu",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fa/Onyxterminator_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Bejeweled monsters"
+ ]
+}

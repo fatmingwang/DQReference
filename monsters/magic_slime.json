@@ -1,0 +1,37 @@
+{
+ "name": "Magic slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Magic_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Magic slime",
+   "family": "Slime",
+   "rank": "B",
+   "size": "S",
+   "weapons": "Whips, Staves",
+   "traits": "Hit Squad, Sizzmeister, Crafty Sizzer",
+   "resistances": "Immune to Zam and Dim",
+   "skill": "Sizz & Zap",
+   "location": "-",
+   "breeding chart": "Cyber slime x Erazor blade; Angel slime x Yabby"
+  }
+ ],
+ "kanji": "まどうスライム",
+ "romanji": "madō suraimu",
+ "first_game": "DQMCH",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/11/DQMJ2_Magic_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

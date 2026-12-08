@@ -1,0 +1,57 @@
+{
+ "name": "Brute Bat",
+ "source": "https://dragon-quest.org/w/index.php?title=Brute_Bat",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Brute Bat",
+   "kanji": "ファットバット",
+   "romanji": "Fatto batto",
+   "bestiaryNumber": "#241",
+   "family": "Beast; Demon; Floating",
+   "description": "An underling of Pazuzu's met in Beran. For distinguished service in Hargon's army, the High Priest granted it the use of a certain spell it was only too glad to use at the first―and final―opportunity",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/aa/Brute_bat_I_%26_II_HD_sprite.png"
+   ],
+   "spells": "Fizzle; Snooze",
+   "skills": "Bite (125% damage); Lullab-Eye; Sleep Attack; Sweet Breath",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Beran",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "-125%%",
+   "ice-resist": "0%",
+   "wind-resist": "25%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "100%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "100%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "25%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ファットバット",
+ "romanji": "Fatto batto",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses",
+  "Dragon Quest II HD-2D Remake characters"
+ ]
+}

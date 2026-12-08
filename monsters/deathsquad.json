@@ -1,0 +1,61 @@
+{
+ "name": "Deathsquad",
+ "source": "https://dragon-quest.org/w/index.php?title=Deathsquad",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Deathsquad",
+   "bestiaryNumber": 173,
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/01/Manuhan.gif",
+    "https://dragon-quest.org/w/images/d/d2/Deathsquad_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/5/5e/Deathsquad_ds.png"
+   ],
+   "hp": 200,
+   "mp": 0,
+   "attack": 140,
+   "defense": 210,
+   "agility": 99,
+   "exp": 519,
+   "gold": 80,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Rockbomb shard (35~45 bang damage); Sultry Dance; War drum; Weirdest Dance",
+   "item": "Rockbomb shard 1/16",
+   "locations": "Estark's Labyrinth",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "100%",
+   "cool-breath-resist": "100%",
+   "woosh-resist": "100%",
+   "zap-resist": "20%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "20%",
+   "poof-resist": "0%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "100%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "67%",
+   "poison-resist": "67%",
+   "stun-resist": "67%"
+  }
+ ],
+ "kanji": "マヌハーン",
+ "romanji": "Manuhan",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "art": [
+  "https://dragon-quest.org/w/images/8/85/Deathsquad_modern_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

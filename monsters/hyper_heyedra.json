@@ -1,0 +1,31 @@
+{
+ "name": "Hyper heyedra",
+ "source": "https://dragon-quest.org/w/index.php?title=Hyper_heyedra",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Hyper heyedra",
+   "family": "Undead",
+   "rank": "D",
+   "size": "S",
+   "weapons": "Swords, Whips, Staves",
+   "traits": "Hit Squad, Crafty Zammer",
+   "resistances": "Immune to Gobstopper, Ban Dance, and Decelerate",
+   "skill": "Anti-dragon",
+   "location": "-",
+   "breeding chart": "Flyguy x Shadow; Stump chump x Lesser demon"
+  }
+ ],
+ "first_game": "Dragon Quest Monsters: Joker 2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ed/DQMJ2_Hyper_Heyedra.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2"
+ ],
+ "categories": []
+}

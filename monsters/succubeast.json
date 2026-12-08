@@ -1,0 +1,65 @@
+{
+ "name": "Succubeast",
+ "source": "https://dragon-quest.org/w/index.php?title=Succubeast",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Succubeast",
+   "kanji": "ノスフェイラ",
+   "romanji": "Nosufeira",
+   "bestiaryNumber": "#243",
+   "family": "Beast; Demon; Floating",
+   "description": "A monster met in Burrowell. A hateful sort who bows to the strong, but bullies the weak",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c6/Succubeast_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 2274,
+   "mp": 216,
+   "exp": 6160,
+   "gold": 440,
+   "attack": 167,
+   "defense": 210,
+   "agility": 84,
+   "spells": "Boom; Fuddle; Kasap",
+   "skills": "Blow Kiss; Hypnowhip; Spooky Aura",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Burrowell",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "25%",
+   "ice-resist": "0%",
+   "wind-resist": "75%",
+   "strike-resist": "0%",
+   "dark-resist": "75%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "100%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "25%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "25%"
+  }
+ ],
+ "kanji": "ノスフェイラ",
+ "romanji": "Nosufeira",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Bats",
+  "Dragon Quest II HD-2D Remake bosses",
+  "Dragon Quest II HD-2D Remake characters"
+ ]
+}

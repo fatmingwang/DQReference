@@ -1,0 +1,51 @@
+{
+ "name": "Fowleye",
+ "source": "https://dragon-quest.org/w/index.php?title=Fowleye",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 291,
+   "name": "Fowleye",
+   "family": "Bird",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/04/DQIX_Fowleye_sprite.png"
+   ],
+   "hp": 5200,
+   "mp": 255,
+   "attack": 382,
+   "defense": 418,
+   "agility": 216,
+   "experience": 65000,
+   "gold": 1965,
+   "location": "Grotto",
+   "droppedItem": "Minerva's mitre (5%); Spring breeze hat (2%); Sage's elixir (steal)",
+   "description": "His evil eyes bring calamity wherever their gaze falls. When not fighting, he keeps them closed and feigns friendliness.; An unbelievable evil who feasts on the souls of the weak to feed the dour power that resides in his almighty eyes.",
+   "fire": 150,
+   "drnmp": 100,
+   "dazzle": 25,
+   "charm": 5,
+   "mrdown": 25,
+   "skills": "Disruptive Wave, Divine Intervention, Attacks twice per round, All spells go haywire (critical hits)",
+   "spells": "Bounce, Kaswoosh, Kazam"
+  }
+ ],
+ "kanji": "邪眼皇帝アウルート",
+ "romanji": "Jagan Kōtei Aurūto",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/71/DQIX_Fowleye_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

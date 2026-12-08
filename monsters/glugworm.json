@@ -1,0 +1,55 @@
+{
+ "name": "Glugworm",
+ "source": "https://dragon-quest.org/w/index.php?title=Glugworm",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Glugworm",
+   "kanji": "マリンワーム",
+   "romanji": "Marinwāmu",
+   "bestiaryNumber": 176,
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/34/Glugworm_nes.png",
+    "https://dragon-quest.org/w/images/8/83/Glugworm_ds.png"
+   ],
+   "hp": 90,
+   "mp": 0,
+   "attack": 65,
+   "defense": 30,
+   "agility": 41,
+   "exp": 94,
+   "gold": 29,
+   "spells": "None",
+   "skills": "Calls for backup",
+   "item": "Medicinal herb( 1/64)",
+   "locations": "Ocean near Zamoksva",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "マリンワーム",
+ "old": "Sea worm",
+ "first_game": "DQ4",
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Rivals"
+ ],
+ "categories": []
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Statue of Yangus",
+ "source": "https://dragon-quest.org/w/index.php?title=Statue_of_Yangus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Statue of Yangus",
+   "kanji": "ヤンガス像",
+   "romanji": "Yangasu no Zo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9f/HQDQ8-281.png"
+   ],
+   "hp": 505,
+   "mp": 50,
+   "exp": 730,
+   "gold": 0,
+   "attack": 256,
+   "defense": 166,
+   "agility": 105,
+   "bestiaryNumber": "#281",
+   "family": "Material",
+   "description": "A perfect likeness of Yangus, created by the evil powers deep within the Black Citadel. Given life by Rhapthorne's foul ambitions, it attacked the party.",
+   "spells": "None",
+   "skills": "Psyche Up; Assess the situation with a big grin (wastes turn)",
+   "locations": "Black Citadel",
+   "items": "None",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "100%",
+   "drain-resist": "100%",
+   "remake-changes": "HP increased to 758"
+  }
+ ],
+ "kanji": "ヤンガス像",
+ "romanji": "Yangasu no Zo",
+ "first_game": "Dragon Quest VIII",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses"
+ ]
+}

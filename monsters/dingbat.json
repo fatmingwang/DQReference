@@ -1,0 +1,69 @@
+{
+ "name": "Dingbat",
+ "source": "https://dragon-quest.org/w/index.php?title=Dingbat",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Dingbat",
+   "kanji": "フライングデビル",
+   "romanji": "Furaingudebiru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a8/Skydevil.gif"
+   ],
+   "hp": 320,
+   "mp": 30,
+   "exp": "170 (PS1); 263 (3DS)",
+   "gold": "105 (PS1); 158 (3DS)",
+   "attack": 148,
+   "defense": 102,
+   "agility": 100,
+   "tameRate": "1/32",
+   "bestiaryNumber": "#165",
+   "spells": "Frizzle",
+   "skills": "Harvest Moon",
+   "locations": "Hidden Pyramid; Alltrades Abbey 7 region (After the Demon King's resurrection)",
+   "items": "Seed of strength 1/256; Dingbat heart 1/512",
+   "evasion": "2/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "crack-resist": "60%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "15%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "50%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "フライングデビル",
+ "romanji": "Furaingudebiru",
+ "old": "SkyDevil",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/34/DQVII_SkyDevil.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

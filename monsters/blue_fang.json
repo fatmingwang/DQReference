@@ -1,0 +1,71 @@
+{
+ "name": "Blue fang",
+ "source": "https://dragon-quest.org/w/index.php?title=Blue_fang",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Blue fang",
+   "kanji": "ブルファング",
+   "romanji": "Buru Fang",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f9/HQDQ8-274.gif"
+   ],
+   "hp": 2630,
+   "mp": 16,
+   "exp": 3990,
+   "gold": 1200,
+   "attack": 243,
+   "defense": 173,
+   "agility": 97,
+   "bestiaryNumber": 274,
+   "family": "Beast",
+   "description": "One of the guardians of the Dragon Graveyard. Attacks candidates to test their worthiness to undertake the trial.",
+   "spells": "Kabuff; Kasap; Multiheal",
+   "skills": "War Cry",
+   "locations": "Dragon Graveyard",
+   "items": "Strong antidote 1/16",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ブルファング",
+ "romanji": "Blue Fang",
+ "first_game": "MFamilies",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e4/DQVIII_Blue_Fang.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest VIII",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses"
+ ]
+}

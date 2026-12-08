@@ -1,0 +1,35 @@
+{
+ "name": "Czargoyle",
+ "source": "https://dragon-quest.org/w/index.php?title=Czargoyle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI",
+   "template": "Enemy",
+   "name": "Czargoyle",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b4/Killerbat.gif"
+   ],
+   "console": "DS",
+   "hp": 200,
+   "mp": 20,
+   "attack": 157,
+   "defense": 90,
+   "agility": 120,
+   "experience": 300,
+   "gold": 62,
+   "droppedItem": "Rags",
+   "bestiaryNumber": 141,
+   "skills": "Flee",
+   "spells": "Frizzle"
+  }
+ ],
+ "kanji": "キラーバット",
+ "romanji": "Killer Bat",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

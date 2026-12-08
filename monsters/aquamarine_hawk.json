@@ -1,0 +1,67 @@
+{
+ "name": "Aquamarine hawk",
+ "source": "https://dragon-quest.org/w/index.php?title=Aquamarine_hawk",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "AquaHawk",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a6/Aquahawk_DQM2_GBC.png"
+   ],
+   "level": 40,
+   "hp": "4/10",
+   "mp": "4/10",
+   "attack": "3/10",
+   "defense": "4/10",
+   "wisdom": "4/10",
+   "agility": "5/10",
+   "family": "Bird",
+   "abilities": "AquaWall, CurseOff, SquallHit",
+   "breeding": "Bird family x Water family",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Strong",
+   "rock-resist": "Strong",
+   "zap-resist": "Strong",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "None",
+   "snooze-resist": "None",
+   "dazzle-resist": "None",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "None",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "アクアマリンホーク",
+ "romanji": "Akuamarinhōku",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a1/DQM2-3D_Aqua_hawk_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

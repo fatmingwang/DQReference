@@ -1,0 +1,59 @@
+{
+ "name": "Skellyfish",
+ "source": "https://dragon-quest.org/w/index.php?title=Skellyfish",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Skellyfish",
+   "kanji": "どくろクラゲ",
+   "romanji": "Dokuro kurage",
+   "hp": 1360,
+   "mp": 620,
+   "attack": 550,
+   "defense": 270,
+   "wisdom": 610,
+   "agility": 430,
+   "bestiary": "#476",
+   "rank": "C",
+   "in-game-description": "Heebie-jeebie-inducing jellyfish which lurk in the darkest waters of the ocean, dragging their quarry down to the seabed with their sekeltal tentacles",
+   "talents": "Water Baby (lv. 1); Attack Booster I (lv. 20); Sleep Suppressor (lv. 40)",
+   "traits": "Ultra Crafty Paralyser (lv. 1); Paralysing Touch (lv. 20); Static Discharge (lv. 40)",
+   "ltraits": "Tactical Trooper (lv. 1); Insult to Injury (lv. 1); Crafty Devil (lv. 60)",
+   "habitat": "Circle of Caprice - Upper Echelon ()",
+   "items": "Moonwort bulb (Common); Full moon ring (Rare)",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "50%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "-25%",
+   "ice-resist": "50%",
+   "electricity-resist": "25%",
+   "light-resist": "-25%",
+   "dark-resist": "50%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "-25%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "どくろクラゲ",
+ "romanji": "Dokuro kurage",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

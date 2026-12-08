@@ -1,0 +1,44 @@
+{
+ "name": "Python priest",
+ "source": "https://dragon-quest.org/w/index.php?title=Python_priest",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Main series",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/43/Python_priest.PNG"
+   ],
+   "name": "Python priest",
+   "console": "DS",
+   "hp": 136,
+   "mp": 60,
+   "attack": 120,
+   "defense": 160,
+   "agility": 130,
+   "experience": 950,
+   "gold": 164,
+   "droppedItem": "Watermaul wand (1/64); Fizzle-retardant suit (1/128)",
+   "spells": "Swoosh; Multiheal",
+   "family": "Demon",
+   "bestiaryNumber": 148,
+   "description": "Reptilian reverends who can cast Swoosh, and make use of Multiheal when their mates are in trouble.; They have no bodies as such, and all that lurks beneath their red robes is a seething sea of snakes.",
+   "locations": "The Bowhole; Grotto"
+  }
+ ],
+ "kanji": "スネークロード",
+ "romanji": "Snake Lord",
+ "first_game": "Dragon Quest IX",
+ "caption": "sprite from Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/4/43/Python_priest.PNG"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Demons",
+  "Snakes"
+ ]
+}

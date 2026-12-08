@@ -1,0 +1,71 @@
+{
+ "name": "Brodysseus",
+ "source": "https://dragon-quest.org/w/index.php?title=Brodysseus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Brodysseus",
+   "kanji": "ゴライアス",
+   "romanji": "Goraiasu",
+   "bestiaryNumber": "#365",
+   "family": "Demon",
+   "description": "The leaders of elite three-hundred-man units in the underworld army who have led their men through hell and back, only to emerge smiling.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1a/Brodysseus_sprite.png"
+   ],
+   "hp": 3391,
+   "mp": 70,
+   "attack": 324,
+   "defense": 283,
+   "agility": 82,
+   "exp": 9900,
+   "gold": 2010,
+   "spells": "None",
+   "skills": "Acts three times per turn; Becomes pepped up; Boulder Toss; Flexes muscles (attempts to charm party); Multifists",
+   "items": "Fire ball (100%); Mighty armlet 1/8",
+   "locations": "Mount Huji (second act); Fortress of Fear; Citadel of Spite",
+   "evasion": "N/A",
+   "fire-resist": "-110%",
+   "ice-resist": "-110%",
+   "wind-resist": "-110%",
+   "rock-resist": "-110%",
+   "light-resist": "-110%",
+   "dark-resist": "-110%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "0%",
+   "charm-resist": "100%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ゴライアス",
+ "romanji": "Goraiasu (goliath)",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fc/Brodysseus_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

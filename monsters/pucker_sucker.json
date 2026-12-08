@@ -1,0 +1,62 @@
+{
+ "name": "Pucker sucker",
+ "source": "https://dragon-quest.org/w/index.php?title=Pucker_sucker",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "name": "Pucker sucker",
+   "kanji": "デスバキューム",
+   "romanji": "Desubakyūmu",
+   "hp": 160,
+   "mp": 0,
+   "exp": 135,
+   "gold": 45,
+   "attack": 100,
+   "defense": 92,
+   "agility": 120,
+   "tameRate": "1/32",
+   "bestiaryNumber": "DLC #001",
+   "skills": "Tongue Bashing; Burning Breath",
+   "locations": "Daredevil's Distraction",
+   "items": "Pretty betsy 1/256",
+   "evasion": "1/32",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "90%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "80%",
+   "army-resist": "25%"
+  }
+ ],
+ "kanji": "デスバキューム",
+ "romanji": "Desubakyūmu",
+ "first_game": "Dragon Quest VII",
+ "art": [
+  "https://dragon-quest.org/w/images/0/02/DQVII_Pucker_Sucker.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VII 3DS"
+ ],
+ "categories": [
+  "Dragon Quest VII bosses"
+ ]
+}

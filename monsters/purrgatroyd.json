@@ -1,0 +1,71 @@
+{
+ "name": "Purrgatroyd",
+ "source": "https://dragon-quest.org/w/index.php?title=Purrgatroyd",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Purrgatroyd",
+   "kanji": "キャット リベリオ",
+   "romanji": "Kyatto ribario",
+   "hp": 1240,
+   "mp": 420,
+   "attack": 650,
+   "defense": 430,
+   "wisdom": 470,
+   "agility": 660,
+   "bestiary": "#271",
+   "rank": "A",
+   "in-game-description": "This flabby tabby is a feisty master fencer. Don't mention its portly porportions though, or it's liable to pounce!",
+   "talents": "Multidisciplinarian (lv. 1)",
+   "traits": "Little Menace (lv. 1); Metal Beater (lv. 20); Last Legs (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Zombiesbane (lv. 1); Evasive Impulse (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "-25%",
+   "electricity-resist": "25%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "25%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "キャット・リベリオ",
+ "romanji": "Kyatto ribario",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1c/Purrgatroyd_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest X bosses",
+  "Dragon Quest X characters"
+ ]
+}

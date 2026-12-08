@@ -1,0 +1,32 @@
+{
+ "name": "Dorsal fiend",
+ "source": "https://dragon-quest.org/w/index.php?title=Dorsal_fiend",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Dorsal fiend",
+   "family": "Beast",
+   "rank": "A",
+   "size": "M",
+   "weapons": "Swords, Axes, Claws, Staves",
+   "traits": "Big Hitter, Wooshmeister, Crafty Whacker",
+   "resistances": "Vulnerable to Sag, Immune to Whack, Confusion, and Dim",
+   "skill": "Dorsal fiend",
+   "location": "-",
+   "breeding chart": "Gracos x Dual duellers, Thornella, Mortella, or Exorsus"
+  }
+ ],
+ "kanji": "マリンデュエル",
+ "first_game": "Dragon Quest Monsters: Joker 2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/33/DQMJ2_Dorsal_Fiend.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2"
+ ],
+ "categories": []
+}

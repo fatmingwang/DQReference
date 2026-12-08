@@ -1,0 +1,62 @@
+{
+ "name": "Yawnoceros",
+ "source": "https://dragon-quest.org/w/index.php?title=Yawnoceros",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Yawnoceros",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/03/Yawnoceros_DQVI_SNES.gif"
+   ],
+   "hp": 200,
+   "mp": 0,
+   "exp": 186,
+   "gold": 74,
+   "attack": 133,
+   "defense": 78,
+   "agility": 67,
+   "tameRate": "NA",
+   "bestiaryNumber": 93,
+   "spells": "None",
+   "skills": "Bites down hard (125% damage); Call for help; War Cry",
+   "items": "Iron cuirass 1/64",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "50%",
+   "poison-resist": "0%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "バオー",
+ "romanji": "Bao",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/de/DQVI_DS_Yawnoceros.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

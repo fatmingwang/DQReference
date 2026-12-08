@@ -1,0 +1,65 @@
+{
+ "name": "Dead ringer",
+ "source": "https://dragon-quest.org/w/index.php?title=Dead_ringer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dead ringer",
+   "kanji": "アイスチャイム",
+   "romanji": "Aisu chyaimu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/72/HQDQ8-158.gif"
+   ],
+   "hp": 124,
+   "mp": 20,
+   "exp": 68,
+   "gold": 12,
+   "attack": "108 (128 when leveled up)",
+   "defense": 118,
+   "agility": 85,
+   "bestiaryNumber": 158,
+   "family": "Material",
+   "description": "A bell made of ice. Those unfortunate enough to hear its chilling death-knell are frozen solid.",
+   "spells": "None",
+   "skills": "Call for help; Death-inducing song; Level-up song",
+   "locations": "Blizzard Peaks",
+   "items": "Chilly cheese 1/128; Scholar's specs 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "25%",
+   "crack-resist": "100%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "100%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "アイスチャイム",
+ "romanji": "Aisu chyaimu",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b5/DQVIII_Dead_Ringer.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

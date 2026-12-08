@@ -1,0 +1,78 @@
+{
+ "name": "Halberdsaurus",
+ "source": "https://dragon-quest.org/w/index.php?title=Halberdsaurus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Halberdsaurus",
+   "kanji": "トマホーガー",
+   "romanji": "Tomahōgā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/41/DQT_Halberdsaurus.png"
+   ],
+   "family": "Dragon",
+   "role": "Attack",
+   "lvl": 130,
+   "hp": 1040,
+   "mp": 386,
+   "move": "2-3",
+   "attack": 485,
+   "defense": 528,
+   "agility": 376,
+   "wisdom": 227,
+   "weight": 50,
+   "bskill1": "Bladebreaker",
+   "bskill2": "Rolling Attack*",
+   "bskill3": "Volcanic Flame*; Talent Blossoming: Volcanic Slash",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Zam Res +25 / Stats Up",
+   "askill3": "Volcanic Flame Potency +5% / Stats Up; Volcanic Slash Potency +5%",
+   "askill4": "Woosh Res +25 / Stats Up",
+   "askill5": "Volcanic Flame Potency +5% / Stats Up; Volcanic Slash Potency +5%",
+   "lperk1": "Raises physical potency of dragon allies, including itself, by 20% in a 5x5 square around it",
+   "bperk1": "ATK +15; DEF +20",
+   "bperk2": "Dragonsoul: Raises ATK for 2 turns at start of battle.",
+   "bperk3": "Volcanic Flame Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zam-resist": "Half Res",
+   "zap-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Super Weak",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Half Res",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Half Res",
+   "confusion-resist": "Immune",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "トマホーガー",
+ "romanji": "Tomahōgā",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a8/DQX_Halberdsaurus.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dinosaurs",
+  "Dragon Quest Tact monsters",
+  "Dragon Quest X bosses",
+  "Dragons"
+ ]
+}

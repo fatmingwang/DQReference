@@ -1,0 +1,59 @@
+{
+ "name": "Clawvus",
+ "source": "https://dragon-quest.org/w/index.php?title=Clawvus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Clawvus",
+   "kanji": "クームヤーガ",
+   "romanji": "Kumayaga",
+   "hp": 1380,
+   "mp": 430,
+   "attack": 550,
+   "defense": 390,
+   "wisdom": 340,
+   "agility": 560,
+   "bestiary": "#121",
+   "rank": "A",
+   "in-game-description": "The fowl ruler of all avian monsters, it blends into the darkness and hunts at night. It is so swift that its prey has already fallen into its clutches before they realise they're in danger",
+   "talents": "Mystic (lv. 1)",
+   "traits": "Ultra Crafty Sleeper (lv. 1); Splishmeister (lv. 20); Crackmeister (lv. 40)",
+   "ltraits": "Tactical Trooper (lv. 1); Sleepy Touch (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "クームヤーガ",
+ "romanji": "Kumayaga",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/c/cc/Clawvus_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

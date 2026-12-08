@@ -1,0 +1,44 @@
+{
+ "name": "AU-1000",
+ "source": "https://dragon-quest.org/w/index.php?title=AU-1000",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "AU-1000",
+   "console": "DS",
+   "hp": 996,
+   "mp": 0,
+   "attack": 567,
+   "defense": 798,
+   "agility": 124,
+   "experience": 6800,
+   "gold": 216,
+   "droppedItem": "Gold bar (common, 1/128); Heavy hatchet (rare, 1/256)",
+   "family": "Machine",
+   "bestiaryNumber": 227,
+   "description": "Reinforced robots that render attack impossible with a blast of blinding light, then slice foes silly.; ; They secretly scrape shavings off gem slimes to repair their gold plating when it gets patchy.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ゴールドマジンガ",
+ "romanji": "Gōrudo Majinga",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b7/DQIX_AU-1000.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

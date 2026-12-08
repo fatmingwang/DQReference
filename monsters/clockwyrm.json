@@ -1,0 +1,74 @@
+{
+ "name": "Clockwyrm",
+ "source": "https://dragon-quest.org/w/index.php?title=Clockwyrm",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Clockwyrm",
+   "kanji": "ドラゴントイズ",
+   "romanji": "Doragontoizu",
+   "bestiaryNumber": "#372",
+   "family": "Machine",
+   "description": "These mechanical dragons may look cheery, but there's nothing funny about being forced to dance while being walloped witless.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/83/Clockwyrm_sprite.png"
+   ],
+   "hp": 2429,
+   "mp": 0,
+   "attack": 310,
+   "defense": 375,
+   "agility": 63,
+   "exp": 7159,
+   "gold": 1692,
+   "spells": "None",
+   "skills": "Acts twice per turn.; Becomes Pepped up.; Boogie Breath; Causes an earthquake; Malfunctions and wastes turn.",
+   "items": "Molten globules (100%); Sovereign seal 1/8",
+   "locations": "Fortress of Fear (second act); Citadel of Spite (third act); The Sage's Trial - Hoarder's Keep (third act)",
+   "evasion": "N/A",
+   "fire-resist": "50%",
+   "ice-resist": "50%",
+   "wind-resist": "50%",
+   "rock-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "50%",
+   "zap-resist": "0%",
+   "drain-resist": "100%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "50%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "0%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ドラゴントイズ",
+ "romanji": "Doragontoizu",
+ "old": "None",
+ "first_game": "DQ11",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/79/DQXI_Clockwyrm.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest X",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "name": "Monarchaeopteryx",
+ "source": "https://dragon-quest.org/w/index.php?title=Monarchaeopteryx",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Monarchaeopteryx",
+   "kanji": "フーガベッサム",
+   "romanji": "Fūgabessamu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/ad/Whitefuga.gif"
+   ],
+   "hp": 230,
+   "mp": 0,
+   "exp": "125 (PS1); 188 (3DS)",
+   "gold": "88 (PS1); 132 (3DS)",
+   "attack": 121,
+   "defense": 82,
+   "agility": 99,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#151",
+   "spells": "None",
+   "skills": "Slashes with its claws (125% damage); Lightning; Fuddle Dance (PS1 only)",
+   "locations": "(After the Demon King's resurrection):; Emberdale; Nottagen",
+   "items": "Captain's coat 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "60%",
+   "woosh-resist": "0%",
+   "zap-resist": "100%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "15%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "0% (PS1 only); 100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "15%",
+   "burning-breath-resist": "90%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "フーガベッサム",
+ "romanji": "Fūgabessamu",
+ "old": "WhiteFuga",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/bd/Monarchaeopteryx.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "Sniping barksman",
+ "source": "https://dragon-quest.org/w/index.php?title=Sniping_barksman",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Sniping barksman",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/53/Snipingbarksman_DQVI_SNES.gif"
+   ],
+   "hp": 69,
+   "mp": 0,
+   "exp": 86,
+   "gold": 32,
+   "attack": 77,
+   "defense": 40,
+   "agility": 60,
+   "tameRate": "NA",
+   "bestiaryNumber": 55,
+   "locations": "Hazy Heights; Arkbolt; Wayfarer's Pass; Despairia; Lotus Lagoon",
+   "items": "Hardwood headwear 1/128",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ドッグスナイパー",
+ "romanji": "Dog Sniper",
+ "old": "Dog sniper",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/08/Sniping_Barksman.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI",
+  "Floating"
+ ],
+ "categories": []
+}

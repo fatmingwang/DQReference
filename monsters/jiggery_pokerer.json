@@ -1,0 +1,59 @@
+{
+ "name": "Jiggery-pokerer",
+ "source": "https://dragon-quest.org/w/index.php?title=Jiggery-pokerer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Jiggery-pokerer",
+   "bestiaryNumber": 84,
+   "hp": 82,
+   "mp": 0,
+   "attack": 85,
+   "defense": 65,
+   "agility": 61,
+   "exp": 105,
+   "gold": 41,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Flee; Stabs character (125% damage)",
+   "item": "Iron cuirass 1/16",
+   "locations": "Mostroferrato area; Stockenbarrel area; Mount Magmageddon; Cataract Caves",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "20%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/45/Jiggery-pokerer_DQV_PS2.png"
+   ]
+  }
+ ],
+ "kanji": "ランスアーミー",
+ "romanji": "Ransuaamii",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/73/DQV_Jiggery-Pokerer.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

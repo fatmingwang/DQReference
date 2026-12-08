@@ -1,0 +1,66 @@
+{
+ "name": "Democrobot",
+ "source": "https://dragon-quest.org/w/index.php?title=Democrobot",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Democrobot",
+   "kanji": "グレートジンガー",
+   "romanji": "Guretojinga",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/32/HQDQ8-221.gif"
+   ],
+   "hp": 1520,
+   "mp": 255,
+   "exp": 318,
+   "gold": 100,
+   "attack": 375,
+   "defense": 185,
+   "agility": 128,
+   "bestiaryNumber": 221,
+   "family": "Humanoid",
+   "description": "The mighty combined form of the head of state, the body politic, the right wing, and the other right wing...er, left wing. Feared for its mastery of lightning magic.",
+   "spells": "Kazap; Kaboom",
+   "skills": "Occasionally acts twice.; Shakes the ground in fury.",
+   "locations": "Heavenly Dais",
+   "items": "Seed of magic 1/256; Gold nugget 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "25%",
+   "flame-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "15%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "グレートジンガー",
+ "romanji": "Guretojinga",
+ "old": "N/A",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e0/DQVIII_Democrobot.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

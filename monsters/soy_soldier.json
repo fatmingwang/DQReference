@@ -1,0 +1,59 @@
+{
+ "name": "Soy soldier",
+ "source": "https://dragon-quest.org/w/index.php?title=Soy_soldier",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Soy soldier",
+   "kanji": "ソイソルジャー",
+   "romanji": "Soi sorujya",
+   "hp": 1350,
+   "mp": 530,
+   "attack": 610,
+   "defense": 330,
+   "wisdom": 380,
+   "agility": 520,
+   "bestiary": "#473",
+   "rank": "C",
+   "in-game-description": "These lethal legumes are hugely sought after for their highly versatile beans and have subsequently declined in numbers. Vigilant of potential poachers at all times, their bloodshot eyes betray an eternal lack of sleep",
+   "talents": "Enigma (lv. 1)",
+   "traits": "Metal Medley (lv. 1); Insta-Bounce (lv. 20); Adrenaline Rush (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Uber Dragonsbane (lv. 1); Personal Grudge (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "-25%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "25%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "ソイソルジャー",
+ "romanji": "Soi sorujya",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

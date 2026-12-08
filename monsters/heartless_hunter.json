@@ -1,0 +1,79 @@
+{
+ "name": "Heartless hunter",
+ "source": "https://dragon-quest.org/w/index.php?title=Heartless_hunter",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Heartless hunter",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/19/Heartless_hunter_DQTR_portrait.jpg"
+   ],
+   "treasure": 3,
+   "safekeeping": "90%",
+   "bestiaryNumber": "#54",
+   "family": "Machine",
+   "trivia": "A customized bot designed purely to slay; It keeps cool when outnumbered or stuck in a fray; Its peculiar colours keep MFamiliess at bay",
+   "habitats": "See below",
+   "items": "None",
+   "hp1": 60,
+   "mp1": 19,
+   "strength1": 15,
+   "defence1": 9,
+   "deftness1": 10,
+   "magic1": 8,
+   "hp2": 787,
+   "mp2": 360,
+   "strength2": 400,
+   "defence2": 433,
+   "deftness2": 390,
+   "magic2": 333,
+   "ability1": "Bomb Slash",
+   "ability2": "Cut-Throat Laser",
+   "ability3": "Frightnin' Lightnin'",
+   "ability4": "Rain of Pain",
+   "ability5": "None",
+   "ability6": "None",
+   "daname": "Full Beam",
+   "target": "Area",
+   "element": "Light",
+   "trait1": "Healthy Advantage",
+   "trait2": "Stunner",
+   "trait3": "Thick Skin",
+   "trait4": "None",
+   "trait5": "None",
+   "fire-resist": "Quite strong",
+   "water-resist": "Weak",
+   "wind-resist": "Quite strong",
+   "earth-resist": "Normal",
+   "explosion-resist": "Strong",
+   "ice-resist": "Strong",
+   "electricity-resist": "Weak",
+   "gravity-resist": "Normal",
+   "light-resist": "Weak",
+   "dark-resist": "Strong",
+   "slash-resist": "Normal",
+   "impact-resist": "Weak",
+   "piercing-resist": "Normal",
+   "sleep-resist": "Strong",
+   "stun-resist": "Normal",
+   "poison-resist": "Very strong",
+   "debilitation-resist": "Weak"
+  }
+ ],
+ "kanji": "デビルウェポン",
+ "romanji": "Debiru wepon",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/bd/Heartless_hunter_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Dragon Quest Treasures characters"
+ ]
+}

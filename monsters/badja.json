@@ -1,0 +1,42 @@
+{
+ "name": "Badja",
+ "source": "https://dragon-quest.org/w/index.php?title=Badja",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Badja",
+   "console": "DS",
+   "hp": 105,
+   "mp": 20,
+   "attack": 98,
+   "defense": 101,
+   "agility": 104,
+   "experience": 570,
+   "gold": 144,
+   "droppedItem": "Magic beast hide (common, 1/8); Special medicine (rare, 1/64)",
+   "skills": "Mist Me",
+   "spells": "Fizzle",
+   "family": "Beast",
+   "bestiaryNumber": 108,
+   "locations": "Urdus Marshland; Djust Desert (northeast island); Grotto",
+   "description": "Pure-hearted masters of the mighty way of the Badja, they evade blows with a mysterious mist, and foil magic with Fizzle.; ; Badjas are entrusted with the scroll detailing the art of evasion when they grow old enough to leave the ninja village."
+  }
+ ],
+ "kanji": "ブラックタヌー",
+ "romanji": "burakku tanū",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9d/DQIX_Badja.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Japanese mythology"
+ ]
+}

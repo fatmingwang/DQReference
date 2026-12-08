@@ -1,0 +1,29 @@
+{
+ "name": "Liquid metal slime king",
+ "source": "https://dragon-quest.org/w/index.php?title=Liquid_metal_slime_king",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "name": "Liquid metal slime king",
+   "console": "DS",
+   "hp": 200,
+   "mp": 1000,
+   "bestiaryNumber": 382
+  }
+ ],
+ "kanji": "はぐれメタルキング",
+ "first_game": "Dragon Quest Monsters: Joker 2 Professional",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/72/DQMJ2_Pro_Liquid_Metal_Slime_King.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

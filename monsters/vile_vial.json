@@ -1,0 +1,66 @@
+{
+ "name": "Vile vial",
+ "source": "https://dragon-quest.org/w/index.php?title=Vile_vial",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Vile vial",
+   "kanji": "スモークポット",
+   "romanji": "Sumōkupotto",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/df/Foggypot.gif"
+   ],
+   "hp": 68,
+   "mp": 5,
+   "exp": "30 (PS1); 45 (3DS)",
+   "gold": "20 (PS1); 30 (3DS)",
+   "attack": 70,
+   "defense": 58,
+   "agility": 60,
+   "tameRate": "1/128",
+   "bestiaryNumber": 47,
+   "spells": "Snooze",
+   "skills": "Sandstorm",
+   "locations": "Temple Palace; Likeness of the Great Evil; Nottagen Cavern; Hubble",
+   "items": "Seed of magic 1/256",
+   "evasion": "0/16",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "50%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "0%",
+   "drain-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "0%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "スモークポット",
+ "romanji": "Sumōkupotto",
+ "old": "FoggyPot",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/40/DQVII_Vile_vial.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

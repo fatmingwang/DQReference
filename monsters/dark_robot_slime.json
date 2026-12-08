@@ -1,0 +1,30 @@
+{
+ "name": "Dark robot slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_robot_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Dark robot slime",
+   "console": "DS",
+   "hp": 1500,
+   "mp": 400,
+   "bestiaryNumber": 398
+  }
+ ],
+ "kanji": "スライダークロボ",
+ "romanji": "Suraida kurobu",
+ "first_game": "Dragon Quest Monsters: Joker 2 Professional",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3a/DQMJ2_Pro_Dark_Robot_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

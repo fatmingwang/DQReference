@@ -1,0 +1,76 @@
+{
+ "name": "Zumeanie",
+ "source": "https://dragon-quest.org/w/index.php?title=Zumeanie",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Zumeanie",
+   "kanji": "ぶっちズキーニャ",
+   "romanji": "Buchi zukīnya",
+   "bestiaryNumber": "#143",
+   "family": "Nature",
+   "description": "Having been brought up in a tropical paradise, they're cooler than cruelcumbers, and make Multithrust look like a dapper dance move.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/34/Zumeanie_XI_sprite.png"
+   ],
+   "hp": 110,
+   "mp": 10,
+   "attack": 112,
+   "defense": 93,
+   "agility": 85,
+   "exp": 183,
+   "gold": 42,
+   "spells": "None",
+   "skills": "Deflects attacks; Confusion Attack; Thunder Thrust; Multithrust",
+   "items": "Strong medicine 1/16; Bronze lance 1/64",
+   "locations": "The Champs Sauvage (first and third acts); The Other Side (second act)",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "-10%",
+   "wind-resist": "0%",
+   "rock-resist": "25%",
+   "light-resist": "0%",
+   "dark-resist": "-10%",
+   "zap-resist": "25%",
+   "drain-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "100%",
+   "poison-resist": "-25%",
+   "paralysis-resist": "0%",
+   "fuddle-resist": "0%",
+   "snooze-resist": "0%",
+   "dazzle-resist": "0%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "25%",
+   "stumble-resist": "0%",
+   "charm-resist": "0%",
+   "beguile-resist": "0%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ぶっちズキーニャ",
+ "romanji": "Buchi zukīnya",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4a/Zumeanie.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest XI",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

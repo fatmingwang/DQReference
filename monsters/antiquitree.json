@@ -1,0 +1,38 @@
+{
+ "name": "Antiquitree",
+ "source": "https://dragon-quest.org/w/index.php?title=Antiquitree",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Antiquitree",
+   "listNumber": 120,
+   "fieldNotes": "A tree that took root in the underworld many millenia ago, and developed into a deciduous demon. Some believe its leaves can grant eternal life, and pluck them from its crown, creating an ever-expanding bald spot.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8e/Antiquitree_DQH2.png"
+   ],
+   "exp": 7082,
+   "gold": "461g",
+   "markedVersion": "Yes",
+   "item": "Sparkly sap; Papillon pendant",
+   "locations": "The Darkwood; The Lumberlands"
+  }
+ ],
+ "kanji": "ちょうろうじゅ",
+ "romanji": "Chōrōju (Elder tree)",
+ "first_game": "DQ10",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/56/DQX_Antiquitree.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes II",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Plant monsters",
+  "Rarefied monsters"
+ ]
+}

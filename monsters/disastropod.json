@@ -1,0 +1,68 @@
+{
+ "name": "Disastropod",
+ "source": "https://dragon-quest.org/w/index.php?title=Disastropod",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Disastropod",
+   "kanji": "しびれマイマイ",
+   "romanji": "Shibire maimai",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4a/Parasnail.gif"
+   ],
+   "hp": 80,
+   "mp": 12,
+   "exp": "73 (PS1); 110 (3DS)",
+   "gold": "30 (PS1); 45 (3DS)",
+   "attack": 65,
+   "defense": 63,
+   "agility": 52,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#265",
+   "spells": "Fizzle",
+   "skills": "Defend; Body Slam (125% damage); Paralysis Attack",
+   "locations": "Sunken Citadel (past); Buccanham (past); Coral Cave",
+   "items": "Shellmet 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "0%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "15%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "しびれマイマイ",
+ "romanji": "Shibire maimai",
+ "old": "Parasnail",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e7/DQVII_Parasnail.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

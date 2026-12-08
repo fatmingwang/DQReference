@@ -1,0 +1,68 @@
+{
+ "name": "Poseidon",
+ "source": "https://dragon-quest.org/w/index.php?title=Poseidon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Poseidon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/43/Poseidon.png"
+   ],
+   "level": 65,
+   "hp": "8/10",
+   "mp": "6/10",
+   "attack": "7/10",
+   "defense": "7/10",
+   "wisdom": "5/10",
+   "agility": "4/10",
+   "family": "Water",
+   "abilities": "Bolt, Dodge, Focus",
+   "breeding": "Grakos x Mudou",
+   "frizz-resist": "Immune",
+   "sizz-resist": "Immune",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Immune",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Immune",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Immune",
+   "gigaslash-resist": "Immune",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Strong",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "Immune",
+   "paralysis-resist": "Immune",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Immune",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Immune"
+  }
+ ],
+ "kanji": "ポセイドン",
+ "romanji": "Poseidon",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f2/DQM2-3D_Poseidon_Artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

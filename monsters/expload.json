@@ -1,0 +1,46 @@
+{
+ "name": "Expload",
+ "source": "https://dragon-quest.org/w/index.php?title=Expload",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/aa/Expload.PNG"
+   ],
+   "name": "Expload",
+   "console": "DS",
+   "hp": 142,
+   "mp": 10,
+   "attack": 102,
+   "defense": 116,
+   "agility": 64,
+   "experience": 290,
+   "gold": 90,
+   "droppedItem": "Toad oil (common, 1/8); Bow tie (rare, 1/64)",
+   "skills": "Ribbit Launcher; Flame Breath",
+   "spells": "None",
+   "family": "Beast",
+   "bestiaryNumber": 97,
+   "description": "Slow they may be, but their heavy weapons, in particular their ribbit launchers, are the terror of travellers everywhere.; ; Toad tanks dressed in drab for desert warfare. They work like well-oiled machines thanks to magnificent maintenance.",
+   "locations": "Djust Desert; Western Coffinwell (Loch Storn); Grotto"
+  }
+ ],
+ "kanji": "デザートタンク",
+ "romanji": "Desert Tank",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3d/DQIX_Expload.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

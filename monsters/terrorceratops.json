@@ -1,0 +1,68 @@
+{
+ "name": "Terrorceratops",
+ "source": "https://dragon-quest.org/w/index.php?title=Terrorceratops",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Terrorceratops",
+   "bestiaryNumber": 138,
+   "hp": 135,
+   "mp": 0,
+   "attack": 165,
+   "defense": 125,
+   "agility": 61,
+   "exp": 376,
+   "gold": 95,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Body Slam; Charge (125% damage)",
+   "item": "Seed of resilience 1/64",
+   "locations": "Diggery Pokery; Mantleplace",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "20%",
+   "zap-resist": "20%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "20%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9b/Terrorceratops_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/4/46/Terrorceratops.png"
+   ]
+  }
+ ],
+ "kanji": "サウルスロード",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/db/DQVDS_-_Terrorceratops.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

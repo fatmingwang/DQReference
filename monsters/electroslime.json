@@ -1,0 +1,61 @@
+{
+ "name": "Electroslime",
+ "source": "https://dragon-quest.org/w/index.php?title=Electroslime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "name": "Electroslime",
+   "kanji": "エレキスライム",
+   "romanji": "Erekisuraimu",
+   "hp": 124,
+   "mp": 0,
+   "exp": 135,
+   "gold": 90,
+   "attack": 70,
+   "defense": 42,
+   "agility": 46,
+   "tameRate": "1/64",
+   "bestiaryNumber": "DLC #004",
+   "skills": "Lightning; Paralysis Attack",
+   "locations": "Kooky Keep",
+   "items": "Garish garb 1/4096",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "60%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "100%",
+   "whack-resist": "15%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "15%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "エレキスライム",
+ "romanji": "Erekisuraimu",
+ "first_game": "Dragon Quest VII",
+ "art": [
+  "https://dragon-quest.org/w/images/8/83/DQM2_3DS_Lemon_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII 3DS"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

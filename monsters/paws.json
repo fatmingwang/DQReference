@@ -1,0 +1,34 @@
+{
+ "name": "Paws",
+ "source": "https://dragon-quest.org/w/index.php?title=Paws",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Paws",
+   "family": "Nature",
+   "rank": "C",
+   "size": "S",
+   "weapons": "Swords, Axes, Claws, Staves",
+   "traits": "Hit Squad, Heckling Hector",
+   "resistances": "Immune to Crack and Decelerate",
+   "skill": "Anti-metal",
+   "location": "Unshore",
+   "breeding chart": "Treeface x Slime stack; Scorpion x Merman"
+  }
+ ],
+ "kanji": "グランドシャーク",
+ "first_game": "DQMCH",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/12/DQMJ2_Paws.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

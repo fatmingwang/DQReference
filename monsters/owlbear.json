@@ -1,0 +1,57 @@
+{
+ "name": "Owlbear",
+ "source": "https://dragon-quest.org/w/index.php?title=Owlbear",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Owlbear",
+   "bestiaryNumber": 48,
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/68/Owlbear.gif",
+    "https://dragon-quest.org/w/images/c/cd/Owlbear_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/c/c2/Owlbear.png"
+   ],
+   "hp": 41,
+   "mp": 0,
+   "attack": 55,
+   "defense": 31,
+   "agility": 30,
+   "exp": 45,
+   "gold": 40,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Flee",
+   "item": "Iron shield 1/64",
+   "locations": "Whealbrook Adit (G2); Coburg area (G2); Coburg dungeon; Abovitall Tower area",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "67%",
+   "zap-resist": "20%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "アウルベアー",
+ "old": "None",
+ "first_game": "DQ5",
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

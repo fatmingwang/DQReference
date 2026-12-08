@@ -1,0 +1,27 @@
+{
+ "name": "Malevolynx",
+ "source": "https://dragon-quest.org/w/index.php?title=Malevolynx",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "DQMJ2",
+   "template": "Enemy",
+   "name": "Malevolynx",
+   "console": "DS",
+   "hp": 2300,
+   "mp": 300,
+   "bestiaryNumber": 404
+  }
+ ],
+ "kanji": "邪神レオソード",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c1/DQMJ2_Malevolynx.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": []
+}

@@ -1,0 +1,86 @@
+{
+ "name": "Stormsgate Citadel (boss)",
+ "source": "https://dragon-quest.org/w/index.php?title=Stormsgate_Citadel_%28boss%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Stormsgate Citadel",
+   "kanji": "ヘルクラウド",
+   "romanji": "Herukuraudo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f7/Hellcloud.gif"
+   ],
+   "hp": 3000,
+   "mp": "Infinite",
+   "attack": 240,
+   "defense": 200,
+   "agility": 65,
+   "exp": 2200,
+   "gold": 0,
+   "tameRate": "NA",
+   "bestiaryNumber": "Unnumbered boss monster",
+   "spells": "Magic Barrier; Kaswoosh",
+   "skills": "Thin Air; Trample",
+   "locations": "Shrine of Legend",
+   "items": "Seed of resilience 1/4096",
+   "evasion": "0/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "fire-breath-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "60%",
+   "cool-breath-resist": "60%",
+   "woosh-resist": "0%",
+   "strike-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "100%",
+   "burning-breath-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "100%",
+   "sap-resist": "60%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "army-resist": "100%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Stormsgate citadel",
+   "family": "Material",
+   "rank": "A",
+   "size": "L",
+   "weapons": "Staves",
+   "traits": "Double Trouble, Last Word, Grand Slammer, Perilous Parrier",
+   "resistances": "Immune to Woosh and Whack",
+   "skill": "Stormsgate Citadel",
+   "location": "-",
+   "breeding chart": "-"
+  }
+ ],
+ "kanji": "ヘルクラウド",
+ "romanji": "Herukuraudo",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e9/StormsgateCitadel.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "name": "Robbin' huddle (Dragon Quest III)",
+ "source": "https://dragon-quest.org/w/index.php?title=Robbin%27_huddle_%28Dragon_Quest_III%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest III: The Seeds of Salvation",
+   "template": "DQ3Enemy",
+   "name": "RobbinHuddle",
+   "bestiaryNumber": "#145",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d7/Kandarhenchman_DQIII_NES.gif",
+    "https://dragon-quest.org/w/images/3/36/Robbioodlumsnes.png",
+    "https://dragon-quest.org/w/images/4/4d/Robbinoodlum_III_gbc.png",
+    "https://dragon-quest.org/w/images/1/1c/Robbinoodlum_erdrick_trilogy.png"
+   ],
+   "lvl": 63,
+   "hp": 120,
+   "mp": 20,
+   "exp": 100,
+   "gold": 0,
+   "attack": 65,
+   "defense": 60,
+   "agility": 37,
+   "spells": "Kasap; Midheal",
+   "skills": "None",
+   "item": "None",
+   "locations": "Kidnapper's Cave",
+   "evasion": "1/16",
+   "fire-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "70%",
+   "dazzle-resist": "70%",
+   "snooze-resist": "70%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "70%",
+   "fuddle-resist": "100%",
+   "sap-resist": "25%",
+   "deceleratle-resist": "70%"
+  }
+ ],
+ "kanji": "カンダタ子分 (DQIII)",
+ "romanji": "Kandar henchman",
+ "old": "Kandar henchman Goon (GBC)",
+ "first_game": "DQ3",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9c/DQIII_Robbin_Huddle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest III"
+ ],
+ "categories": []
+}

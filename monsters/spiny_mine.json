@@ -1,0 +1,66 @@
+{
+ "name": "Spiny mine",
+ "source": "https://dragon-quest.org/w/index.php?title=Spiny_mine",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Spiny mine",
+   "kanji": "リビングハンマー",
+   "romanji": "Ribinguhanmā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/95/Pummeler.gif"
+   ],
+   "hp": 55,
+   "mp": 0,
+   "exp": "25 (PS1); 38 (3DS)",
+   "gold": "16 (PS1); 24 (3DS)",
+   "attack": 60,
+   "defense": 65,
+   "agility": 45,
+   "tameRate": "1/32",
+   "bestiaryNumber": 39,
+   "spells": "None",
+   "skills": "Self-destruct (11～16 damage)",
+   "locations": "Dungeon of Descent; Likeness of the Great Evil",
+   "items": "Bone stake 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "480%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "リビングハンマー",
+ "romanji": "Living hammer",
+ "old": "Pummeler",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/DQVII_Pummeler.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

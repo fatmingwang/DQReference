@@ -1,0 +1,90 @@
+{
+ "name": "Malevolamp",
+ "source": "https://dragon-quest.org/w/index.php?title=Malevolamp",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Malevolamp",
+   "kanji": "エビルポット",
+   "romanji": "Ebirupotto",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/53/Malevolamp_SNES.png",
+    "https://dragon-quest.org/w/images/e/e4/Malevolamp_DQVI_DS.png"
+   ],
+   "hp": 44,
+   "mp": 0,
+   "exp": 88,
+   "gold": 33,
+   "attack": 51,
+   "defense": 98,
+   "agility": 47,
+   "tameRate": "N/A",
+   "bestiaryNumber": "#045",
+   "spells": "None",
+   "skills": "Summon Hell niño.; Wastes turn being confused.; Flee",
+   "locations": "Cave East of Clearvale; Ghent region; Murdaw's Keep; Isle of Murdaw",
+   "items": "Seed of resilience 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "100%",
+   "poison-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Malevolamp",
+   "family": "Material",
+   "rank": "C",
+   "size": "S",
+   "weapons": "Swords, Claws, Staves",
+   "traits": "Hit Squad, Rabble Rouser",
+   "resistances": "Immune to Zap and Sap",
+   "skill": "Woosh & Zap",
+   "location": "-",
+   "breeding chart": "King kelp x Aquestrian gladiator; Dancing flame x Merman"
+  }
+ ],
+ "kanji": "エビルポット",
+ "romanji": "Ebirupotto",
+ "old": "Evilamp",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ee/DQVI_DS_Malevolamp.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars",
+  "Torneko's Great Adventure 3: Mysterious Dungeon",
+  "Torneko: The Last Hope"
+ ],
+ "categories": [
+  "Arabian mythology"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "name": "Cherry slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Cherry_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Cherry slime",
+   "kanji": "チェリースライム",
+   "romanji": "Cherī suraimu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/32/DQT_Cherry_slime_icon.png"
+   ],
+   "family": "Slime",
+   "role": "Support",
+   "lvl": 115,
+   "hp": 945,
+   "mp": 216,
+   "move": 2,
+   "attack": 195,
+   "defense": 248,
+   "agility": 340,
+   "wisdom": 187,
+   "weight": 20,
+   "bskill1": "Burning Breath",
+   "bskill2": "Remidheal*",
+   "bskill3": "N/a",
+   "askill1": "Reckless Rush / Stats Up",
+   "askill2": "Crack Res +25 / Stats Up",
+   "askill3": "Remidheal Recovery +5% / Stats Up",
+   "askill4": "Bang Res +25 / Stats Up",
+   "askill5": "Remidheal Recovery +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "Max HP +10",
+   "bperk2": "Remidheal Recovery +2%",
+   "bperk3": "N/a",
+   "aperk1": "Reckless Rush: Greatly raises Move for 1 turn at battle start.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Normal",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Normal",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Half Res",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "チェリースライム",
+ "romanji": "Cherī suraimu",
+ "first_game": "DQM23D",
+ "art": [
+  "https://dragon-quest.org/w/images/5/56/DQM2_3DS_Cherry_slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Slimes"
+ ]
+}

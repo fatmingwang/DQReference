@@ -1,0 +1,63 @@
+{
+ "name": "Stenchurion",
+ "source": "https://dragon-quest.org/w/index.php?title=Stenchurion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Stenchurion",
+   "bestiaryNumber": 128,
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/27/Stenchurion_DQV_SNES.gif",
+    "https://dragon-quest.org/w/images/6/6d/Stenchurion_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/2/28/Stenchurion_DQVII_PSX.gif"
+   ],
+   "hp": 167,
+   "mp": 0,
+   "attack": 115,
+   "defense": 53,
+   "agility": 45,
+   "exp": 282,
+   "gold": 40,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Poison Attack",
+   "item": "Blood mail 1/32",
+   "locations": "Estuary Sanctuary; Diggery Pokery; Mantleplace",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "20%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "100%"
+  }
+ ],
+ "kanji": "ゾンビナイト",
+ "romanji": "Zombie knight",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ee/DQIV_Stenchurion.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

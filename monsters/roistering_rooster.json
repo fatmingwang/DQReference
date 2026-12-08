@@ -1,0 +1,58 @@
+{
+ "name": "Roistering rooster",
+ "source": "https://dragon-quest.org/w/index.php?title=Roistering_rooster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Roistering rooster",
+   "kanji": "レッドシャモ",
+   "romanji": "Reddo shyamo",
+   "hp": 1260,
+   "mp": 350,
+   "attack": 540,
+   "defense": 500,
+   "wisdom": 650,
+   "agility": 640,
+   "bestiary": "#188",
+   "rank": "C",
+   "in-game-description": "These fighting fowl ate too many chilis, turning their bodies bright burning red. Their succulent meat is naturally spicy, making them much sought after by daring diners",
+   "talents": "Vaudevillan (lv. 1)",
+   "traits": "Rando-Oomph (lv. 1); Rando-Accel (lv. 20); Sleepy Touch (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Ultra Crafty Frizzer (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "Circle of Indulgence - Middle Echelon ()",
+   "items": "Medicinal herb (Common); Seed of strength (Rare)",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "25%",
+   "wind-resist": "50%",
+   "earth-resist": "50%",
+   "explosion-resist": "-25%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "50%",
+   "dark-resist": "0%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "50%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "-25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "レッドシャモ",
+ "romanji": "Reddo shyamo",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/1/14/Roistering_rooster_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

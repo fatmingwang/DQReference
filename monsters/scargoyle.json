@@ -1,0 +1,68 @@
+{
+ "name": "Scargoyle",
+ "source": "https://dragon-quest.org/w/index.php?title=Scargoyle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Scargoyle",
+   "kanji": "スモールデッド",
+   "romanji": "Sumōru deddo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1b/Devilite_DQVII_PSX.gif"
+   ],
+   "hp": 122,
+   "mp": 9,
+   "exp": "70 (PS1); 105 (3DS)",
+   "gold": "48 (PS1); 72 (3DS)",
+   "attack": 90,
+   "defense": 75,
+   "agility": 71,
+   "tameRate": "1/32",
+   "bestiaryNumber": "#105",
+   "spells": "Fizzle; Bang",
+   "locations": "Vogograd; Mount Gora",
+   "items": "Turban 1/128",
+   "evasion": "1/64",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "50%",
+   "crack-resist": "50%",
+   "woosh-resist": "50%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "80%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "50%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "90%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "スモールデッド",
+ "romanji": "Sumōru deddo",
+ "old": "Devilite",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e6/DQVII_Scargoyle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

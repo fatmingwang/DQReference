@@ -1,0 +1,67 @@
+{
+ "name": "Beavern",
+ "source": "https://dragon-quest.org/w/index.php?title=Beavern",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Beavern",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/84/Beavern_DQM2_GBC.png"
+   ],
+   "level": 40,
+   "hp": "6/10",
+   "mp": "4/10",
+   "attack": "4/10",
+   "defense": "6/10",
+   "wisdom": "4/10",
+   "agility": "6/10",
+   "family": "Beast",
+   "in-game-description": "Attacks prey in a biting swarm.",
+   "abilities": "ChargeUp, Geyser, IceBolt",
+   "habitat": "Mirage Lake",
+   "breeding": "Beast family x Water family",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Weak",
+   "rock-resist": "Strong",
+   "zap-resist": "None",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "None",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "None",
+   "snooze-resist": "None",
+   "dazzle-resist": "None",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "None",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "ビーバーン",
+ "romanji": "Beavern",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/44/Beavern.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

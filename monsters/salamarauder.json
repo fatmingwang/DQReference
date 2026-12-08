@@ -1,0 +1,80 @@
+{
+ "name": "Salamarauder",
+ "source": "https://dragon-quest.org/w/index.php?title=Salamarauder",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Salamarauder",
+   "kanji": "かいぞくウーパー",
+   "romanji": "Kaizoku ūpā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0e/DQT_Salamarauder.png"
+   ],
+   "family": "Nature",
+   "role": "Defence",
+   "lvl": 130,
+   "hp": 1093,
+   "mp": 338,
+   "move": 2,
+   "attack": 438,
+   "defense": 515,
+   "agility": 356,
+   "wisdom": 130,
+   "weight": 35,
+   "bskill1": "Wooper Tackle",
+   "bskill2": "Wooper Guard*",
+   "bskill3": "Cyclone Spinning Wheel*",
+   "askill1": "Gale Slash Stance / Stats Up",
+   "askill2": "Crack Res +25 / Stats Up",
+   "askill3": "Cyclone Spinning Wheel Potency +5% / Stats Up; Rare Gale Slash Follow-Up: Rarely attacks with Gale Slash if enemy is within 1 to 3-space range when ally or user attacks.",
+   "askill4": "Bang Res +25 / Stats Up",
+   "askill5": "Cyclone Spinning Wheel Potency +5% / Stats Up; Soul of a Pirate: Greatly raises DEF/AGL/Move for 1 turn at battle start.",
+   "lperk1": "Raises DEF of nature allies, including itself, by 15% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "DEF +15",
+   "bperk3": "Cyclone Spinning Wheel Potency +2%",
+   "aperk1": "Gale Slash Stance: Attacks with Gale Slash when attacked by enemy within 1 to 3-space range.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Normal",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Half Res",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "かいぞくウーパー",
+ "romanji": "Kaizoku ūpā",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/94/DQIX_Salamarauder.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Amphibians",
+  "Aquatics",
+  "Dragon Quest Tact monsters",
+  "Salamanders"
+ ]
+}

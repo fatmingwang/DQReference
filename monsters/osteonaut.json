@@ -1,0 +1,63 @@
+{
+ "name": "Osteonaut",
+ "source": "https://dragon-quest.org/w/index.php?title=Osteonaut",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Osteonaut",
+   "kanji": "ビーストボーンズ",
+   "romanji": "Bisuto bonzu",
+   "bestiaryNumber": "#252",
+   "family": "Undead",
+   "description": "An underling of Mariellas met in her mysterious seabed base. Apparently, the swords it used were salvaged from the bodies of sunken sailors",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c1/Osteonaut_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 465,
+   "mp": 33,
+   "exp": 3200,
+   "gold": 560,
+   "attack": 208,
+   "defense": 287,
+   "agility": 70,
+   "spells": "N/A",
+   "skills": "Helm Splitter; Mercurial Thrust",
+   "item": "N/A",
+   "steal": "Magic water (1/8)",
+   "locations": "Den of Inequity",
+   "evasion": "N/A",
+   "fire-resist": "75%",
+   "fire2-resist": "75%",
+   "explosion-resist": "75%",
+   "ice-resist": "75%",
+   "wind-resist": "75%",
+   "strike-resist": "0%",
+   "dark-resist": "25%",
+   "lightning-resist": "0%",
+   "drain-magic-resist": "100%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ビーストボーンズ",
+ "romanji": "Bisuto bonzu",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses"
+ ]
+}

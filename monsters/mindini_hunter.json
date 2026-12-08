@@ -1,0 +1,73 @@
+{
+ "name": "Mindini hunter",
+ "source": "https://dragon-quest.org/w/index.php?title=Mindini_hunter",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Mindini hunter",
+   "kanji": "モナンハンター",
+   "romanji": "Monanhantā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e8/DQT_Mindini_Hunter.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1243,
+   "mp": 328,
+   "move": "2-3",
+   "attack": 587,
+   "defense": 351,
+   "agility": 523,
+   "wisdom": 137,
+   "weight": 35,
+   "bskill1": "Armour Hammer",
+   "bskill2": "Character Builder (only one can be selected):; Flame Attack; Mirage Voice; Mind Snipe",
+   "bskill3": "Character Builder (only one can be selected):; Scrap Sword; Twin Tornado Shot; Shocking Arrow",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Bang Res +25 / Stats Up",
+   "askill3": "Physical Potency/Recovery +5% / Stats Up; Max HP +30",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Physical Potency/Recovery +5% / Stats Up; Auto HP/MP Regen (S): Heals 5% of max HP and restores 4% of max MP at action start.",
+   "lperk1": "Raises ATK of inorganic allies, including herself, by 10% in a 5x5 square around her.",
+   "bperk1": "Max HP +20",
+   "bperk2": "ATK +10",
+   "bperk3": "Physical Potency/Recovery +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Half Res",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Immune",
+   "blind-resist": "Half Res",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "モナンハンター",
+ "romanji": "Monanhantā",
+ "first_game": "DQTact",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e8/DQT_Mindini_Hunter.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest Tact bosses",
+  "Dragon Quest Tact monsters"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "name": "Orobas",
+ "source": "https://dragon-quest.org/w/index.php?title=Orobas",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Orobas",
+   "bestiaryNumber": 149,
+   "hp": 171,
+   "mp": 16,
+   "attack": 163,
+   "defense": 155,
+   "agility": 85,
+   "exp": 410,
+   "gold": 98,
+   "tameRate": "N/A",
+   "spells": "Frizzle",
+   "skills": "Uses yggdrasil leaf",
+   "item": "Yggdrasil leaf 1/32",
+   "locations": "Mantleplace area; Mantleplace; Crocodilopolis",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "67%",
+   "drain-resist": "67%",
+   "sap-resist": "20%",
+   "poison-resist": "20%",
+   "stun-resist": "20%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b6/Orobas_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/0/0a/Orobas.png"
+   ]
+  }
+ ],
+ "kanji": "バルバロッサ",
+ "romanji": "Barbarossa",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6d/DQV_Orobas.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Goetic demons"
+ ]
+}

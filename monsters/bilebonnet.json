@@ -1,0 +1,74 @@
+{
+ "name": "Bilebonnet",
+ "source": "https://dragon-quest.org/w/index.php?title=Bilebonnet",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Bilebonnet",
+   "kanji": "イエロバングル",
+   "romanji": "Ierobanguru",
+   "bestiaryNumber": "#425",
+   "family": "Demon",
+   "description": "Monsters said to have tricked humankind into thinking them holy beings. In truth, they were just helping the friends who masterminded this devious deed.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d7/Bilebonnet_XI_sprite.png"
+   ],
+   "hp": 328,
+   "mp": 20,
+   "attack": 242,
+   "defense": 223,
+   "agility": 189,
+   "exp": 1156,
+   "gold": 321,
+   "spells": "None",
+   "skills": "Becomes Pepped up; Paralysis Attack; Attack Attacker; Just Claws (Pep power, with Snotbonce)",
+   "items": "Twisted talons 1/16; Equable emerald 1/64",
+   "locations": "The Emerald Coast (third act); The Kingsbarrow (third act)",
+   "evasion": "N/a",
+   "fire-resist": "50%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "0%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "50%",
+   "poison-resist": "25%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "0%",
+   "charm-resist": "100%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "イエロバングル",
+ "romanji": "Ierobanguru",
+ "old": "None",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7f/DQXI_Bilebonnet.png"
+ ],
+ "appears_in": [
+  "Dragon Quest X",
+  "Dragon Quest XI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

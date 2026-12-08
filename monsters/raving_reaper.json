@@ -1,0 +1,41 @@
+{
+ "name": "Raving reaper",
+ "source": "https://dragon-quest.org/w/index.php?title=Raving_reaper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 134,
+   "name": "Raving reaper",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c0/Ravingreaper_DQIX_DS.png"
+   ],
+   "hp": 134,
+   "mp": 22,
+   "attack": 135,
+   "defense": 134,
+   "agility": 119,
+   "experience": 1050,
+   "gold": 138,
+   "drop": "Thief's turban (common, 1/64); Assassin's dagger (rare, 1/128)",
+   "skills": "Aim for vitals",
+   "family": "Material",
+   "description": "Scary scythe swingers who like to aim for the vitals, and are sometimes so drunk on the darkness that they go haywire.; ; Some have no sympathy for the seamstresses who stitch them together only to get scythed. After all, you reap what you sew!",
+   "location": "The Old School; Grotto"
+  }
+ ],
+ "kanji": "アサシンドール",
+ "romanji": "Assassin Doll",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4f/Raving_Reaper.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

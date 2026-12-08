@@ -1,0 +1,46 @@
+{
+ "name": "Wonder wyrtle",
+ "source": "https://dragon-quest.org/w/index.php?title=Wonder_wyrtle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Wonder wyrtle",
+   "console": "DS",
+   "hp": 1040,
+   "mp": 0,
+   "attack": 606,
+   "defense": 720,
+   "agility": 52,
+   "experience": 6900,
+   "gold": 98,
+   "droppedItem": "Tortoiseshell (common, 1/8); Dragon shield (rare, 1/64)",
+   "skills": "Apocalyptic Lightning(162~197); Scorch",
+   "family": "Dragon",
+   "bestiaryNumber": 217,
+   "description": "These reptilian regents can bring down bolts of lightning and exhale gouts of flame, but aren't wild about water or darkness.; ; Supposedly, when wyrtles' souls depart their bodies, they are absorbed by wonder wyrtles, and earn eternal life.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ガメゴンレジェンド",
+ "romanji": "Gamegon Legend",
+ "old": "None",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7e/Wonder_wyrtle_IX_colours.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragons",
+  "Rarefied monsters",
+  "Turtles"
+ ]
+}

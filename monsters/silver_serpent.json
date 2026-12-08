@@ -1,0 +1,61 @@
+{
+ "name": "Silver serpent",
+ "source": "https://dragon-quest.org/w/index.php?title=Silver_serpent",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Silver serpent",
+   "kanji": "シルバーナーガ",
+   "romanji": "Shiruba naga",
+   "hp": 1340,
+   "mp": 330,
+   "attack": 650,
+   "defense": 310,
+   "wisdom": 440,
+   "agility": 580,
+   "bestiary": "#123",
+   "rank": "A",
+   "in-game-description": "This serpentine dragon of legend is capable of controlling the weather, inflicting droughts on the regions of those who earn its ire. Locked in eternal battle with its arch-enemy, the phoenix.",
+   "talents": "Walking Disaster (lv. 1)",
+   "traits": "Insensitive Skin (lv. 1); Zapmeister (lv. 20); Bangmeister (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Ultra Crafty Banger (lv. 1); Heaven-Sent (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "25%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "50%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "シルバーナーガ",
+ "romanji": "Shiruba naga",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3f/Silver_serpent_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": [
+  "Snakes"
+ ]
+}

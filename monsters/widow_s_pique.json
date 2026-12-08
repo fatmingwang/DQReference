@@ -1,0 +1,36 @@
+{
+ "name": "Widow's pique",
+ "source": "https://dragon-quest.org/w/index.php?title=Widow%27s_pique",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Widow's pique",
+   "console": "DS",
+   "hp": 955,
+   "mp": 0,
+   "attack": 598,
+   "defense": 625,
+   "agility": 302,
+   "experience": 6800,
+   "gold": 189,
+   "droppedItem": "Tangleweb (common, 1/8); Rogue's robes (rare, 1/128)",
+   "family": "Bug",
+   "bestiaryNumber": 218,
+   "description": "They wrap their victims in sticky silk, then smack them with a stinker of an attack. Firmly insulated against fire attacks.; ; The reincarnated souls of spurned lovers, they spend their days as poisonous spiders weaving webs of eternal woe.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "デスタランチュラ",
+ "romanji": "Death Tarantula",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/56/DQIX_Widow%27s_Pique.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": []
+}

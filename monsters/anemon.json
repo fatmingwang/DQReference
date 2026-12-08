@@ -1,0 +1,69 @@
+{
+ "name": "Anemon",
+ "source": "https://dragon-quest.org/w/index.php?title=Anemon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Anemon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9f/Anemon_DQM2_GBC.png"
+   ],
+   "level": 40,
+   "hp": "5/10",
+   "mp": "5/10",
+   "attack": "6/10",
+   "defense": "4/10",
+   "wisdom": "4/10",
+   "agility": "3/10",
+   "family": "Water",
+   "in-game-description": "Snares foes with its tentacles.",
+   "abilities": "Firebal, Paralyze, PoisonGas",
+   "habitat": "Canal",
+   "breeding": "Water family x Plant family",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Weak",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Weak",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "Weak",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "None",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "None",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "None",
+   "stun-resist": "None",
+   "ban-dance-resist": "Weak",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "エビルソピタル",
+ "romanji": "Ebirusopitaru",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f5/DQM2_Anemon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

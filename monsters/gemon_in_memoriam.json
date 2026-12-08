@@ -1,0 +1,39 @@
+{
+ "name": "Gemon in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Gemon_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Gemon in Memoriam",
+   "kanji": "追憶の妖魔ゲモン",
+   "romanji": "Tsuioku no yōma gemon",
+   "hp": 7960,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 698,
+   "defense": 152,
+   "agility": 199,
+   "bestiaryNumber": 319,
+   "family": "Special (Bird)",
+   "spells": "Bounce",
+   "skills": "Acts twice per turn; Desperate attack; Grabs hold of a party member (125% damage); Venom Mist; Calls for backup (Darkbird in Memoriam and Dark Turkey in Memoriam)",
+   "locations": "Memories Lane",
+   "items": "Seed of agility"
+  }
+ ],
+ "kanji": "追憶の妖魔ゲモン",
+ "romanji": "Tsuioku no yōma gemon",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Birds",
+  "Dragon Quest VIII bosses"
+ ]
+}

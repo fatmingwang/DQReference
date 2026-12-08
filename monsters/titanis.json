@@ -1,0 +1,67 @@
+{
+ "name": "Titanis",
+ "source": "https://dragon-quest.org/w/index.php?title=Titanis",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Titanis",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/45/Titanis.png"
+   ],
+   "level": 75,
+   "hp": "8/10",
+   "mp": "7/10",
+   "attack": "8/10",
+   "defense": "6/10",
+   "wisdom": "4/10",
+   "agility": "7/10",
+   "family": "Devil",
+   "abilities": "Bang, Berserker, UltraDown",
+   "breeding": "Durran x DarkHorn",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Strong",
+   "rock-resist": "None",
+   "zap-resist": "Strong",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Weak",
+   "magic-burst-resist": "Weak",
+   "drain-resist": "Weak",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Weak",
+   "dazzle-resist": "Weak",
+   "sap-resist": "Weak",
+   "decelerate-resist": "Weak",
+   "fizzle-resist": "Weak",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "None",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "タイタニス",
+ "romanji": "Taitanisu",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/65/DQM2_Titanis.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

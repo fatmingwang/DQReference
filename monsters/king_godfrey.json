@@ -1,0 +1,48 @@
+{
+ "name": "King Godfrey",
+ "source": "https://dragon-quest.org/w/index.php?title=King_Godfrey",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiary": 273,
+   "name": "King Godfrey",
+   "hp": 4575,
+   "mp": 255,
+   "atk": 295,
+   "def": 300,
+   "agility": 159,
+   "exp": 42000,
+   "gold": 4750,
+   "drop": "Ruby of protection (100%)",
+   "skills": "Scepter Ball, Disruptive Wave, Thin Air Attack",
+   "spells": "Kasap, Kafrizzle",
+   "description": "Spirit of Godfrey of the House of Gitt, who dozed in the depths of the Quarantomb, north-west of Coffinwell.; ; Planned to hand over the castle and kingship of Coffinwell when his son Godwyn came of age, but was killed before he could.",
+   "locations": "Gittingham Palace",
+   "wind": 125,
+   "dark": 50,
+   "light": 125,
+   "drnmp": 100,
+   "mrdown": 25,
+   "attract": 5
+  }
+ ],
+ "kanji": "名をうばわれし王",
+ "romanji": "na wo ubawareshi ō",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1f/DQIX_King_Godfrey.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses",
+  "Dragon Quest IX characters"
+ ]
+}

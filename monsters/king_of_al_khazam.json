@@ -1,0 +1,31 @@
+{
+ "name": "King of Al-Khazam",
+ "source": "https://dragon-quest.org/w/index.php?title=King_of_Al-Khazam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "King of Al-Khazam",
+   "listNumber": 167,
+   "fieldNotes": "The cloud-bound commander of the Al-Khazami army, who leads a legion of fellow lamp-dwellers. Had a rightly-deserved reputation as a firm but fair ruler until the Sword of Discord discombobulated him.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/25/King_of_Al-Khazam_DQH2.png"
+   ],
+   "exp": 14500,
+   "gold": "100g",
+   "markedVersion": "No",
+   "locations": "Story"
+  }
+ ],
+ "old": "n/a",
+ "first_game": "DQH2",
+ "appears_in": [
+  "Dragon Quest Heroes II"
+ ],
+ "categories": [
+  "Dragon Quest Heroes II bosses",
+  "Dragon Quest Heroes II: Twin Kings and the Prophecy's End characters",
+  "Royalty"
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "name": "Flamin' drayman",
+ "source": "https://dragon-quest.org/w/index.php?title=Flamin%27_drayman",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Flamin' drayman",
+   "console": "DS",
+   "hp": 480,
+   "mp": 80,
+   "attack": 416,
+   "defense": 452,
+   "agility": 229,
+   "experience": 4700,
+   "gold": 145,
+   "droppedItem": "Rockbomb shard (common, 1/32); Hephaestus' flame (rare, 1/64)",
+   "skills": "Normal attack; Runs over the party; Shove",
+   "spells": "Kafrizz",
+   "family": "Humanoid",
+   "bestiaryNumber": 238,
+   "description": "These fire-powered four-wheeled fighting machines will knock foes for six or fry them with Kafrizz.; The drivers are fond of their flame-retardant unitards, and are forever fighting the flab, as it spoils the flattering fit.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "じごくぐるま",
+ "romanji": "jigoku guruma",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/cf/DQIX_Flamin_Drayman.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "name": "Merking (Dragon Quest VI)",
+ "source": "https://dragon-quest.org/w/index.php?title=Merking_%28Dragon_Quest_VI%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Merking",
+   "kanji": "キングマーマン",
+   "romanji": "Kingumāman",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4e/Kingmerman.gif",
+    "https://dragon-quest.org/w/images/5/56/Merking_VI_DS.png"
+   ],
+   "hp": 264,
+   "mp": 50,
+   "exp": 360,
+   "gold": 300,
+   "attack": 160,
+   "defense": 133,
+   "agility": 92,
+   "tameRate": "NA",
+   "bestiaryNumber": "#197",
+   "spells": "Crackle; Fizzle",
+   "skills": "Flail weapon wildly (125% damage); Venom Mist",
+   "locations": "Undersea; Fungeon 6",
+   "items": "Cobra claw 1/4096",
+   "evasion": "0/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "25%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "15%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "50%",
+   "sap-resist": "50%",
+   "poison-resist": "50%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "80%",
+   "army-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "キングマーマン",
+ "romanji": "Kingumāman",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/09/DQMJ_Gracos.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

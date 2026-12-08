@@ -1,0 +1,71 @@
+{
+ "name": "Fortune filcher",
+ "source": "https://dragon-quest.org/w/index.php?title=Fortune_filcher",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Fortune filcher",
+   "kanji": "ミリオンゼニー",
+   "romanji": "Mirionzenī",
+   "bestiaryNumber": "#654",
+   "family": "Material",
+   "description": "Spits out great torrents of tokens, but these are just a trick to attract the unwary, who it swallows whole when they come close.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/51/Fortune_filcher_sprite.png"
+   ],
+   "hp": 3880,
+   "mp": 0,
+   "attack": 472,
+   "defense": 780,
+   "agility": 178,
+   "exp": 7777,
+   "gold": 7777,
+   "spells": "None",
+   "skills": "Acts twice per turn; Becomes pepped up; Gold breath attack; Spins its slot wheels for random effects",
+   "items": "Orichalcum (100%); Pep pop 1/8",
+   "locations": "Citadel of Spite",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "50%",
+   "dark-resist": "-150%",
+   "zap-resist": "-125%",
+   "drain-resist": "100%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "100%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ミリオンゼニー",
+ "romanji": "Mirionzenī (million zeni)",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/7/72/Fortune_filcher_polygon_model.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

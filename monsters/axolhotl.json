@@ -1,0 +1,79 @@
+{
+ "name": "Axolhotl",
+ "source": "https://dragon-quest.org/w/index.php?title=Axolhotl",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Axolhotl",
+   "kanji": "ウパパロン",
+   "romanji": "Upaparon",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/cd/DQT_Axolhotl_icon.jpg"
+   ],
+   "family": "Nature",
+   "role": "Attack",
+   "lvl": 130,
+   "hp": 1117,
+   "mp": 310,
+   "move": 2,
+   "attack": 490,
+   "defense": 386,
+   "agility": 381,
+   "wisdom": 133,
+   "weight": 35,
+   "bskill1": "Tackle",
+   "bskill2": "Frizzforce*",
+   "bskill3": "Hellish Sweep*",
+   "askill1": "Steadfast Attack / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Hellish Sweep Potency +5% / Stats Up; Rare HP Regen: Rarely heals HP at action start.",
+   "askill4": "Woosh Res +25 / Stats Up",
+   "askill5": "Hellish Sweep Potency +5% / Stats Up; Max HP +30: Raises max HP by 30.",
+   "lperk1": "Lowers enemy ATK by 5% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "ATK +10",
+   "bperk3": "Hellish Sweep Potency +2%",
+   "aperk1": "Steadfast Attack: Enables Cover for 1 turns when making a physical attack.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Half Res",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Immune",
+   "blind-resist": "Super Weak",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Half Res",
+   "confusion-resist": "Normal",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "ウパパロン",
+ "romanji": "Upaparon",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b7/DQIX_Axolhotl.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": [
+  "Amphibians",
+  "Aquatics",
+  "Dragon Quest Tact monsters",
+  "Salamanders"
+ ]
+}

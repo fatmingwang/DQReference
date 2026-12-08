@@ -1,0 +1,59 @@
+{
+ "name": "Vegandragora",
+ "source": "https://dragon-quest.org/w/index.php?title=Vegandragora",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Vegandragora",
+   "kanji": "はなまきドラゴ",
+   "romanji": "Hana maki Dorago",
+   "hp": 1360,
+   "mp": 570,
+   "attack": 630,
+   "defense": 350,
+   "wisdom": 380,
+   "agility": 450,
+   "bestiary": "#069",
+   "rank": "G",
+   "in-game-description": "Dragons which live in harmony with herbs and flowers. They love nothing more than basking in the sun and will get together to lap up the sun's rays on summer days",
+   "talents": "Sizz Afficionado (lv. 1); MP Booster I (lv. 20); Sleep Suppressor(lv. 40)",
+   "traits": "Close Scraper (lv. 1); Metal Beater (lv. 20); Ultra Crafty Frizzer (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Insta-Accel (lv. 1); Ultra Crafty Zapper (lv. 60)",
+   "habitat": "Champion's Cascade (); Gradely Grasslands ()",
+   "items": "Medical herb (Common); Seed of wisdom (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "はなまきドラゴ",
+ "romanji": "Hana maki Dorago",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7c/DQM3_Vegandragora_Art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

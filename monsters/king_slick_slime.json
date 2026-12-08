@@ -1,0 +1,59 @@
+{
+ "name": "King slick slime",
+ "source": "https://dragon-quest.org/w/index.php?title=King_slick_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "King slick slime",
+   "kanji": "タールキング",
+   "romanji": "Tāru kingu",
+   "hp": 1430,
+   "mp": 370,
+   "attack": 470,
+   "defense": 460,
+   "wisdom": 610,
+   "agility": 400,
+   "bestiary": "#055",
+   "rank": "B",
+   "in-game-description": "Sovereigns of the sticky, crude oil-composed slick slimes. Terrifyingly, one teensy touch of its surface is all it takes to be slurped up, never to be seen again",
+   "talents": "Pyrotechnician",
+   "traits": "Rando-Ping; Frizzmeister; Zammeister",
+   "ltraits": "Tactical Genius; Late Bloomer; Decontaminate",
+   "habitat": "Circle of Indulgence, upper echelon",
+   "items": "Strong medicine; Glow-in-the-dark belt",
+   "synthesis": "Any rank B slime X any rank B demon",
+   "fire-resist": "25%",
+   "water-resist": "50%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "タールキング",
+ "romanji": "Tāru kingu",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/b/bc/King_slick_slime_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

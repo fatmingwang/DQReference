@@ -1,0 +1,89 @@
+{
+ "name": "Side winder",
+ "source": "https://dragon-quest.org/w/index.php?title=Side_winder",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/05/Imp.gif"
+   ],
+   "name": "MakiMaki",
+   "console": "PSX",
+   "hp": 230,
+   "experience": "904 (with The Time Being)",
+   "gold": "362 (with The Time Being)",
+   "droppedItem": "Sands of time",
+   "skills": "Use Sands of time",
+   "family": "Demon",
+   "locations": "El Ciclo"
+  },
+  {
+   "game": "Dragon Quest VII Reimagined",
+   "template": "DQ7REnemy",
+   "name": "Side winder",
+   "kanji": "マキマキ",
+   "romanji": "Makimaki",
+   "bestiary": "No. 185",
+   "family": "Demon",
+   "exp": 732,
+   "gold": 135,
+   "hp": "900/1,200/1,445",
+   "mp": 64,
+   "attack": 185,
+   "defense": 115,
+   "agility": "225/250/280",
+   "evasion": "N/A",
+   "in-game-description": "The Time Being's favourite familiar. It can't turn time forwards or backwards by itself, but would love to learn, when the time is right",
+   "spells": "Crackle; Fuddle",
+   "skills": "N/A",
+   "habitat": "Malign Shrine (past)",
+   "drop": "None",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "-120%",
+   "earth-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "-120%",
+   "dark-resist": "0%",
+   "blunt-resist": "0%",
+   "sap-resist": "0%",
+   "deceleratle-resist": "0%",
+   "divine-resist": "0%",
+   "elemental-resist": "0%",
+   "status-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "poof-resist": "100%",
+   "instant-death-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "paralysis-resist": "100%",
+   "poison-resist": "0%",
+   "bedazzlement-resist": "100%",
+   "antimagic-resist": "0%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "laugh-resist": "100%",
+   "beguile-resist": "100%",
+   "charm-resist": "100%"
+  }
+ ],
+ "kanji": "マキマキ",
+ "romanji": "Makimaki",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/af/MakiMaki.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Dragon Quest VII Reimagined",
+  "Dragon Quest XI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest VII Reimagined bosses",
+  "Dragon Quest VII bosses"
+ ]
+}

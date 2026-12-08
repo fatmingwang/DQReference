@@ -1,0 +1,70 @@
+{
+ "name": "Lord Dragon",
+ "source": "https://dragon-quest.org/w/index.php?title=Lord_Dragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Lord Dragon",
+   "kanji": "Ri ~yuuoumodoki",
+   "romanji": "りゅうおうもどき",
+   "bestiaryNumber": 716,
+   "family": "Q family",
+   "description": "A knock-off Dragonlord from another dimension inspired by the defeated demon's dream of world domination. Do be careful though - its fiery breath is just as blazing hot as its role model.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5f/Lord_Dragon_sprite.png"
+   ],
+   "hp": 5500,
+   "mp": 673,
+   "attack": 480,
+   "defense": 400,
+   "agility": 180,
+   "exp": 12000,
+   "gold": 6000,
+   "spells": "Kasizz",
+   "skills": "Gets pepped up; Desperate attack; Scorch; Deep Breath (strengths the next breath attack); War Cry; Spews pitch black flames (Dark Breath); Tail Swing",
+   "items": "Rainbow Drop",
+   "locations": "Hall of Remembrance",
+   "evasion": "0/64",
+   "fire-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "25%",
+   "rock-resist": "25%",
+   "light-resist": "25%",
+   "dark-resist": "100%",
+   "zap-resist": "75%",
+   "drain-resist": "100%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "100%",
+   "sap-resist": "100%",
+   "blunt-resist": "100%",
+   "deceleratle-resist": "100%",
+   "spooky-aura-anthamatize-resist": "100%",
+   "fizzle-resist": "100%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "99%",
+   "elemental-resist": "100%"
+  }
+ ],
+ "kanji": "りゅうおうもどき",
+ "romanji": "Ri ~yuuoumodoki",
+ "old": "None",
+ "first_game": "DQ11",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3b/DQXIS_Lord_Dragon.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters"
+ ]
+}

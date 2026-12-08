@@ -1,0 +1,62 @@
+{
+ "name": "Goregoyle (Dragon Quest HD-2D Remake)",
+ "source": "https://dragon-quest.org/w/index.php?title=Goregoyle_%28Dragon_Quest_HD-2D_Remake%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ1HD2DEnemy",
+   "name": "Goregoyle",
+   "kanji": "マーダーゴイル",
+   "romanji": "Mādāgoiru",
+   "bestiaryNumber": "#113",
+   "family": "Demon; Floating",
+   "description": "A faithful servant of the Dragonlord that flies freely through the skies. So simplistic in thought and deed that the inside of its head could be said to be as empty as the air it gleefully glides through",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/dc/Goregoyle_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 2408,
+   "mp": 360,
+   "exp": 17370,
+   "gold": 5630,
+   "attack": 266,
+   "defense": 299,
+   "agility": 194,
+   "spells": "Fizzle; Kaswoosh",
+   "skills": "Acts 1~2 times per turn; Double-Edged Slash; Hatchet Man",
+   "item": "Sword of Ruin (1/8)",
+   "locations": "Shrine of Rain",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "-150%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "lightning-resist": "-125%",
+   "whack-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "25%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "マーダーゴイル",
+ "romanji": "Mādāgoiru",
+ "old": "None",
+ "first_game": "DQ1HD",
+ "caption": "Art by Akira Toriyama.",
+ "art": [
+  "https://dragon-quest.org/w/images/6/62/Goregoyle_HD_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest I HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest I HD-2D Remake bosses",
+  "Dragon Quest I HD-2D Remake characters"
+ ]
+}

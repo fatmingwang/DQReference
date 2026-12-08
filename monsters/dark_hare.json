@@ -1,0 +1,62 @@
+{
+ "name": "Dark hare",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_hare",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Dark hare",
+   "kanji": "ブラバニクイーン",
+   "romanji": "Burabani Kuin",
+   "hp": 1300,
+   "mp": 330,
+   "attack": 710,
+   "defense": 360,
+   "wisdom": 450,
+   "agility": 570,
+   "bestiary": "#257",
+   "rank": "C",
+   "in-game-description": "Known as the Queen of the Forest, this bloodthirsty bunny is known for her capricious cruelty, running through any and all who earn her ire with her hair-raising horn",
+   "talents": "Hardliner (lv. 1)",
+   "traits": "Ace Evader (lv. 1); Ultra Crafty Magic Drainer (lv. 20); Ultra Crafty Whacker (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Ultra Crafty Dazzler (lv. 1); Ultra Crafty Zapper (lv. 60)",
+   "habitat": "Circle of Conquest - Upper Echelon (); Circle of Indulgence - Upper Echelon ()",
+   "items": "Rarified steak (Common); Rubber earrings (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "25%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ブラバニクイーン",
+ "romanji": "Burabani Kuin",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

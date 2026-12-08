@@ -1,0 +1,67 @@
+{
+ "name": "Battle beetle",
+ "source": "https://dragon-quest.org/w/index.php?title=Battle_beetle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Battle beetle",
+   "kanji": "アーマービートル",
+   "romanji": "Āmābītoru",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/20/HQDQ8-102.gif"
+   ],
+   "hp": 57,
+   "mp": 12,
+   "exp": 96,
+   "gold": 22,
+   "attack": 105,
+   "defense": 161,
+   "agility": 61,
+   "bestiaryNumber": "#102",
+   "description": "The armoured pink carapaces of these insect monsters are highly resistant to physical attacks and spells. Try using magic to lower their defense before attacking.",
+   "family": "Bug",
+   "spells": "Buff",
+   "skills": "Lowers his horned head and charges (damage and stun for one turn)",
+   "locations": "Baccarat Region; Unnamed Isle",
+   "items": "Templar's shield 1/64; Iron helmet 1/128",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "0%",
+   "woosh-resist": "50%",
+   "crack-resist": "50%",
+   "zap-resist": "0%",
+   "flame-resist": "50%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "50%",
+   "death-resist": "50%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "50%",
+   "dance-resist": "100%",
+   "sap-resist": "0%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "アーマービートル",
+ "romanji": "Āmābītoru",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/06/DQVIII_Battle_Beetle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest VIII",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": []
+}

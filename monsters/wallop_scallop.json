@@ -1,0 +1,61 @@
+{
+ "name": "Wallop scallop",
+ "source": "https://dragon-quest.org/w/index.php?title=Wallop_scallop",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Wallop scallop",
+   "bestiaryNumber": 188,
+   "hp": 75,
+   "mp": 30,
+   "attack": 87,
+   "defense": 110,
+   "agility": 67,
+   "exp": 120,
+   "gold": 43,
+   "tameRate": "N/A",
+   "spells": "Whack",
+   "skills": "None",
+   "item": "Seed of resilience 1/64",
+   "locations": "Ocean",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "67%",
+   "crack-resist": "100%",
+   "cool-breath-resist": "100%",
+   "woosh-resist": "100%",
+   "zap-resist": "20%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "20%",
+   "drain-resist": "20%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "20%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3a/Wallopscallop_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/8/80/Wallop_scallop.png"
+   ]
+  }
+ ],
+ "kanji": "キラーシェル",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

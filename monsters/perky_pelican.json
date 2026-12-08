@@ -1,0 +1,59 @@
+{
+ "name": "Perky pelican",
+ "source": "https://dragon-quest.org/w/index.php?title=Perky_pelican",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Perky pelican",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a3/Perky_pelican_SNES.png"
+   ],
+   "hp": 120,
+   "mp": 0,
+   "exp": 160,
+   "gold": 92,
+   "attack": 112,
+   "defense": 106,
+   "agility": 95,
+   "tameRate": "NA",
+   "bestiaryNumber": 190,
+   "spells": "None",
+   "skills": "Sultry Dance; Call for backup (Healslime)",
+   "items": "Wizardly whip 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "グレートペリカン",
+ "romanji": "Great pelican",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

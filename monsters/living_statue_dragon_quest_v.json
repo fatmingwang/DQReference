@@ -1,0 +1,62 @@
+{
+ "name": "Living statue (Dragon Quest V)",
+ "source": "https://dragon-quest.org/w/index.php?title=Living_statue_%28Dragon_Quest_V%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Living statue",
+   "bestiaryNumber": "Unnumbered boss",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/af/Walkingstatue.gif",
+    "https://dragon-quest.org/w/images/c/c2/Livingstatue_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/6/6e/Living_statue_V_ds.png"
+   ],
+   "hp": 100,
+   "mp": 0,
+   "attack": 33,
+   "defense": 45,
+   "agility": 5,
+   "exp": 85,
+   "gold": 70,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Desperate attack; Defend; Assesses the situation.",
+   "item": "Seed of resilience 1/16",
+   "locations": "Uptaten Towers",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "20%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "100%"
+  }
+ ],
+ "kanji": "うごくせきぞう",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Dragon Quest V bosses"
+ ]
+}

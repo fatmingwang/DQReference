@@ -1,0 +1,144 @@
+{
+ "name": "Goregon",
+ "source": "https://dragon-quest.org/w/index.php?title=Goregon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ1HD2DEnemy",
+   "name": "Goregon",
+   "kanji": "ゴーゴンヘッド",
+   "romanji": "Gōgon heddo",
+   "bestiaryNumber": "#066",
+   "family": "Demon & Floating",
+   "description": "According to legend, these are the severed heads of heartbroken sorceresses decapitated for daring to dabble in forbidden love",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ee/Goregon_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 113,
+   "mp": 24,
+   "exp": 98,
+   "gold": 43,
+   "attack": 132,
+   "defense": 172,
+   "agility": 72,
+   "spells": "Buff; Dazzle; Sap; Snooze",
+   "skills": "N/A",
+   "item": "Coagulant (1/128)",
+   "locations": "Weirdwood",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "explosion-resist": "-125%",
+   "ice-resist": "0%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "lightning-resist": "-125%",
+   "whack-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  },
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Goregon",
+   "kanji": "ゴーゴンヘッド",
+   "romanji": "Gōgon heddo",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/a/af/Gorgon_DQII_NES.gif"
+     ],
+     "hp": 26,
+     "exp": 50,
+     "gold": 30,
+     "attack": 30,
+     "defense": 120,
+     "agility": 30,
+     "spells": "Dazzle; Snooze; Kabuff; Kasap",
+     "locations": "Dragonlord's Castle; Lighthouse (Dragon Quest II)",
+     "item": "Holy water"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/c/c1/Goregon_IOS.png",
+      "https://dragon-quest.org/w/images/e/e1/DQII_Goregon.png"
+     ],
+     "hp": 26,
+     "mp": 4,
+     "exp": 50,
+     "gold": 62,
+     "attack": 30,
+     "defense": 99,
+     "agility": 30,
+     "spells": "Dazzle",
+     "locations": "Dragonlord's Castle; Lighthouse (Dragon Quest II)",
+     "item": "Holy water"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Goregon",
+   "kanji": "ゴーゴンヘッド",
+   "romanji": "Gōgon heddo",
+   "bestiaryNumber": "#099",
+   "family": "Demon & Floating",
+   "description": "According to legend, these are the severed heads of heartbroken sorceresses decapitated for daring to dabble in forbidden love",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ee/Goregon_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 91,
+   "mp": 24,
+   "exp": 235,
+   "gold": 11,
+   "attack": 90,
+   "defense": 187,
+   "agility": 49,
+   "spells": "Buff; Dazzle; Sap",
+   "skills": "N/A",
+   "item": "Medicinal herb (1/64)",
+   "steal": "Magic water (1/8)",
+   "locations": "Lighthouse; Shrine of Flames region",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "-125%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ゴーゴンヘッド",
+ "romanji": "Gorgon head",
+ "old": "Gorgon (II NES, GBC)",
+ "first_game": "Dragon Quest II",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e1/DQII_Goregon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest I HD-2D Remake",
+  "Dragon Quest II"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

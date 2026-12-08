@@ -1,0 +1,64 @@
+{
+ "name": "Superior slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Superior_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Superior slime",
+   "kanji": "マスタースライム",
+   "romanji": "Masutā suraimu",
+   "hp": 1350,
+   "mp": 330,
+   "attack": 480,
+   "defense": 480,
+   "wisdom": 570,
+   "agility": 580,
+   "bestiary": "#062",
+   "rank": "A",
+   "in-game-description": "Towering titans of the slime world who are said to possess powers beyond normal comprehension. Their shiny gold horns serve as proud proof of their esteemed position",
+   "talents": "Cleric",
+   "traits": "Critical Triumph, Late Bloomer, Rando-Accel",
+   "ltraits": "Tactical Genius, Insta-Oomph, Last Gasp",
+   "habitat": "Not available in the wild",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "50%",
+   "stun-resist": "25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "マスタースライム",
+ "romanji": "Masutā suraimu",
+ "first_game": "DQMCH",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b3/DQM2-3D_Master_slime_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

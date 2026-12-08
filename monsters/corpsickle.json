@@ -1,0 +1,85 @@
+{
+ "name": "Corpsickle",
+ "source": "https://dragon-quest.org/w/index.php?title=Corpsickle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI",
+   "template": "Enemy",
+   "name": "Corpsickle",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2e/Poisonzombie.gif"
+   ],
+   "console": "DS",
+   "hp": 360,
+   "mp": 20,
+   "attack": 62,
+   "defense": 43,
+   "agility": 25,
+   "experience": 280,
+   "gold": 57,
+   "droppedItem": "Seed of life",
+   "skills": "Venom Mist",
+   "spells": "Heal",
+   "locations": "Moonmirror Tower"
+  },
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Corpsickle",
+   "hp": 1440,
+   "mp": 330,
+   "attack": 590,
+   "defense": 400,
+   "wisdom": 370,
+   "agility": 430,
+   "bestiary": "#465",
+   "rank": "D",
+   "in-game-description": "Bloated bodies that have been pickled in poison swamps. Their golden locks and venomous viscera set them apart from the other ghouls, but despite their flashy appearances, they're still very down to earth",
+   "talents": "Devil's Advocate (lv. 1); Attack Booster I (lv. 20); Confusion Controller (lv. 40)",
+   "traits": "Poisonous Touch (lv. 1); Tit for Tat (lv. 20); Ultra Crafty Poisoner (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Infected Skin (lv. 1); Personal Grudge (lv. 60)",
+   "habitat": "Circle of Temper - Upper Echelon (); Circle of Conquest - Upper Echelon ()",
+   "items": "Manky meat (Common); Starry studs (Rare)",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "25%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "-25%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "0%",
+   "poison-resist": "75%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "ポイズンゾンビ",
+ "romanji": "poizun zonbi",
+ "old": "Poison zombie",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6d/DQVI_Corpsickle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses",
+  "Dragon Quest of the Stars bosses",
+  "Pages with broken file links"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Rotten apple",
+ "source": "https://dragon-quest.org/w/index.php?title=Rotten_apple",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Rotten apple",
+   "bestiaryNumber": 40,
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/70/Rotten_apple_snes.png",
+    "https://dragon-quest.org/w/images/f/fe/Rottenapple_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/c/c2/Rotten_apple_ds.png"
+   ],
+   "hp": 30,
+   "mp": 3,
+   "attack": 41,
+   "defense": 35,
+   "agility": 25,
+   "exp": 30,
+   "gold": 18,
+   "tameRate": "1/2",
+   "spells": "Woosh",
+   "skills": "Flee; Laughs and wastes turn.",
+   "item": "Medicinal herb 1/16",
+   "locations": "Uptaten Towers area (G2); Abovitall Tower area",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "20%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "20%",
+   "drain-resist": "20%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "エビルアップル",
+ "romanji": "Evil apple",
+ "old": "None",
+ "first_game": "DQ5",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/78/DQV_Rotten_apple.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V",
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "name": "Greater platypink",
+ "source": "https://dragon-quest.org/w/index.php?title=Greater_platypink",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Greater platypink",
+   "kanji": "ももいろキング",
+   "romanji": "Momoire kingu",
+   "hp": 1420,
+   "mp": 410,
+   "attack": 520,
+   "defense": 570,
+   "wisdom": 440,
+   "agility": 380,
+   "bestiary": "#278",
+   "rank": "S",
+   "in-game-description": "With his fetching pink pigmintation, this chap is a veritable celebrity among platypunks, the absolute king of cute. No-one knows if the faint sugary scent that follows him is his own, or if it comes from the sweets he's continually scoffing",
+   "talents": "Rug Cutter (lv. 1)",
+   "traits": "Health Professional (lv. 1); Detox (lv. 20); Magical Moment (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Last Gasp (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X X X = ; (Two generation synthesis)",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "-25%",
+   "electricity-resist": "25%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "ももいろキング",
+ "romanji": "Momoire kingu",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9d/Greater_platypink_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

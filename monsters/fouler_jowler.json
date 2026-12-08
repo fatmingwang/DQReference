@@ -1,0 +1,68 @@
+{
+ "name": "Fouler jowler",
+ "source": "https://dragon-quest.org/w/index.php?title=Fouler_jowler",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Fouler jowler",
+   "kanji": "カイザーマムー",
+   "bestiaryNumber": "#503",
+   "family": "Beast",
+   "description": "Giants among jowlers gifted with god-like strength. It's said they're destined to save their kind in a time of great crisis.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/23/Fouler_jowler_XI_sprite.png"
+   ],
+   "hp": 1103,
+   "mp": 52,
+   "attack": 520,
+   "defense": 350,
+   "agility": 139,
+   "exp": 1789,
+   "gold": 556,
+   "spells": "Kazam",
+   "skills": "Brutal hit; Back kick. (125% damage); Calls for back up. (King cureslime); Ferocious Roar",
+   "items": "Red wood 1/8; Seed of sorcery 1/256",
+   "locations": "Mount Huji, third act; Gondolia, third act",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "-110%",
+   "dark-resist": "0%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "0%",
+   "stun-resist": "50%",
+   "stumble-resist": "0%",
+   "charm-resist": "25%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "カイザーマムー",
+ "romanji": "Kaizamamu",
+ "old": "None",
+ "first_game": "DQ11",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

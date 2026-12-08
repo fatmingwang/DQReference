@@ -1,0 +1,52 @@
+{
+ "name": "Excalipurr",
+ "source": "https://dragon-quest.org/w/index.php?title=Excalipurr",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 292,
+   "name": "Excalipurr",
+   "hp": 6600,
+   "mp": 255,
+   "attack": 430,
+   "defense": 430,
+   "agility": 232,
+   "experience": 70000,
+   "gold": 2107,
+   "droppedItem": "Tactical vest (5%); Victorious armour (2%); Fencing jacket (steal)",
+   "description": "A spectacularly skilled lord of the sword, and wielder of a bewitching blade that can only be used by those it chooses.; Deems very few worthy of facing him, as his sword is said to sing with the power of the Almighty Himself.",
+   "ice": 150,
+   "drnmp": 100,
+   "charm": 5,
+   "mrdown": 50,
+   "skills": "Quick upward slash, Disruptive Wave, Multislash, Feel the Burn, Attacks twice per round."
+  }
+ ],
+ "kanji": "魔剣神レパルド",
+ "romanji": "Demon Sword God Leopard",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f0/DQIX_Excalipurr.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Dragon Quest IX bosses",
+  "Dragon Quest Walk bosses",
+  "Dragon Quest X bosses",
+  "Dragon Quest of the Stars bosses",
+  "English mythology"
+ ]
+}

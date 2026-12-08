@@ -1,0 +1,61 @@
+{
+ "name": "Hermit pixie",
+ "source": "https://dragon-quest.org/w/index.php?title=Hermit_pixie",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Hermit pixie",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/10/Hermit_pixie_SNES.png"
+   ],
+   "hp": 45,
+   "mp": 12,
+   "exp": 50,
+   "gold": 32,
+   "attack": 45,
+   "defense": 39,
+   "agility": 28,
+   "tameRate": "NA",
+   "bestiaryNumber": 42,
+   "spells": "Kabuff; Swoosh",
+   "skills": "None",
+   "items": "Iron staff 1/64",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "60%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "0%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "15%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "はねせんにん",
+ "old": "Wing sage",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a2/DQVI_Hermit_Pixie.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

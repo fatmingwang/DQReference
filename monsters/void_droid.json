@@ -1,0 +1,40 @@
+{
+ "name": "Void droid",
+ "source": "https://dragon-quest.org/w/index.php?title=Void_droid",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Void Droid",
+   "console": "DS",
+   "hp": 1325,
+   "mp": 0,
+   "attack": 575,
+   "defense": 625,
+   "agility": 348,
+   "experience": 7800,
+   "gold": 156,
+   "droppedItem": "Mythril ore (common, 1/32); Brawling byrnie (rare, 1/128)",
+   "family": "Machine",
+   "bestiaryNumber": 228,
+   "description": "They shoot showers of arrows, slice savagely with their swords, and use any means available to annihilate enemies.; ; Brainchild of a scientist who made many weapons before crowning his career with these massively murderous machines.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ファイナルウェポン",
+ "romanji": "Fainaru Uepon",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

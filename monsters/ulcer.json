@@ -1,0 +1,69 @@
+{
+ "name": "Ulcer",
+ "source": "https://dragon-quest.org/w/index.php?title=Ulcer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Ulcer",
+   "kanji": "ゾンビーアイ",
+   "romanji": "Zonbīai",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/56/Zombieeye.png"
+   ],
+   "hp": 45,
+   "mp": 0,
+   "exp": "20 (PS1); 30 (3DS)",
+   "gold": "6 (PS1; 9 (3DS)",
+   "attack": 45,
+   "defense": 18,
+   "agility": 18,
+   "tameRate": "1/32",
+   "bestiaryNumber": "#034",
+   "spells": "None",
+   "skills": "Tongue Lashing",
+   "locations": "Mountain Pass; Western Cave; Dungeon of Descent",
+   "items": "Pretty betsy 1/128",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "50%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "50%",
+   "army-resist": "0%",
+   "remake-changes": "Now classified as a Undead."
+  }
+ ],
+ "kanji": "ゾンビーアイ",
+ "romanji": "Zonbīai",
+ "old": "ZombieEye",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/15/DQVII_Ulcer.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Zombie family"
+ ]
+}

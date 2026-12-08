@@ -1,0 +1,33 @@
+{
+ "name": "Tyriant",
+ "source": "https://dragon-quest.org/w/index.php?title=Tyriant",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Tyriant",
+   "kanji": "屍騎軍王ゾルデ",
+   "bestiaryNumber": "#224",
+   "family": "Undead",
+   "description": "A king among undead soldiers, and one of the Lord of Shadows' Spectral Sentinels. His soul has been so blackened by his countless cruelties that he shuns the light with a limitless passion.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/61/Blind_hatred_XI_sprite_XL.png"
+   ],
+   "items": "None"
+  }
+ ],
+ "kanji": "屍騎軍王ゾルデ",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/5/54/Tyriant.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

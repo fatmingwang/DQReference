@@ -1,0 +1,57 @@
+{
+ "name": "Flying doctor",
+ "source": "https://dragon-quest.org/w/index.php?title=Flying_doctor",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Flying doctor",
+   "kanji": "ドラゴンバタフライ",
+   "romanji": "Doragonbatafurai",
+   "bestiaryNumber": 40,
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/49/Flyingdoctor_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/b/b3/Flying_doctor_ds.png"
+   ],
+   "hp": 47,
+   "mp": 3,
+   "attack": 36,
+   "defense": 20,
+   "agility": 25,
+   "exp": 38,
+   "gold": 60,
+   "spells": "Heal",
+   "skills": "Fire Breath",
+   "item": "Chimaera wing( 1/64)",
+   "locations": "Birdsong Tower",
+   "evasion": "1/32",
+   "frizz-resist": "0%",
+   "sizz-resist": "75%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "75%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ドラゴンバタフライ",
+ "romanji": "Doragonbatafurai",
+ "old": "Butterfly Dragon",
+ "first_game": "DQ4",
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

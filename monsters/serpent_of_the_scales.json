@@ -1,0 +1,74 @@
+{
+ "name": "Serpent of the Scales",
+ "source": "https://dragon-quest.org/w/index.php?title=Serpent_of_the_Scales",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Serpent of the Scales",
+   "kanji": "光の番人",
+   "romanji": "Hikari no Banmin",
+   "hp": 1430,
+   "mp": 320,
+   "attack": 590,
+   "defense": 610,
+   "wisdom": 330,
+   "agility": 370,
+   "bestiary": "#125",
+   "rank": "A",
+   "in-game-description": "This sacred serpent serves the Zenith Dragon by guarding certain sacred sites. It punishes those steeped in sin by loosing innumberable lightning bolts from its body",
+   "talents": "Breath Worker (lv. 1)",
+   "traits": "Zapmeister (lv. 1); Slimesbane (lv. 20); Strong Starter (lv. 40)",
+   "ltraits": "Tactical Commander (lv. 1); Last Gasp (lv. 1); Ultra Crafty Zapper (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fusions": "X =",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "explosion-resist": "50%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "125%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "25%"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Serpent of the Scales",
+   "listNumber": 90,
+   "fieldNotes": "Guardian of the Shrine of Scales, and setter of trials for Lightlings looking to tap their true potential. It might seem sinister, but this scaly seer is actually a sacred servant of the Goddess Herself.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e7/Serpent_of_the_scales_DQH_series.png"
+   ],
+   "exp": 208,
+   "gold": "298g",
+   "item": "None",
+   "locations": "The Serpent's Lair (Showdown: Surly Serpent)"
+  }
+ ],
+ "kanji": "光の番人",
+ "romanji": "Hikari no Banmin",
+ "old": "None",
+ "first_game": "DQH",
+ "appears_in": [
+  "Dragon Quest Heroes",
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": [
+  "Dragon Quest Heroes: The World Tree's Woe and the Blight Below bosses"
+ ]
+}

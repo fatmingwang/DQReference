@@ -1,0 +1,58 @@
+{
+ "name": "Morag",
+ "source": "https://dragon-quest.org/w/index.php?title=Morag",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/dc/Morag.png"
+   ],
+   "name": "Morag",
+   "bestiaryNumber": 259,
+   "hp": 456,
+   "mp": 255,
+   "attack": 56,
+   "defense": 58,
+   "agility": 54,
+   "experience": 1600,
+   "gold": 350,
+   "droppedItem": "High heels",
+   "skills": "HP Hoover; Puff-Puff; Charming Look",
+   "spells": "Crack",
+   "family": "Demon",
+   "description": "Came to bring destruction to Brigadoom, but was rather taken with the Wight Knight, so sealed herself away with him instead. ; She chose to bring gloom to Brigadoom for reasons related to the darkest parts of the heart.",
+   "location": "Brigadoom",
+   "fire": 100,
+   "ice": 50,
+   "wind": 125,
+   "earth": 125,
+   "light": 125,
+   "dark": 75,
+   "blast": 100,
+   "drnmp": 100,
+   "silent": 25,
+   "petri": 25,
+   "attract": 10,
+   "atkdown": 50,
+   "defdown": 100,
+   "agidown": 75,
+   "mrdown": 100
+  }
+ ],
+ "kanji": "妖女イシュダル",
+ "romanji": "Sorceress Ishudar",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6b/DQIX_Morag.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Dragon Quest IX bosses",
+  "Dragon Quest Tact monsters"
+ ]
+}

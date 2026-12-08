@@ -1,0 +1,38 @@
+{
+ "name": "Ruin in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Ruin_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Ruin in Memoriam",
+   "kanji": "追憶の魔人",
+   "romanji": "Tsuioku no majin",
+   "hp": 12800,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 813,
+   "defense": 600,
+   "agility": 100,
+   "bestiaryNumber": 325,
+   "family": "Special (Material)",
+   "skills": "Acts thrice per turn; Chance of causing paralysis; Desperate attack",
+   "locations": "Memories Lane",
+   "items": "Seed of resilience"
+  }
+ ],
+ "kanji": "追憶の魔人",
+ "romanji": "Tsuioku no majin",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Materials"
+ ]
+}

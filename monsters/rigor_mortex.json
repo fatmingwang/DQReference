@@ -1,0 +1,43 @@
+{
+ "name": "Rigor Mortex",
+ "source": "https://dragon-quest.org/w/index.php?title=Rigor_Mortex",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2 / Synthesizing",
+   "name": "Rigor Mortex",
+   "family": "???",
+   "rank": "???",
+   "size": "L",
+   "weapons": "Staves",
+   "traits": "Grand Slammer, Bouncer, Tactical Genius, Perilous Parrier",
+   "resistances": "?",
+   "skill": "Rigor Mortex",
+   "location": "-"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Rigor Mortex",
+   "console": "DS",
+   "hp": 2300,
+   "mp": 620,
+   "bestiaryNumber": 406
+  }
+ ],
+ "kanji": "オムド・ロレス",
+ "first_game": "Dragon Quest Monsters: Joker 2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/46/DQMSL_Rigor_Mortex.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Dragon Quest Monsters: Joker 2 bosses"
+ ]
+}

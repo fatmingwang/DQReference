@@ -1,0 +1,66 @@
+{
+ "name": "Sickler",
+ "source": "https://dragon-quest.org/w/index.php?title=Sickler",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Sickler",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a0/Sickler.png"
+   ],
+   "level": 45,
+   "hp": "4/10",
+   "mp": "4/10",
+   "attack": "5/10",
+   "defense": "4/10",
+   "wisdom": "3/10",
+   "agility": "5/10",
+   "family": "Bug family",
+   "abilities": "DevilCut, Infernos, SquallHit",
+   "habitat": "Sky World (Tara's Adventure)",
+   "breeding": "Bug family x 1EyeClown, Reaper; WarMantis x Slime family",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "Weak",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Weak",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Weak",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "Weak",
+   "drain-resist": "Weak",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "Weak",
+   "decelerate-resist": "Weak",
+   "fizzle-resist": "Weak",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "Weak",
+   "gobstopper-resist": "Weak",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "キラーシックル",
+ "romanji": "Killer Sickle",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/78/DQM2_Sickler.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

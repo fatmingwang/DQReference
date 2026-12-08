@@ -1,0 +1,68 @@
+{
+ "name": "Lunagriff",
+ "source": "https://dragon-quest.org/w/index.php?title=Lunagriff",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Lunagriff",
+   "kanji": "クレセンス",
+   "romanji": "Kuresensu",
+   "bestiaryNumber": "#260",
+   "family": "Beast & Demon",
+   "description": "An underling of Pazuzu's met at the Tower of the Moon. It used the power of its master's accursed crystal to send the Slewsians back to their childhoods, that they might be more easily encouraged to act on their worst impulses",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d0/Lunagriff_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 3879,
+   "mp": 378,
+   "exp": 52800,
+   "gold": 3360,
+   "attack": 251,
+   "defense": 338,
+   "agility": 173,
+   "spells": "Fizzle; Kaswoosh",
+   "skills": "Burning Breath; Miracle Moon; Paralysis Attack; Propeller Blade; Thin Air; Weakening Wave",
+   "item": "N/A",
+   "steal": "Kestrel claws (1/32)",
+   "locations": "Tower of the Moon",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "100%",
+   "snooze-resist": "25%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "25%"
+  }
+ ],
+ "kanji": "クレセンス",
+ "romanji": "Kuresensu",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "caption": "Tact official art.",
+ "art": [
+  "https://dragon-quest.org/w/images/5/54/Lunagriff_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses",
+  "Dragon Quest II HD-2D Remake characters"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "name": "Mortoad",
+ "source": "https://dragon-quest.org/w/index.php?title=Mortoad",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "DQMJ2monster",
+   "name": "Mortoad",
+   "family": "Beast",
+   "rank": "D",
+   "size": "M",
+   "weapons": "Axes, Hammers, Claws, Staves",
+   "traits": "Hit Squad, Grand Slammer, Spell Critical Massacre",
+   "resistances": "Vulnerable to Crack, Sleep, and Sag; Resistant to Frizz, Whack, Confusion, Paralysis, and Decelerate; Immune to Bang, Poison, and Inactivity",
+   "skill": "Bang & Woosh",
+   "location": "Treepidation (at night, during rain)",
+   "breeding chart": "Frogface x Discombombulator"
+  },
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Mortoad",
+   "kanji": "ガマキャノン",
+   "romanji": "Gama kyanon",
+   "hp": 1330,
+   "mp": 460,
+   "attack": 550,
+   "defense": 530,
+   "wisdom": 490,
+   "agility": 500,
+   "bestiary": "#171",
+   "rank": "D",
+   "in-game-description": "These tremendous toads were created as literal living weapons, capable of delivering all manner of payloads from their mighty cannons. Their firework displays are a sight to behold",
+   "talents": "Bombshell (lv. 1)",
+   "traits": "Insensitive Skin (lv. 1); Evasive Impulse (lv. 20); Bangmeister (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Paralysing Touch (lv. 1); Ultra Crafty Paralyser (lv. 60)",
+   "habitat": "Silver-coloured eggs only, best hatch rate is at the Champion Cascade",
+   "items": "N/A",
+   "synthesis": "N/A",
+   "fire-resist": "0%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "25%",
+   "explosion-resist": "25%",
+   "ice-resist": "0%",
+   "electricity-resist": "25%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "-25%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ガマキャノン",
+ "romanji": "Gama kyanon",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e0/Mortoad.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

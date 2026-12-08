@@ -1,0 +1,66 @@
+{
+ "name": "Helliphantes",
+ "source": "https://dragon-quest.org/w/index.php?title=Helliphantes",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Helliphantes",
+   "kanji": "アルゴノート",
+   "romanji": "Arugonoto",
+   "bestiaryNumber": "#272",
+   "family": "Aquatic",
+   "description": "A deep-sea creature that wears an enormous shell for a hat. Legends tell of a thousand-year-old scholars living on the seabed, and these monsters may well be where such ideas originated―their long, wrinkled noses and pointed headgear certainly lend them a sage-like air",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d6/Helliphantes_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 8000,
+   "mp": 720,
+   "exp": 150000,
+   "gold": 6800,
+   "attack": 302,
+   "defense": 800,
+   "agility": 88,
+   "spells": "Bazoom; Deceleratle; Kacrackle; Kasap",
+   "skills": "Freezing Blizzard; Hypnowhip; Ripple of Disruption; Spooky Aura",
+   "item": "N/A",
+   "steal": "Happy hat (1/64)",
+   "locations": "Northern Sea Lord's Lair",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "explosion-resist": "-125%",
+   "ice-resist": "-125%",
+   "wind-resist": "-150%",
+   "strike-resist": "0%",
+   "dark-resist": "-125%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "100%",
+   "snooze-resist": "0%",
+   "stun-resist": "100%",
+   "deceleratle-resist": "100%",
+   "sap-resist": "100%"
+  }
+ ],
+ "kanji": "アルゴノート",
+ "romanji": "Arugonoto",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "art": [
+  "https://dragon-quest.org/w/images/1/13/Helliphantes.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Cephalopods",
+  "Dragon Quest II HD-2D Remake bosses"
+ ]
+}

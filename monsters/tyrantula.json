@@ -1,0 +1,55 @@
+{
+ "name": "Tyrantula",
+ "source": "https://dragon-quest.org/w/index.php?title=Tyrantula",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/35/Tyrantula.png"
+   ],
+   "name": "Tyrantula",
+   "bestiaryNumber": 264,
+   "hp": 1098,
+   "mp": 36,
+   "attack": 100,
+   "defense": 154,
+   "agility": 96,
+   "experience": 5231,
+   "gold": 1500,
+   "drop": "Tangleweb (100%)",
+   "skills": "Normal attack; Sometimes acts twice per turn; Venomissile (hits all party members with chance to Poison); Eerie Light (decrease resistance to adverse effects of all party members); Wicked web; Wind Sickles",
+   "spells": "None",
+   "family": "Bug",
+   "description": "An enormous arachnid who dwelt deep in the Bad Cave, soaking up poison and perniciousness until she morphed into a man-eater. It is said that she made meals of travelers lost in her cave to feed her clutch of countless eggs.",
+   "location": "Bloomingdale region - The Bad Cave",
+   "fire": 75,
+   "ice": 75,
+   "wind": 75,
+   "light": 125,
+   "dark": 125,
+   "blast": 125,
+   "atkdown": 25,
+   "defdown": 75,
+   "agidown": 50,
+   "mrdown": 75,
+   "attract": 5
+  }
+ ],
+ "kanji": "妖毒虫ズオー",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/11/DQIX_Tyrantula.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses",
+  "Pages with broken file links"
+ ]
+}

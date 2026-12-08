@@ -1,0 +1,67 @@
+{
+ "name": "Fish rider",
+ "source": "https://dragon-quest.org/w/index.php?title=Fish_rider",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "FishRider",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0e/Fishrider.png"
+   ],
+   "level": 50,
+   "hp": "7/10",
+   "mp": "4/10",
+   "attack": "6/10",
+   "defense": "6/10",
+   "wisdom": "4/10",
+   "agility": "4/10",
+   "family": "Water",
+   "abilities": "BoltSlash, Dodge, RainSlash",
+   "breeding": "Angleron x Demonite, Gremlin, Pixy, SkulRider",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Weak",
+   "rock-resist": "Weak",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Weak",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "None",
+   "paralysis-resist": "None",
+   "fuddle-resist": "None",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Weak",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Weak",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Strong"
+  }
+ ],
+ "kanji": "フィッシュライダー",
+ "romanji": "Fish Rider",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/01/DQM2_FishRider.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters: Joker 3"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

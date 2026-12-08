@@ -1,0 +1,49 @@
+{
+ "name": "Elusid",
+ "source": "https://dragon-quest.org/w/index.php?title=Elusid",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 287,
+   "name": "Elusid",
+   "hp": 4300,
+   "mp": 255,
+   "attack": 264,
+   "defense": 338,
+   "agility": 160,
+   "experience": 25500,
+   "gold": 1395,
+   "droppedItem": "Supernatural specs (5%); Sensible sandals (2%) ; Star's suit (steal)",
+   "description": "Mere mention of this paragon of perniciousness is enough to send even practised pugilists into paroxysms of panic.; This myth-enshrouded monster is the main focus of many a mad theory, but only the Almighty knows the truth of its origins...",
+   "fire": 75,
+   "ice": 75,
+   "wind": 75,
+   "blast": 75,
+   "dark": 75,
+   "earth": 150,
+   "drnmp": 100,
+   "fizzle": 25,
+   "inact": 25,
+   "charm": 15,
+   "mrdown": 25,
+   "skills": "Psyche Up, Attacks twice per round",
+   "spells": "Kaboom, Kacrack, Kafrizz"
+  }
+ ],
+ "kanji": "イデアラゴン",
+ "romanji": "Idealagon",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fa/Elusid.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

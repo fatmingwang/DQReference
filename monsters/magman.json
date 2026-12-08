@@ -1,0 +1,68 @@
+{
+ "name": "Magman",
+ "source": "https://dragon-quest.org/w/index.php?title=Magman",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Magman",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/ab/Magman_DQV_SNES.gif",
+    "https://dragon-quest.org/w/images/7/7f/Magman_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/b/bf/Magman.png"
+   ],
+   "hp": 420,
+   "mp": 0,
+   "attack": 90,
+   "defense": 60,
+   "agility": 21,
+   "exp": 350,
+   "gold": 250,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Flame Breath; Watches and waits.",
+   "item": "Magic water 1/16",
+   "locations": "Mount Magmageddon",
+   "evasion": "0/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "fire-breath-resist": "100%",
+   "bang-resist": "67%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "80%",
+   "poison-resist": "100%",
+   "stun-resist": "100%"
+  }
+ ],
+ "kanji": "ようがんげんじん",
+ "old": "None",
+ "first_game": "DQ5",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dd/MtMagmageddon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest Walk",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest Keshi Keshi bosses",
+  "Dragon Quest V bosses",
+  "Pages with broken file links"
+ ]
+}

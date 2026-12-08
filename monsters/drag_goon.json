@@ -1,0 +1,63 @@
+{
+ "name": "Drag-goon",
+ "source": "https://dragon-quest.org/w/index.php?title=Drag-goon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Drag-goon",
+   "bestiaryNumber": 120,
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/40/Drag-goon_snes.png",
+    "https://dragon-quest.org/w/images/d/db/Drag-goon_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/a/a2/Drag_goon_DS.png"
+   ],
+   "hp": 130,
+   "mp": 0,
+   "attack": 130,
+   "defense": 81,
+   "agility": 63,
+   "exp": 245,
+   "gold": 63,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Flee; Sandstorm",
+   "item": "Paxa Punch 1/32",
+   "locations": "Knick-knackatory; Central Continent; Ancient Ruins area (G3); Diggery Pokery area; Mantleplace",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "67%"
+  }
+ ],
+ "kanji": "ボスガルム",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/1/17/Drag-goon_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

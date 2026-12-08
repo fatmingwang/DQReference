@@ -1,0 +1,43 @@
+{
+ "name": "Bodkin bloodbow",
+ "source": "https://dragon-quest.org/w/index.php?title=Bodkin_bloodbow",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Bodkin bloodbow",
+   "kanji": "レッドアーチャー",
+   "romaji": "Reddo āchā",
+   "listNumber": 124,
+   "fieldNotes": "Wearing crimson cowls and wielding golden bows, these bodkin bowmasters turn their prey into pincushions. Some say their scarlet snoods are dyed with the blood of their enemies, while others insist it's just beetroot.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/25/Bodkin_bloodbow_DQH2.png"
+   ],
+   "exp": 271,
+   "gold": "59g",
+   "markedVersion": "Yes",
+   "item": "Royal ruby; Red eye",
+   "locations": "The Darkwood"
+  }
+ ],
+ "kanji": "レッドアーチャー",
+ "romanji": "Reddo āchā",
+ "old": "None",
+ "first_game": "DQ10",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/bf/DQX_Bodkin_Bloodbow.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes II",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Faeries"
+ ]
+}

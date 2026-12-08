@@ -1,0 +1,65 @@
+{
+ "name": "Rhinocerex",
+ "source": "https://dragon-quest.org/w/index.php?title=Rhinocerex",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Rhinocerex",
+   "kanji": "ライノスキング",
+   "romanji": "Rainosukingu",
+   "bestiaryNumber": 120,
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c9/Rhinocerex_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/2/2c/Rhinocerex_ds.png"
+   ],
+   "hp": 220,
+   "mp": 7,
+   "attack": 200,
+   "defense": 160,
+   "agility": 70,
+   "exp": 655,
+   "gold": 150,
+   "spells": "Bounce",
+   "skills": "Occasionally acts twice per turn; Recovers 20 HP per turn",
+   "item": "Full plate armor( 1/64)",
+   "locations": "Estark's Crypt; Stairway to Zenithia",
+   "evasion": "0/64",
+   "frizz-resist": "75%",
+   "sizz-resist": "75%",
+   "bang-resist": "75%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "75%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "75%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ライノスキング",
+ "romanji": "Rainosukingu",
+ "old": "Rhinoking",
+ "first_game": "Dragon Quest IV",
+ "art": [
+  "https://dragon-quest.org/w/images/5/56/Rhinocerex_art.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Battle Road Victory",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": []
+}

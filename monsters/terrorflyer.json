@@ -1,0 +1,64 @@
+{
+ "name": "Terrorflyer",
+ "source": "https://dragon-quest.org/w/index.php?title=Terrorflyer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Terrorflyer",
+   "kanji": "テラノバット",
+   "romanji": "Teranobatto",
+   "bestiaryNumber": 109,
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/92/Terrorflyer_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/4/43/Terrorflyer_ds.png"
+   ],
+   "hp": 98,
+   "mp": 0,
+   "attack": 115,
+   "defense": 72,
+   "agility": 43,
+   "exp": 187,
+   "gold": 74,
+   "spells": "None",
+   "skills": "War Cry",
+   "item": "Chimaera wing( 1/64)",
+   "locations": "Royal Crypt",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "テラノバット",
+ "romanji": "Teranobatto",
+ "old": "Tyranobat (IV NES)",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/03/Terrorflyer_modern_colours_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

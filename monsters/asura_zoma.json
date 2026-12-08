@@ -1,0 +1,67 @@
+{
+ "name": "Asura Zoma",
+ "source": "https://dragon-quest.org/w/index.php?title=Asura_Zoma",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "AsuraZoma",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5d/Asurazoma_DQM2_GBC.png"
+   ],
+   "level": 80,
+   "hp": "8/10",
+   "mp": "9/10",
+   "attack": "8/10",
+   "defense": "6/10",
+   "wisdom": "7/10",
+   "agility": "7/10",
+   "family": "Q family",
+   "in-game-description": "The true, final form of Zoma.",
+   "abilities": "FireAir, Focus, GigaSlash",
+   "breeding": "Zoma x PsychoPiz",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Immune",
+   "crack-resist": "Immune",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Immune",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Immune",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Immune",
+   "paralysis-resist": "Immune",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Immune",
+   "dazzle-resist": "Immune",
+   "sap-resist": "Immune",
+   "decelerate-resist": "Immune",
+   "fizzle-resist": "Immune",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Immune",
+   "curse-resist": "Immune"
+  }
+ ],
+ "kanji": "アスラゾーマ",
+ "romanji": "Asurazōma",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1a/Asura_Zoma.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

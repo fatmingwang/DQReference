@@ -1,0 +1,47 @@
+{
+ "name": "Dragovian lord",
+ "source": "https://dragon-quest.org/w/index.php?title=Dragovian_lord",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Dragovian lord",
+   "family": "Dragon",
+   "rank": "X",
+   "description": "The Lord of the Dragovians, having discarded his human form.",
+   "weapons": "Swords, Axes, Claws, Staves",
+   "traits": "Critical Massacre, Desperado",
+   "resistances": "Fire Breathproof, Cold Breathproof, Whackproof",
+   "skill": "Dragovian Lord",
+   "location": "-",
+   "breeding chart": "Rhapthorne 2 x Dragonlord"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Dragovian lord",
+   "family": "Dragon",
+   "rank": "X",
+   "size": "M",
+   "weapons": "Swords, Axes, Claws, Staves",
+   "traits": "Critical Massacre, Big Hitter, Steady Recovery, Desperado",
+   "resistances": "Vulnerable to Sizz, Immune to Fire Breath, Cold Breath, Whack, Poison, Confusion, Inaction, Paralysis, and Sleep",
+   "skill": "Dragovian Lord",
+   "location": "-",
+   "breeding chart": "Dragonlord x Rhapthorne II"
+  }
+ ],
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/89/DQVIII_Dragovian_Lord.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

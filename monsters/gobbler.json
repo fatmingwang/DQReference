@@ -1,0 +1,67 @@
+{
+ "name": "Gobbler",
+ "source": "https://dragon-quest.org/w/index.php?title=Gobbler",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Gobbler",
+   "kanji": "マンイーター",
+   "romanji": "Man'ītā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/56/Zombieeye.png"
+   ],
+   "hp": 400,
+   "mp": 25,
+   "exp": 419,
+   "gold": 294,
+   "attack": 75,
+   "defense": 44,
+   "agility": 76,
+   "tameRate": "N/a",
+   "bestiaryNumber": "#293 (3DS only)",
+   "spells": "Bang; Sizzle; Kasap",
+   "skills": "Poison Attack",
+   "locations": "Tunnel to the Abbey",
+   "items": "N/a",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "100%",
+   "drain-resist": "15%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "100%",
+   "burning-breath-resist": "100%",
+   "army-resist": "15%"
+  }
+ ],
+ "kanji": "マンイーター",
+ "romanji": "Man'ītā",
+ "old": "Maneater",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/15/DQVII_Ulcer.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Dragon Quest VII bosses"
+ ]
+}

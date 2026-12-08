@@ -1,0 +1,60 @@
+{
+ "name": "Odd cob",
+ "source": "https://dragon-quest.org/w/index.php?title=Odd_cob",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Odd cob",
+   "hp": 1280,
+   "mp": 550,
+   "attack": 610,
+   "defense": 380,
+   "wisdom": 410,
+   "agility": 610,
+   "bestiary": "#150",
+   "rank": "F",
+   "in-game-description": "Diabolic cobs of corn. Rumor has it that popping their kernels over a medium heat will turn them into a slightly odd-tasting but perfectly palatable popcorn",
+   "talents": "Willing Helper (lv. 1); Attack Booster I (lv. 20); Crag Ward (lv. 40)",
+   "traits": "Ultra Crafty Paralyser (lv. 1); Low Heal (lv. 20); Bigger Upper (lv. 40)",
+   "ltraits": "Tactical Titan (lv. 1); Unhealthy Advantage (lv. 1); Parting Gift (lv. 60)",
+   "habitat": "Circle of Indulgence - Lower & Middle Echelon ()",
+   "items": "Rockbomb shard (Common); Seed of resilience (Rare)",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "75%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "-25%",
+   "ice-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "-25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "キラーコーン",
+ "romanji": "Kira kon",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/1/13/Odd_cob_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

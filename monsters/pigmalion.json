@@ -1,0 +1,68 @@
+{
+ "name": "Pigmalion",
+ "source": "https://dragon-quest.org/w/index.php?title=Pigmalion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Pigmalion",
+   "kanji": "ピッグマリオン",
+   "romanji": "Piggu marion",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0b/HQDQ8-250.gif"
+   ],
+   "hp": 100,
+   "mp": 12,
+   "exp": 109,
+   "gold": 13,
+   "attack": 89,
+   "defense": 72,
+   "agility": 67,
+   "bestiaryNumber": 250,
+   "family": "Aquatic",
+   "description": "The tortured spirits of humans who perished at sea, Whenever a fellow monster dies, pigmalions almost inevitably sacrifice their own lives to resurrect their fallen allies.",
+   "spells": "Kerplunk",
+   "skills": "Flee",
+   "locations": "Ocean",
+   "items": "Antidotal herb 1/16; Waterweed mould 1/32",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "25%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "25%",
+   "flame-resist": "50%",
+   "ice-resist": "0%",
+   "grapple-resist": "25%",
+   "troop-resist": "25%",
+   "death-resist": "50%",
+   "poison-resist": "50%",
+   "paralysis-resist": "15%",
+   "shock-resist": "15%",
+   "sleep-resist": "15%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "ピッグマリオン",
+ "romanji": "Piggu marion",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b7/DQVIII_Pigmalion.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

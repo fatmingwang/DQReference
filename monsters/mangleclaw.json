@@ -1,0 +1,60 @@
+{
+ "name": "Mangleclaw",
+ "source": "https://dragon-quest.org/w/index.php?title=Mangleclaw",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Mangleclaw",
+   "kanji": "スノーグリフォン",
+   "romanji": "Suno gurifon",
+   "hp": 1320,
+   "mp": 560,
+   "attack": 520,
+   "defense": 270,
+   "wisdom": 590,
+   "agility": 580,
+   "bestiary": "#174",
+   "rank": "D",
+   "in-game-description": "Winged beasts who live in snow-capped mountains. Folk tales from the snowy regions they inhabit speculate that these feathered creatures guard a hidden treasure from ancient times.",
+   "talents": "Cold Snapper (lv. 1)",
+   "traits": "Ultra Crafty Whacker (lv. 1); Deadly Touch (lv. 20); Ultra Crafty Cracker (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Crackmeister (lv. 1); Trance State (lv. 60)",
+   "habitat": "Circle of Indulgence - Upper Echelon ()",
+   "items": "Magic water (Common); Anti-freeze belt (Rare)",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "50%",
+   "explosion-resist": "-25%",
+   "ice-resist": "75%",
+   "electricity-resist": "0%",
+   "light-resist": "-25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "-25%",
+   "poison-resist": "25%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "スノーグリフォン",
+ "romanji": "Suno gurifon",
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/3/37/Mangleclaw_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

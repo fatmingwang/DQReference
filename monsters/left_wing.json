@@ -1,0 +1,65 @@
+{
+ "name": "Left wing",
+ "source": "https://dragon-quest.org/w/index.php?title=Left_wing",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Left wing",
+   "kanji": "ドーラー",
+   "romanji": "Dora",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/49/HQDQ8-225.gif"
+   ],
+   "hp": 396,
+   "mp": 0,
+   "exp": 280,
+   "gold": 20,
+   "attack": 163,
+   "defense": 159,
+   "agility": 115,
+   "bestiaryNumber": 225,
+   "family": "Humanoid",
+   "description": "Incessantly complains about the activities of the right wing, body politic, and head of state, but lacks the motivation to actually do anything about it.",
+   "spells": "None",
+   "skills": "None",
+   "locations": "Heavenly Dais",
+   "items": "Highly-strung cheese 1/32; Power shield 1/64",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "25%",
+   "flame-resist": "0%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "ドーラー",
+ "romanji": "Dora",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/55/DQVIII_Left_Wing.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Emperor wyvern",
+ "source": "https://dragon-quest.org/w/index.php?title=Emperor_wyvern",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Emperor wyvern",
+   "kanji": "ライバーンロード",
+   "romanji": "raibān rōdo",
+   "bestiaryNumber": 147,
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/ab/Emperorwyvern_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/e/ee/Emperor_wyvern_ds.png"
+   ],
+   "hp": 400,
+   "mp": 0,
+   "attack": 195,
+   "defense": 90,
+   "agility": 67,
+   "exp": 786,
+   "gold": 254,
+   "spells": "None",
+   "skills": "Calls for backup (Pickeerer); Flees",
+   "item": "Seed of agility( 1/64)",
+   "locations": "Nadiria; Castle Nadiria; Fungeon 4",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "25%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "75%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ライバーンロード",
+ "romanji": "raibān rōdo",
+ "old": "Ryvernlord (DQIV NES)",
+ "first_game": "Dragon Quest IV",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0a/DQIV_DS_Emperor_Wyvern.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

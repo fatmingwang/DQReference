@@ -1,0 +1,41 @@
+{
+ "name": "Gramarye gruffon",
+ "source": "https://dragon-quest.org/w/index.php?title=Gramarye_gruffon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5f/Gramaryegruffon_DQIX_DS.png"
+   ],
+   "name": "Great Gruffon",
+   "console": "DS",
+   "hp": 215,
+   "mp": 22,
+   "attack": 150,
+   "defense": 125,
+   "agility": 76,
+   "experience": 1310,
+   "gold": 145,
+   "droppedItem": "Wing of bat (common, 1/16); Safety shoes (rare, 1/64)",
+   "spells": "Zammle",
+   "family": "Demon",
+   "bestiaryNumber": 143,
+   "description": "Grown-up gruffons who are beyond the boulder-throwing badness of their boyhoods, and now know Zammle as well.; ; They bought books to learn about Zammle, but were so busy slacking off that it took them a century to study it.",
+   "locations": "Eastern Wormwood; Western Wormwood; Grotto"
+  }
+ ],
+ "kanji": "アロダイタス",
+ "romanji": "Arodaitasu",
+ "first_game": "Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3c/DQIX_Gramarye_Gruffon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "name": "Fire beatle",
+ "source": "https://dragon-quest.org/w/index.php?title=Fire_beatle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Fire beatle",
+   "kanji": "ヘルビートル",
+   "romanji": "Hell beetle",
+   "bestiaryNumber": 51,
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/52/Firebeatle_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/2/25/Fire_beatle_ds.png"
+   ],
+   "hp": 20,
+   "mp": 0,
+   "attack": 27,
+   "defense": 29,
+   "agility": 10,
+   "exp": 16,
+   "gold": 21,
+   "spells": "None",
+   "skills": "Fire Breath",
+   "item": "Oaken club( 1/32)",
+   "locations": "Gupta Gupha (DQ4 Chapter 4),; Havre Léon (DQ4 Chapter 4) and; Auld Well (DQ4 Chapters 5 & 6) (Remakes only)",
+   "evasion": "1/64",
+   "frizz-resist": "75%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ヘルビートル",
+ "romanji": "Hell beetle",
+ "old": "Infurnus Beetle",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0b/DQIV_Fire_Beatle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

@@ -1,0 +1,77 @@
+{
+ "name": "Cumulus hex",
+ "source": "https://dragon-quest.org/w/index.php?title=Cumulus_hex",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Cumulus hex",
+   "kanji": "ヘルミラージュ",
+   "romanji": "Heru mirājyu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/76/DQT_Cumulus_Hex_icon.png"
+   ],
+   "family": "Inorganic",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1201,
+   "mp": 355,
+   "move": 2,
+   "attack": 208,
+   "defense": 430,
+   "agility": 443,
+   "wisdom": 195,
+   "weight": 35,
+   "bskill1": "Freeze",
+   "bskill2": "Mirage Breath*",
+   "bskill3": "Icy Exhale*",
+   "askill1": "Breath Tricks/Stats Up",
+   "askill2": "Frizz Res +25/Stats Up",
+   "askill3": "Icy Exhale Potency +5%/Stats Up; Rare Martial Res Up: Rarely raises Martial Res for 3 turns at action start.",
+   "askill4": "Zam Res +25/Stats Up",
+   "askill5": "Icy Exhale Potency +5%/Stats Up; Max HP +30: Raises max HP by 30.",
+   "lperk1": "Raises breath potency of allies, including itself, by 5% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "DEF +15",
+   "bperk3": "Icy Exhale Potency +2%",
+   "aperk1": "Breath Tricks: Lowers breath ability MP cost, raises potency and effects.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Normal",
+   "poison-resist": "Half Res",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Half Res",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "ヘルミラージュ",
+ "romanji": "Heru mirājyu",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/db/DQIX_Cumulus_Hex.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Elementals"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "name": "Pearly wight",
+ "source": "https://dragon-quest.org/w/index.php?title=Pearly_wight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Pearly wight",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0e/Pearly_wight_DQTR_portrait.jpg"
+   ],
+   "treasure": 2,
+   "safekeeping": "100%",
+   "bestiaryNumber": "#62",
+   "family": "Undead",
+   "trivia": "A shiny old zombie of honorable mention; Their lustrous white sheen brings unwanted attention; Yet still they wear jewels—it's simply pretension!",
+   "habitats": "See below",
+   "hp1": 40,
+   "mp1": 27,
+   "strength1": 17,
+   "defence1": 11,
+   "deftness1": 5,
+   "magic1": 31,
+   "hp2": 647,
+   "mp2": 640,
+   "strength2": 350,
+   "defence2": 500,
+   "deftness2": 50,
+   "magic2": 473,
+   "ability1": "Creeping Dread",
+   "ability2": "Dance of the Dead",
+   "ability3": "Kaboom",
+   "ability4": "Kacrack",
+   "ability5": "Kasnooze",
+   "ability6": "Omniheal",
+   "daname": "Feast of the Dead",
+   "target": "Area",
+   "element": "Dark",
+   "trait1": "Attention Seeker",
+   "trait2": "Counter-Poisoner",
+   "trait3": "Counter-Stunner",
+   "trait4": "Shiny Skin",
+   "trait5": "Slippery Skin",
+   "fire-resist": "Weak",
+   "water-resist": "Normal",
+   "wind-resist": "Normal",
+   "earth-resist": "Weak",
+   "explosion-resist": "Normal",
+   "ice-resist": "Strong",
+   "electricity-resist": "Quite strong",
+   "gravity-resist": "Normal",
+   "light-resist": "Quite strong",
+   "dark-resist": "Strong",
+   "slash-resist": "Quite strong",
+   "impact-resist": "Quite strong",
+   "piercing-resist": "Quite strong",
+   "sleep-resist": "Strong",
+   "stun-resist": "Normal",
+   "poison-resist": "Quite strong",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "イモータルパール",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1c/Pearly_wight_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Bejeweled monsters"
+ ]
+}

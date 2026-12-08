@@ -1,0 +1,87 @@
+{
+ "name": "Moostapha",
+ "source": "https://dragon-quest.org/w/index.php?title=Moostapha",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6e/Borunga_DQVII_PSX.gif"
+   ],
+   "name": "Borunga",
+   "console": "PSX",
+   "hp": 1000,
+   "experience": 280,
+   "gold": 1240,
+   "skills": "Brutal hit",
+   "locations": "Nottagen"
+  },
+  {
+   "game": "Dragon Quest VII Reimagined",
+   "template": "DQ7REnemy",
+   "name": "Moostapha",
+   "kanji": "ボルンガ",
+   "romanji": "Borunga",
+   "bestiary": "No. 253",
+   "family": "Beast",
+   "exp": 6200,
+   "gold": 650,
+   "hp": "9,000/12,000/14,445",
+   "mp": 36,
+   "attack": 330,
+   "defense": 160,
+   "agility": "171/190/214",
+   "evasion": "N/A",
+   "in-game-description": "The despicable demon who drowned the town of Nottagen in darkness, causing no end of pain to its inhabitants and indeed himself--a secret clean freak, he couldn't stand all the mud the worms of woe tracked in",
+   "spells": "N/A",
+   "skills": "Critical hit; Helm Splitter; Muster Strength; Tramples character (125% damage)",
+   "habitat": "Nottagen (past)",
+   "drop": "None",
+   "fire-resist": "-120%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "electricity-resist": "-120%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "blunt-resist": "0%",
+   "sap-resist": "0%",
+   "deceleratle-resist": "0%",
+   "divine-resist": "0%",
+   "elemental-resist": "0%",
+   "status-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "poof-resist": "100%",
+   "instant-death-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "paralysis-resist": "100%",
+   "poison-resist": "0%",
+   "bedazzlement-resist": "100%",
+   "antimagic-resist": "100%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "laugh-resist": "100%",
+   "beguile-resist": "100%",
+   "charm-resist": "0%"
+  }
+ ],
+ "kanji": "ボルンガ",
+ "romanji": "Borunga",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c6/Moostapha.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Dragon Quest VII Reimagined"
+ ],
+ "categories": [
+  "Dragon Quest VII Reimagined bosses",
+  "Dragon Quest VII Reimagined characters",
+  "Dragon Quest VII bosses",
+  "Dragon Quest VII characters"
+ ]
+}

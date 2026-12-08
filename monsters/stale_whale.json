@@ -1,0 +1,78 @@
+{
+ "name": "Stale whale",
+ "source": "https://dragon-quest.org/w/index.php?title=Stale_whale",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Stale whale",
+   "kanji": "だいおうクジラ",
+   "romanji": "Daiō kujira",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/ae/DQT_Stale_Whale.png"
+   ],
+   "family": "Nature",
+   "role": "Attack",
+   "lvl": 130,
+   "hp": 1220,
+   "mp": 386,
+   "move": 2,
+   "attack": 211,
+   "defense": 503,
+   "agility": 361,
+   "wisdom": 140,
+   "weight": 35,
+   "bskill1": "Deep Breath",
+   "bskill2": "Dark Flames*",
+   "bskill3": "Scorching Fumes*",
+   "askill1": "Raging Seas/Stats Up",
+   "askill2": "Woosh Res +25/Stats Up",
+   "askill3": "Scorching Fumes Potency +5%/Stats Up; Stirred Up: Rarely raises Tension for 1 turn when attacked by enemy.",
+   "askill4": "Zap Res +25/Stats Up",
+   "askill5": "Scorching Fumes Potency +5%/Stats Up; Max HP +30",
+   "lperk1": "Increases breath potency of nature allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "Max MP +10",
+   "bperk3": "Scorching Fumes Potency +2%",
+   "aperk1": "Raging Seas: Triggers Raging Seas when HP drops to 50% or less, up to 1 time per battle",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Half Res",
+   "hobble-resist": "Normal",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "だいおうクジラ",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8f/DQIX_Stale_Whale.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Aquatics",
+  "Dragon Quest Tact monsters"
+ ]
+}

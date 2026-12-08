@@ -1,0 +1,39 @@
+{
+ "name": "Trap Box in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Trap_Box_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Trap Box in Memoriam",
+   "kanji": "追憶のトラップ",
+   "romanji": "Tsuioku no torappu",
+   "hp": 5500,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 612,
+   "defense": 160,
+   "agility": 190,
+   "bestiaryNumber": 314,
+   "family": "Special (Material)",
+   "description": "The third challenge down Memories Lane - another monster once slain by the party in the past, now back 'in memoriam' to deal a deadly concoction of critical hits and Whack wizardry.",
+   "spells": "Kacrackle; Kathwack; Kafuddle",
+   "skills": "Acts twice per turn; Desperate attack",
+   "locations": "Memories Lane",
+   "items": "Seed of agility"
+  }
+ ],
+ "kanji": "追憶のトラップ",
+ "romanji": "Tsuioku no torappu",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses"
+ ]
+}

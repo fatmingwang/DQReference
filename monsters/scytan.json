@@ -1,0 +1,64 @@
+{
+ "name": "Scytan",
+ "source": "https://dragon-quest.org/w/index.php?title=Scytan",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Scytan",
+   "kanji": "ヘルサイス",
+   "romanji": "Herusaisu",
+   "bestiaryNumber": "#238",
+   "family": "Demon & Floating",
+   "description": "An underling of Atlas's met at the Shrine of Rain. Its wrecking ball recklessness was what endeared it to its master",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7c/Scytan_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 1212,
+   "mp": 168,
+   "exp": 1740,
+   "gold": 380,
+   "attack": 124,
+   "defense": 149,
+   "agility": 63,
+   "spells": "Deceleratle; Frizzle; Sizzle",
+   "skills": "Critical Hit",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Shrine of Rain",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "25%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "25%"
+  }
+ ],
+ "kanji": "ヘルサイス",
+ "romanji": "Herusaisu",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses",
+  "Dragon Quest II HD-2D Remake characters"
+ ]
+}

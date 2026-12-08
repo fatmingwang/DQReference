@@ -1,0 +1,60 @@
+{
+ "name": "Darkling (recurring)",
+ "source": "https://dragon-quest.org/w/index.php?title=Darkling_%28recurring%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "The Darkling",
+   "kanji": "邪神の子",
+   "romanji": "Jyashin no ko",
+   "hp": 1240,
+   "mp": 600,
+   "attack": 680,
+   "defense": 330,
+   "wisdom": 630,
+   "agility": 510,
+   "bestiary": "#427",
+   "rank": "S",
+   "in-game-description": "An unholy underling created by the dark lord of another world. It offers prayers to its foul father, vowing to turn all light into eternal darkness",
+   "talents": "Grump (lv. 1)",
+   "traits": "Rando-Panic (lv. 1); Wizardly Waft (lv. 20); Defensive Impulse (lv. 40)",
+   "ltraits": "Tactical Commander (lv. 1); Naked Ambition (lv. 1); Parting Gift (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "electricity-resist": "-25%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "50%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "-25%",
+   "stun-resist": "0%",
+   "poison-resist": "25%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "邪神の子",
+ "romanji": "Jyashin no ko",
+ "first_game": "DQ11",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Rivals",
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

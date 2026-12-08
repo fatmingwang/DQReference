@@ -1,0 +1,40 @@
+{
+ "name": "Geyzer in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Geyzer_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Geyzer in Memoriam",
+   "kanji": "追憶のザバン",
+   "romanji": "Tsuioku no zaban",
+   "hp": 4260,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 530,
+   "defense": 200,
+   "agility": 140,
+   "bestiaryNumber": 310,
+   "family": "Special (Aquatic)",
+   "description": "The first challenge you must meet when you take a walk down Memories Lane. Not the sharpest tool in the box, but he'll wipe you out if you lake might of him.",
+   "spells": "Kasizzle",
+   "skills": "Desperate attack; Slashes with claws (125% damage); Cursed Mist",
+   "locations": "Memories Lane",
+   "items": "Seed of strength"
+  }
+ ],
+ "kanji": "追憶のザバン",
+ "romanji": "Tsuioku no zaban",
+ "old": "None",
+ "first_game": "DQ8 (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Aquatics",
+  "Dragon Quest VIII bosses"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "name": "Bigg",
+ "source": "https://dragon-quest.org/w/index.php?title=Bigg",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Bigg",
+   "kanji": "ビッグ",
+   "romanji": "Biggu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b2/Biggs_DQVI_SNES.gif",
+    "https://dragon-quest.org/w/images/3/3e/Porker_DQVI_DS.png"
+   ],
+   "hp": 500,
+   "mp": 0,
+   "exp": 520,
+   "gold": 250,
+   "attack": 70,
+   "defense": 80,
+   "agility": 20,
+   "tameRate": "NA",
+   "bestiaryNumber": "Unnumbered boss monster",
+   "spells": "None",
+   "skills": "Flails weapon wildly; Muster Strength; War Cry",
+   "locations": "Hut north of Wellshire",
+   "items": "Boxer shorts (100%)",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "50%",
+   "poison-resist": "50%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ビッグ",
+ "romanji": "Biggu",
+ "first_game": "Dragon Quest VI",
+ "art": [
+  "https://dragon-quest.org/w/images/8/83/DQVI_DS_Porker.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

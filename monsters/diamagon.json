@@ -1,0 +1,59 @@
+{
+ "name": "Diamagon",
+ "source": "https://dragon-quest.org/w/index.php?title=Diamagon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "variant": "Dragon Quest Monsters: Joker",
+   "name": "Diamagon",
+   "family": "Incarni",
+   "rank": "???",
+   "description": "A divine lizard who can command the element of water.",
+   "weapons": "Swords, Spears, Axes, Claws, Staves",
+   "traits": "Psycho",
+   "resistances": "Healed by Water, Vulnerable to Lightning, Ice Breathproof",
+   "skill": "Diamagon",
+   "location": "The third shrine",
+   "breeding chart": "Incarnus x Beast family rank B or lower."
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Diamagon",
+   "family": "???",
+   "rank": "???",
+   "size": "S",
+   "weapons": "Swords, Axes, Spears, Claws, Staves",
+   "traits": "Psycho, Rabble Rouser",
+   "resistances": "Vulnerable to Zam, Immune to Cold Breath",
+   "skill": "Diamagon",
+   "location": "-",
+   "breeding chart": "Incarnus x Beast family (Rank A or lower)"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Diamagon",
+   "console": "DS",
+   "hp": 840,
+   "mp": 400,
+   "bestiaryNumber": 415
+  }
+ ],
+ "kanji": "ディアノーグ",
+ "romanji": "Dianorg",
+ "first_game": "Dragon Quest Monsters: Joker",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c2/DQMJ_Diamagon_alt.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2"
+ ],
+ "categories": []
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Gruffon",
+ "source": "https://dragon-quest.org/w/index.php?title=Gruffon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/58/Gruffon.PNG"
+   ],
+   "name": "Gruffon",
+   "console": "DS",
+   "hp": 136,
+   "mp": 12,
+   "attack": 118,
+   "defense": 106,
+   "agility": 76,
+   "experience": 540,
+   "gold": 136,
+   "droppedItem": "Wing of bat (common, 1/8); Terrible tattoo (rare, 1/32)",
+   "family": "Demon",
+   "bestiaryNumber": 119,
+   "description": "They may be strong have have high HP, but they're just to laid back to last. Strike first, and you're bound to beat them.; ; They're so lazy that sometimes they can't even be bothered to eat, and they throw rocks to avoid having to move to attack.",
+   "locations": "Lonely Coast; Mt. Ulzuun"
+  }
+ ],
+ "kanji": "ヌボーン",
+ "romanji": "nubōn",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/09/DQIX_Gruffon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 2 Pro"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

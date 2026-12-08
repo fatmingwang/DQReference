@@ -1,0 +1,126 @@
+{
+ "name": "Hargonaut",
+ "source": "https://dragon-quest.org/w/index.php?title=Hargonaut",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Hargonaut",
+   "kanji": "ハーゴンのきし",
+   "romanji": "Hāgon no kishi",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/0/06/Hargons_knight_DQII_NES.png"
+     ],
+     "hp": 80,
+     "mp": "Unlimited",
+     "exp": 121,
+     "gold": 135,
+     "attack": 125,
+     "defense": 36,
+     "agility": 71,
+     "spells": "Attacks twice in one turn; Desperate attack; Midheal (self only); Kasap",
+     "locations": "Cave to Rendarak 4F",
+     "item": "Thunderbolt blade 1/128",
+     "evasion": "1/8",
+     "fire-resist": "1/7",
+     "dazzle-resist": "3/7",
+     "snooze-resist": "7/7",
+     "thwack-resist": "5/7",
+     "fizzle-resist": "3/7",
+     "kasap-resist": "2/7"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/2/2b/Hargons_Knight_DQII_SFC.png",
+      "https://dragon-quest.org/w/images/4/42/Disciple_DQII_GBC.png",
+      "https://dragon-quest.org/w/images/7/7f/Hargonaut_DQII_iOS.png",
+      "https://dragon-quest.org/w/images/c/cc/Hargonaut_Erdrick_Trilogy_Switch.png"
+     ],
+     "hp": 77,
+     "mp": 25,
+     "exp": 201,
+     "gold": 135,
+     "attack": 115,
+     "defense": 72,
+     "agility": 65,
+     "spells": "Attacks twice in one turn; Desperate attack; Midheal (self only); Kasap",
+     "locations": "Cave to Rendarak 4F",
+     "item": "Thunderbolt blade 1/128",
+     "evasion": "1/8",
+     "fire-resist": "0/7",
+     "dazzle-resist": "1/7",
+     "snooze-resist": "7/7",
+     "thwack-resist": "2/7",
+     "fizzle-resist": "2/7",
+     "kasap-resist": "0/7"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Hargonaut",
+   "kanji": "ハーゴンのきし",
+   "romanji": "Hāgon no kishi",
+   "bestiaryNumber": "#169",
+   "family": "Undead",
+   "description": "Soldiers who ahve offered up their bodies and their souls to High Priest Hargon, and whose loyalty does not fade, even in death",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/09/Hargonaut_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 573,
+   "mp": 50,
+   "exp": 4742,
+   "gold": 39,
+   "attack": 301,
+   "defense": 378,
+   "agility": 221,
+   "spells": "Kasap; Midheal",
+   "skills": "Acts twice per turn; Critical Hit",
+   "item": "Steel broadsword (1/64)",
+   "steal": "Bronze armour (1/8)",
+   "locations": "Hall of Hargon",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "100%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ハーゴンのきし; ハーゴンの騎士",
+ "romanji": "Hāgon no kishi",
+ "old": "Hargon's Knight (II NES) ; Disciple (II GBC)",
+ "first_game": "Dragon Quest II",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c0/DQII_Hargonaut.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders 2",
+  "Dragon Quest II",
+  "Dragon Quest II HD-2D Remake",
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": []
+}

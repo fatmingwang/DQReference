@@ -1,0 +1,72 @@
+{
+ "name": "Professaurus",
+ "source": "https://dragon-quest.org/w/index.php?title=Professaurus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Professaurus",
+   "kanji": "りゅうはかせ",
+   "romanji": "Ryūhakase",
+   "bestiaryNumber": "#178",
+   "family": "Dragon",
+   "description": "Exceptionally well-educated dragons who other monsters studiously avoid for fear of being bored stiff with titbits of trivia.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/ff/Professaurus_XI_sprite.png"
+   ],
+   "hp": 320,
+   "mp": 24,
+   "attack": 110,
+   "defense": 150,
+   "agility": 120,
+   "exp": 820,
+   "gold": 142,
+   "spells": "Anathematise; Boulderbringer; Crackle; Frizzle",
+   "skills": "Occasionally acts twice per turn; Sweet Breath",
+   "items": "Lightning staff 1/128; Seed of sorcery 1/256",
+   "locations": "Royal Library (all acts); Rock of Wrong (S: definitive edition only)",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "ice-resist": "50%",
+   "wind-resist": "25%",
+   "rock-resist": "0%",
+   "light-resist": "-110%",
+   "dark-resist": "-110%",
+   "zap-resist": "-100%",
+   "drain-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "50%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "0%",
+   "dazzle-resist": "50%",
+   "sap-resist": "25%",
+   "blunt-resist": "25%",
+   "deceleratle-resist": "25%",
+   "spooky-aura-anthamatize-resist": "25%",
+   "fizzle-resist": "25%",
+   "stun-resist": "50%",
+   "stumble-resist": "0%",
+   "charm-resist": "0%",
+   "beguile-resist": "50%",
+   "double-down-resist": "25%",
+   "elemental-resist": "25%"
+  }
+ ],
+ "kanji": "りゅうはかせ",
+ "romanji": "Ryūhakase",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/7/74/Professaurus_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

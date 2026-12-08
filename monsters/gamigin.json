@@ -1,0 +1,72 @@
+{
+ "name": "Gamigin",
+ "source": "https://dragon-quest.org/w/index.php?title=Gamigin",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Gamigin",
+   "bestiaryNumber": 74,
+   "hp": 80,
+   "mp": 8,
+   "attack": 83,
+   "defense": 68,
+   "agility": 53,
+   "exp": 101,
+   "gold": 55,
+   "tameRate": "N/A",
+   "spells": "Frizzle",
+   "skills": "None",
+   "item": "Monster munchies 1/32",
+   "locations": "Mount Magmageddon",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "67%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "67%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "20%",
+   "drain-resist": "67%",
+   "sap-resist": "20%",
+   "poison-resist": "20%",
+   "stun-resist": "67%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3b/Gamigin_DQV_PS2.png"
+   ]
+  }
+ ],
+ "kanji": "ホースデビル",
+ "romanji": "hōsu debiru (Horse Devil)",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9e/DQV_Gamigin.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest V",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Battle Road II",
+  "Dragon Quest: Monster Battle Road II Legend",
+  "Dragon Quest: Monster Battle Road Victory",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Goetic demons"
+ ]
+}

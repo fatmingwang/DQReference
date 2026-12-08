@@ -1,0 +1,69 @@
+{
+ "name": "Wyrmalroth",
+ "source": "https://dragon-quest.org/w/index.php?title=Wyrmalroth",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Wyrmalroth",
+   "kanji": "シドードラゴン",
+   "romanji": "Shidōdoragon",
+   "bestiaryNumber": 717,
+   "family": "??? family",
+   "description": "Worshiped by the worst of wights and wisps, this deviant dragon is driven by an insatiable appetite for destruction, and will not stop until all is reduced to rubble.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9e/Wyrmalroth_sprite.png"
+   ],
+   "hp": 3000,
+   "mp": 620,
+   "attack": 450,
+   "defense": 425,
+   "agility": 240,
+   "exp": 12000,
+   "gold": 6000,
+   "spells": "Fullheal; Kabuff",
+   "skills": "Gets pepped up; Infernorb; Holds the Eye of the Dragon aloft (protects against magical attacks); Logoan Fog",
+   "locations": "Hall of Remembrance",
+   "evasion": "0/64",
+   "fire-resist": "50%",
+   "ice-resist": "50%",
+   "wind-resist": "25%",
+   "rock-resist": "25%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "zap-resist": "-110%",
+   "drain-resist": "100%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "75%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "75%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "25%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "シドードラゴン",
+ "romanji": "Shidōdoragon",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b6/DQXIS_Wyrmalroth.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters"
+ ]
+}

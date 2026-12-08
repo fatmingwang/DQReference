@@ -1,0 +1,59 @@
+{
+ "name": "Wight Knight",
+ "source": "https://dragon-quest.org/w/index.php?title=Wight_Knight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 258,
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f0/WightKnight.png"
+   ],
+   "name": "Wight Knight",
+   "hp": 296,
+   "mp": 255,
+   "attack": 53,
+   "defense": 50,
+   "agility": 45,
+   "experience": 800,
+   "gold": 200,
+   "drop": "Iron gauntlets",
+   "skills": "Bolt Cutter Attack, Multithrust",
+   "spells": "Heal",
+   "family": "Zombie",
+   "description": "Black-clad knight errant who once terrorised the people of Stornway in mistaken search of his long-lost love. He was actually once a handsome young chevalier whose fair face set hearts aflutter in the castle.",
+   "location": "Zere region - Loch Storn",
+   "fire": 125,
+   "ice": 50,
+   "wind": 125,
+   "earth": 125,
+   "light": 100,
+   "dark": 100,
+   "blast": 75,
+   "drnmp": 100,
+   "silent": 25,
+   "attract": 5,
+   "atkdown": 50,
+   "defdown": 100,
+   "agidown": 75,
+   "mrdown": 100
+  }
+ ],
+ "kanji": "なぞの黒騎士",
+ "romanji": "Mysterious Dark Knight",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4b/Wight_Knight.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses",
+  "Dragon Quest IX characters",
+  "Dragon Quest Rivals characters"
+ ]
+}

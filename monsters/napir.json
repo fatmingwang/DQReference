@@ -1,0 +1,64 @@
+{
+ "name": "Napir",
+ "source": "https://dragon-quest.org/w/index.php?title=Napir",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Napir",
+   "hp": 1390,
+   "mp": 460,
+   "attack": 460,
+   "defense": 400,
+   "wisdom": 600,
+   "agility": 480,
+   "bestiary": "#226",
+   "rank": "F",
+   "in-game-description": "Mean-spirited mammalian monsters which sustain themselves by devouring dreams. Though every dream is downright delectable, nothing nourishes like a good nightmare",
+   "talents": "Sleep Counsellor (lv. 1)",
+   "traits": "Ultra Crafty Sleeper (lv. 1); Ultra Crafty Magic Drainer (lv. 20); Tit for Tat (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Agent of Chaos (lv. 1); Benefaction (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "25%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist-25": "%",
+   "bedazzlement-resist": "25%",
+   "antimagic-resist": "75%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ゆめにゅうどう",
+ "romanji": "Yume nyudou",
+ "old": "None",
+ "first_game": "Dragon Quest X",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b4/DQM2_Dream_Monk.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Japanese mythology"
+ ]
+}

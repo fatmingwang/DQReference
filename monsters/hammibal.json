@@ -1,0 +1,46 @@
+{
+ "name": "Hammibal",
+ "source": "https://dragon-quest.org/w/index.php?title=Hammibal",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 290,
+   "name": "Hammibal",
+   "family": "Beast",
+   "hp": 6000,
+   "mp": 255,
+   "attack": 372,
+   "defense": 442,
+   "agility": 188,
+   "experience": 60000,
+   "gold": 1822,
+   "droppedItem": "Warrior's armour (5%); Hallowed helm (2%); Aggressence (steal)",
+   "description": "An impeccably-armoured and impressively massive monster who may look mean, but has a huge heart as well.; ; Once lived in a lovely palace with his equally lovely daughter, but woke one day to find himself sealed away in a grotto.",
+   "ice": 150,
+   "drnmp": 100,
+   "inact": 25,
+   "charm": 5,
+   "blunt": 15,
+   "sap": 25,
+   "decelerate": 75,
+   "mrdown": 50,
+   "skills": "Psyche Up; Raging Roar; Swing Chain"
+  }
+ ],
+ "kanji": "怪力軍曹イボイノス",
+ "romanji": "Superpowerful Sergeant Iboinisu",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e8/DQIX_Hammibal.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

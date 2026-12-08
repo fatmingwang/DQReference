@@ -1,0 +1,63 @@
+{
+ "name": "Sacksquatch",
+ "source": "https://dragon-quest.org/w/index.php?title=Sacksquatch",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Sacksquatch",
+   "kanji": "ドロザラー",
+   "romanji": "Dorozarā",
+   "hp": 1390,
+   "mp": 540,
+   "attack": 440,
+   "defense": 540,
+   "wisdom": 520,
+   "agility": 430,
+   "bestiary": "#284",
+   "rank": "G",
+   "in-game-description": "Sacks of sand left on the construction sites which eventually sprung to life as monsters. They love to play pranks, particularly ones involving sprinkling sand where you least want to find it",
+   "talents": "Crag Afficionado (lv. 1); Wisdom Booster I (lv. 20); Debilitation Ducker (lv. 40)",
+   "traits": "Cragmeister (lv. 1); Ultra Crafty Dazzler (lv. 20); Close Scraper (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Ultra Crafty Cragger (lv. 1); Ultra Crafty Spellbinder (lv. 60)",
+   "habitat": "Circle of Fortitude - Lower Echelon (); Circle of Fortitude - Middle Echelon ()",
+   "items": "Moonwort bulb (Common); Concrete belt (Rare)",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "0%",
+   "wind-resist": "-25%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "50%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "50%",
+   "sleep-resist": "-25%",
+   "paralysis-resist": "0%",
+   "stun-resist": "0%",
+   "poison-resist": "50%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ドロザラー",
+ "old": "None",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/18/DQIX_Sacksquatch.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals"
+ ],
+ "categories": []
+}

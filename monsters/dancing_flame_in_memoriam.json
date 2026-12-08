@@ -1,0 +1,38 @@
+{
+ "name": "Dancing Flame in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Dancing_Flame_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Dancing Flame in Memoriam",
+   "kanji": "追憶のフレイム",
+   "romanji": "Tsuioku no fureimu",
+   "hp": 3760,
+   "mp": "Infinite",
+   "exp": 0,
+   "gold": 0,
+   "attack": 532,
+   "defense": 96,
+   "agility": 178,
+   "bestiaryNumber": 324,
+   "family": "Special (Elemental)",
+   "spells": "Buff; Oomph",
+   "skills": "Acts twice per turn; Desperate attack; Scorch",
+   "locations": "Memories Lane"
+  }
+ ],
+ "kanji": "追憶のフレイム",
+ "romanji": "Tsuioku no fureimu",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Elementals"
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "name": "Hellsguard Veera",
+ "source": "https://dragon-quest.org/w/index.php?title=Hellsguard_Veera",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "variant": "Dragon Quest Tact",
+   "name": "Hellsguard Veera",
+   "kanji": "魔戦士ヴェーラ",
+   "romanji": "Masenshi Vu~ēra",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/51/DQT_Hellsguard_Veera.png"
+   ],
+   "family": "Beast",
+   "role": "Attack",
+   "lvl": 130,
+   "hp": 1151,
+   "mp": 386,
+   "move": 2,
+   "attack": 373,
+   "defense": 455,
+   "agility": 516,
+   "wisdom": 191,
+   "weight": 50,
+   "bskill1": "Shadowstitch",
+   "bskill2": "Engaging Shot*",
+   "bskill3": "Beastmaster Blast*; Talent Blossoming: Slashback",
+   "askill1": "Animal Instincts / Stats Up",
+   "askill2": "Woosh Res +25 / Stats Up",
+   "askill3": "Beastmaster Blast Potency +5% / Stats Up; Slashback Potency +5%",
+   "askill4": "Zap Res +25 / Stats Up",
+   "askill5": "Beastmaster Blast Potency +5% / Stats Up; Slashback Potency +5%",
+   "lperk1": "Raises martial potency of allies, including herself, by 10% in a 5x5 square around her.",
+   "bperk1": "Max HP +30; AGL +20",
+   "bperk2": "Hellsguard Rush: Greatly raises Move for 2 turns at battle start.",
+   "bperk3": "Beastmaster Blast Potency +2%",
+   "aperk1": "Animal Instincts: Occasionally raises martial potency/effects for 3 turns when attacking.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Immune",
+   "blind-resist": "Super Weak",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "魔戦士ヴェーラ",
+ "romanji": "Masenshi Vu~ēra",
+ "first_game": "Dragon Quest Monsters: Terry's Wonderland 3D",
+ "art": [
+  "https://dragon-quest.org/w/images/6/66/DQM_TW3D_Veera.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Dragon Quest Tact characters",
+  "Dragon Quest Tact monsters"
+ ]
+}

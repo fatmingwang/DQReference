@@ -1,0 +1,68 @@
+{
+ "name": "Boppin' badger",
+ "source": "https://dragon-quest.org/w/index.php?title=Boppin%27_badger",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Boppin' badger",
+   "kanji": "ポンポコだぬき",
+   "romanji": "Ponpoko danuki",
+   "hp": 1350,
+   "mp": 310,
+   "attack": 580,
+   "defense": 590,
+   "wisdom": 420,
+   "agility": 510,
+   "bestiary": "#225",
+   "rank": "F",
+   "in-game-description": "Who can resist that ballooning belly and the lustrous leaf it wields? Capable of taking on a multitude of different forms, this trickster loves playing pranks on unsuspecting adventurers",
+   "talents": "Dancer (lv. 1)",
+   "traits": "Ultra Crafty Confuser (lv. 1); Tit for Tat (lv. 20); Rando-Accel (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Stupefying Skin (lv. 1); Deadly Touch (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X ; (Either parent must be F-rank.)",
+   "fusions": "X = ; X =",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "25%",
+   "explosion-resist": "25%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "0%",
+   "debilitation-resist": "-25%",
+   "bedazzlement-resist": "25%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "50%",
+   "stun-resist": "50%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ポンポコだぬき",
+ "first_game": "Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1e/Boppin_badger.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Japanese mythology"
+ ]
+}

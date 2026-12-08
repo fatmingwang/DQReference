@@ -1,0 +1,35 @@
+{
+ "name": "Swarmtroop",
+ "source": "https://dragon-quest.org/w/index.php?title=Swarmtroop",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Swarmtoop",
+   "family": "Nature",
+   "rank": "F",
+   "size": "S",
+   "weapons": "Axes, Claws, Staves",
+   "traits": "Artful Dodger, Hit Squad",
+   "resistances": "Vulnerable to Fire Breath, Immune to Inaction",
+   "skill": "Woosh & Zap",
+   "location": "Treepidation",
+   "breeding chart": "-"
+  }
+ ],
+ "kanji": "カバシラー",
+ "romanji": "Kabashira",
+ "first_game": "DQMJ2",
+ "art": [
+  "https://dragon-quest.org/w/images/4/41/Swarmtroop.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

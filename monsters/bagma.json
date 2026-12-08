@@ -1,0 +1,38 @@
+{
+ "name": "Bagma",
+ "source": "https://dragon-quest.org/w/index.php?title=Bagma",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Bagma",
+   "console": "DS",
+   "hp": 120,
+   "mp": 9,
+   "attack": 120,
+   "defense": 120,
+   "agility": 120,
+   "experience": 840,
+   "gold": 102,
+   "droppedItem": "Lava lump (common, 1/16); Softwort (rare, 1/64)",
+   "family": "Material",
+   "bestiaryNumber": 160,
+   "skills": "Call for Help (summons Live lava)",
+   "description": "Their HP's not so hot, but these burning bags can turn up the heat with their baking breath, and summon live lavas too.; They're huge fans of hot foods, and will wolf down anything, living or dead, if they like the look of it.",
+   "locations": "Wyrmsmaw; The Magmaroo; Grotto"
+  }
+ ],
+ "kanji": "ようがんピロー",
+ "romanji": "Lava Pillow",
+ "first_game": "Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8f/DQIX_Bagma.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

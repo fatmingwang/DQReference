@@ -1,0 +1,31 @@
+{
+ "name": "Exorsus",
+ "source": "https://dragon-quest.org/w/index.php?title=Exorsus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Exorsus",
+   "family": "Undead",
+   "rank": "A",
+   "size": "M",
+   "weapons": "Swords, Claws, Staves",
+   "traits": "Big Hitter, Sizzmeister, Crafty Sizzer",
+   "resistances": "Vulnerable to Inaction, Immune to Frizz, Bang, Woosh, Crack, Zap, Zam, Sizz, and Whack",
+   "skill": "Exorsus",
+   "location": "-",
+   "breeding chart": "Wight king x Dual duellers, Thornella, Dorsal fiend, or Mortella"
+  }
+ ],
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6d/DQMJ2_Exorsus.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

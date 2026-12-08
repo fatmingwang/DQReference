@@ -1,0 +1,71 @@
+{
+ "name": "Blighted bloater",
+ "source": "https://dragon-quest.org/w/index.php?title=Blighted_bloater",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Blighted bloater",
+   "kanji": "デーモントード",
+   "romanji": "Dēmontōdo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c5/Demontoad_DQVII_PSX.gif"
+   ],
+   "hp": 220,
+   "mp": 0,
+   "exp": "160 (PS1); 240 (3DS)",
+   "gold": "90 (PS1); 135 (PS1)",
+   "attack": 130,
+   "defense": 85,
+   "agility": 72,
+   "tameRate": "1/128",
+   "bestiaryNumber": "#168",
+   "spells": "None",
+   "skills": "Call for backup (Blighted bloater); Poison Breath; Tongue Lashing",
+   "locations": "Hidden Pyramid; Ventus Tower; After the Demon King's resurrection:; Al-Balad; King Maximo's Mansion region; Coral Cave region",
+   "items": "Slime earrings 1/128",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "90%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "デーモントード",
+ "romanji": "Dēmontōdo",
+ "old": "DemonToad",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f0/DQVII_DemonToad.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

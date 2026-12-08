@@ -1,0 +1,59 @@
+{
+ "name": "Spitfire",
+ "source": "https://dragon-quest.org/w/index.php?title=Spitfire",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Spitfire",
+   "kanji": "ドラゴニット",
+   "romanji": "Doragonitto",
+   "bestiaryNumber": 99,
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d2/Spitfire_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/2/23/Spitfire_ds.png"
+   ],
+   "hp": 105,
+   "mp": 0,
+   "attack": 84,
+   "defense": 110,
+   "agility": 41,
+   "exp": 180,
+   "gold": 100,
+   "spells": "None",
+   "skills": "Hot Gas",
+   "item": "Cloak of evasion( 1/64)",
+   "locations": "Royal Crypt",
+   "evasion": "1/64",
+   "frizz-resist": "75%",
+   "sizz-resist": "75%",
+   "bang-resist": "75%",
+   "crack-resist": "0%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ドラゴニット",
+ "romanji": "Doragonitto",
+ "old": "Dragonit",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b2/Spitfire.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

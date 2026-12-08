@@ -1,0 +1,62 @@
+{
+ "name": "Utter nutter",
+ "source": "https://dragon-quest.org/w/index.php?title=Utter_nutter",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "variant": "Dragon Quest VII",
+   "name": "Utter nutter",
+   "kanji": "ナッツシューター",
+   "romanji": "Nattsushūtā",
+   "hp": 156,
+   "mp": 0,
+   "exp": 168,
+   "gold": 60,
+   "attack": 124,
+   "defense": 134,
+   "agility": 156,
+   "tameRate": "1/64",
+   "bestiaryNumber": "DLC #010",
+   "spells": "None",
+   "skills": "Boulder Toss",
+   "locations": "Feral Forest; A Hero's Welcome",
+   "items": "Seed of strength 1/256",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "80%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "80%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "15%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ナッツシューター",
+ "romanji": "Nattsushūtā",
+ "first_game": "Dragon Quest VII",
+ "caption": "Appearance in VIIs 'The Big Book of Beasts' in the remake",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ee/DQVII_Utter_nutter.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII 3DS"
+ ],
+ "categories": []
+}

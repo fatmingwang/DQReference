@@ -1,0 +1,61 @@
+{
+ "name": "Spiketail",
+ "source": "https://dragon-quest.org/w/index.php?title=Spiketail",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ1HD2DEnemy",
+   "name": "Spiketail",
+   "kanji": "エイリアンフライ",
+   "romanji": "Eirianfurai",
+   "bestiaryNumber": "#112",
+   "family": "Bug; Dragon; Floating",
+   "description": "A creature so unbearable that almost all monsters, the Dragonlord included, abhor its every utterance. Seems to be collecting relics of almighty Erdrick, but on whose orders?",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f0/Spiketail_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 1988,
+   "mp": 210,
+   "exp": 10230,
+   "gold": 3450,
+   "attack": 240,
+   "defense": 279,
+   "agility": 200,
+   "spells": "Acceleratle; Kabuff; Multiheal",
+   "skills": "Acts twice per turn; Call for help (dragonflies); Freezing Blizzard; War Cry; Wildfire",
+   "item": "Ultimate key",
+   "locations": "Kol",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "lightning-resist": "0%",
+   "whack-resist": "100%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "25%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "deceleratle-resist": "100%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "エイリアンフライ",
+ "romanji": "Eirianfurai",
+ "old": "None",
+ "first_game": "DQ1HD",
+ "art": [
+  "https://dragon-quest.org/w/images/6/66/Spiketail_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest I HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest I HD-2D Remake bosses",
+  "Dragon Quest I HD-2D Remake characters"
+ ]
+}

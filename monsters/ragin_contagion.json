@@ -1,0 +1,60 @@
+{
+ "name": "Ragin' Contagion",
+ "source": "https://dragon-quest.org/w/index.php?title=Ragin%27_Contagion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/da/RaginContagion.png"
+   ],
+   "bestiaryNumber": 260,
+   "name": "Ragin' Contagion",
+   "console": "DS",
+   "hp": 696,
+   "mp": 255,
+   "attack": 68,
+   "defense": 68,
+   "agility": 50,
+   "experience": 2295,
+   "gold": 600,
+   "drop": "Royal soil (100%)",
+   "skills": "Sweet Breath",
+   "spells": "Kasap; Deceleratle",
+   "family": "Elemental",
+   "description": "The very essence of illness, it was sealed up in the Quarantomb for a century, but came back to curse Coffinwell once more. This toxic pox was created to ensure that the nameless terror that slept in the Quarantomb stayed sealed inside forever.",
+   "location": "Western Coffinwell region - Quarantomb",
+   "fire": 125,
+   "ice": 100,
+   "wind": 75,
+   "earth": 75,
+   "light": 125,
+   "dark": 75,
+   "blast": 100,
+   "drnmp": 100,
+   "petri": 25,
+   "defdown": 75,
+   "agidown": 50,
+   "mrdown": 50
+  }
+ ],
+ "kanji": "病魔パンデルム",
+ "romanji": "Panderum Contagion",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/65/DQIX_Ragin_Contagion.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

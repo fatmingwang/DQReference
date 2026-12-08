@@ -1,0 +1,62 @@
+{
+ "name": "Cococoa blobelisk",
+ "source": "https://dragon-quest.org/w/index.php?title=Cococoa_blobelisk",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Cococoa blobelisk",
+   "kanji": "チョコタワー",
+   "romanji": "Chyoko tawa",
+   "hp": 1360,
+   "mp": 480,
+   "attack": 470,
+   "defense": 360,
+   "wisdom": 480,
+   "agility": 600,
+   "bestiary": "#036",
+   "rank": "D",
+   "in-game-description": "A trio of chocolate-coated soblings. The youngest and palest of the crew balances on top of the sweet-tasting stack, with the ever-so-slightly bitter eldest shouldering the burden of both of his brothers at the bottom",
+   "talents": "Sweet-Talker; MP Booster I; Poison Preventer",
+   "traits": "Demonsbane; Bigger Upper; Ultra Crafty Debilitator",
+   "ltraits": "Tactical Genius, Insult to Injury, Collective Punishment",
+   "habitat": "Circle of Indulgence, middle & upper echelons",
+   "items": "Amor seco essence; Mirror earrings",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "50%",
+   "electricity-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "チョコタワー",
+ "romanji": "Chyoko tawa",
+ "old": "Block o' choc (Stars)",
+ "first_game": "DQ10",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8a/Cococoa_blobelisk_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

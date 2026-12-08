@@ -1,0 +1,66 @@
+{
+ "name": "Yggdrasil (monster)",
+ "source": "https://dragon-quest.org/w/index.php?title=Yggdrasil_%28monster%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Egdracil",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/34/Egdracil.png"
+   ],
+   "level": 70,
+   "hp": "8/10",
+   "mp": "7/10",
+   "attack": "6/10",
+   "defense": "7/10",
+   "wisdom": "7/10",
+   "agility": "5/10",
+   "family": "Plant",
+   "abilities": "SleepAir, SuckAll, Vivify",
+   "breeding": "Rosevine x Gigantes",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "Weak",
+   "bang-resist": "Weak",
+   "crack-resist": "Weak",
+   "ice-breath-resist": "Weak",
+   "woosh-resist": "Immune",
+   "rock-resist": "Weak",
+   "zap-resist": "Immune",
+   "water-resist": "Immune",
+   "gigaslash-resist": "Weak",
+   "magic-burst-resist": "Weak",
+   "drain-resist": "Immune",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Weak",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Weak",
+   "decelerate-resist": "Weak",
+   "fizzle-resist": "Immune",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Immune",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "エグドラシル",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8f/DQM2_Yggdrasil.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": [
+  "Norse mythology"
+ ]
+}

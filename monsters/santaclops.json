@@ -1,0 +1,62 @@
+{
+ "name": "Santaclops",
+ "source": "https://dragon-quest.org/w/index.php?title=Santaclops",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ83DSEnemy",
+   "name": "Santaclops",
+   "kanji": "サンタクルス",
+   "romanji": "Santacruz",
+   "hp": 450,
+   "mp": 255,
+   "exp": 800,
+   "gold": 500,
+   "attack": 229,
+   "defense": 102,
+   "agility": 100,
+   "bestiaryNumber": "#305",
+   "family": "Special (Material)",
+   "description": "A spontaneous Xmas transformation of a Hell hopper in a festive mood. Add a Dead Bowdy into the mix, and you've got a truly magical crimbo combo!",
+   "spells": "Bounce; Fizzle; Kaboom",
+   "skills": "None",
+   "locations": "Orkutsk region, at night",
+   "items": "Yggdrasil dew 1/8; Seed of wisdom 1/32",
+   "evasion": "1/4",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "100%",
+   "crack-resist": "0%",
+   "zap-resist": "25%",
+   "flame-resist": "25%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "サンタクルス",
+ "romanji": "Santakuruz",
+ "first_game": "Dragon Quest VIII",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6f/Santaclops_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII",
+  "Dragon Quest VIII 3DS"
+ ],
+ "categories": []
+}

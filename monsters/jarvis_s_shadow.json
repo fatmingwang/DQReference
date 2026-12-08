@@ -1,0 +1,72 @@
+{
+ "name": "Jarvis's shadow",
+ "source": "https://dragon-quest.org/w/index.php?title=Jarvis%27s_shadow",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Jarvis's shadow",
+   "kanji": "デンダのこぶん",
+   "romanji": "Denka no kobun",
+   "bestiaryNumber": "#049",
+   "family": "Elemental",
+   "description": "Jarvis is always berating his bumbling umbral underlings, but all of them are utterly unwavering in their loyalty to him.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e9/Shade_XI_sprite.png"
+   ],
+   "hp": 70,
+   "mp": 9,
+   "attack": 40,
+   "defense": 44,
+   "agility": 35,
+   "exp": 70,
+   "gold": 50,
+   "spells": "Crack; Snooze",
+   "skills": "None",
+   "items": "None",
+   "locations": "The Cryptic Crypt",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "25%",
+   "rock-resist": "25%",
+   "light-resist": "-125%",
+   "dark-resist": "25%",
+   "zap-resist": "25%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "0%",
+   "dazzle-resist": "0%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "0%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "デンダのこぶん",
+ "romanji": "Denda no kobun",
+ "old": "None",
+ "first_game": "DQ11",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/99/DQVIII_Shade.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

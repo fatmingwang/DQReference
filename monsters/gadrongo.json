@@ -1,0 +1,48 @@
+{
+ "name": "Gadrongo",
+ "source": "https://dragon-quest.org/w/index.php?title=Gadrongo",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/06/Gadrongo.png"
+   ],
+   "name": "Gadrongo",
+   "console": "DS",
+   "kanji": "大怪像ガドンゴ",
+   "romanji": "Gadongo the Strange Statue",
+   "hp": 2000,
+   "mp": 255,
+   "attack": 206,
+   "defense": 214,
+   "agility": 138,
+   "experience": 12500,
+   "gold": 3050,
+   "droppedItem": "Ethereal stone (100%)",
+   "skills": "Burning Breath, Heart Breaker",
+   "family": "Beast",
+   "bestiaryNumber": 268,
+   "locations": "Western Wormwood - The Bowhole",
+   "description": "A stalwart soul sealed in a statue and bunged into The Bowhole to test contenders in combat when the time came. Wormwood Creekers once thought the wyrmlight bow and Gadrongo were guises of a spirit who watched over the Wyrmward.",
+   "fire": 75,
+   "wind": 150,
+   "earth": 50,
+   "dark": 125,
+   "petri": 25,
+   "mrdown": 75,
+   "attract": 10
+  }
+ ],
+ "kanji": "大怪像ガドンゴ",
+ "romanji": "Gadongo the Strange Statue",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/14/DQIX_Gadrongo.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest IX bosses"
+ ]
+}

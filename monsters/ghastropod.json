@@ -1,0 +1,58 @@
+{
+ "name": "Ghastropod",
+ "source": "https://dragon-quest.org/w/index.php?title=Ghastropod",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Ghastropod",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1b/Ghastropod_DQVI_SNES.gif"
+   ],
+   "hp": 7,
+   "mp": 0,
+   "exp": 5,
+   "gold": 4,
+   "attack": 13,
+   "defense": 9,
+   "agility": 2,
+   "tameRate": "Na",
+   "bestiaryNumber": 4,
+   "spells": "None",
+   "skills": "None",
+   "items": "Medicinal herb 1/16",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "80%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "0%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "100%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "100%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "100%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "おばけなめくじ",
+ "romanji": "obake namekuji",
+ "old": "Tail-eater",
+ "first_game": "DQ6",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

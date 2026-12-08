@@ -1,0 +1,71 @@
+{
+ "name": "Abject Terror",
+ "source": "https://dragon-quest.org/w/index.php?title=Abject_Terror",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Abject terror",
+   "kanji": "混沌の巨人",
+   "romanji": "Konton no Kyojin",
+   "bestiaryNumber": "#627",
+   "family": "Dragon",
+   "description": "The Luminary's deepest fears made flesh. Appears alongside Darkest Despair in order to drag those who have lost faith in life down into the depths of hell.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2f/Indignus_XI_sprite.png"
+   ],
+   "hp": 7800,
+   "mp": 999,
+   "attack": 650,
+   "defense": 550,
+   "agility": 240,
+   "exp": 6000,
+   "gold": 2000,
+   "spells": "Kacrackle; Zing",
+   "skills": "Blazing Blue Blast (removes all buffs but pep); Becomes pepped up; Falcon Slash; Inferno Slash; Gigathrow; Readies weapon (seven random strikes); War Cry",
+   "items": "None",
+   "locations": "Drustan's Labyrinth",
+   "evasion": "1/64",
+   "fire-resist": "-125%",
+   "ice-resist": "75%",
+   "wind-resist": "75%",
+   "rock-resist": "75%",
+   "light-resist": "-125%",
+   "dark-resist": "75%",
+   "zap-resist": "-125%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "99%",
+   "dazzle-resist": "75%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "75%",
+   "stun-resist": "99%",
+   "stumble-resist": "50%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "混沌の巨人",
+ "romanji": "Konton no Kyojin",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/6/6f/Indignus_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

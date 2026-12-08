@@ -1,0 +1,65 @@
+{
+ "name": "Sorcerer (DQVI)",
+ "source": "https://dragon-quest.org/w/index.php?title=Sorcerer_%28DQVI%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Sorcerer",
+   "kanji": "ようじゅつし",
+   "romanji": "Jutshushi",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9d/Jutsushi.gif"
+   ],
+   "hp": 96,
+   "mp": 30,
+   "exp": 126,
+   "gold": 92,
+   "attack": 72,
+   "defense": 80,
+   "agility": 58,
+   "tameRate": "NA",
+   "bestiaryNumber": 67,
+   "spells": "Frizzle; Oomph",
+   "skills": "Call for Animated armour",
+   "locations": "Murdaw's Keep",
+   "items": "Seed of magic 1/256",
+   "evasion": "0%",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "60%",
+   "woosh-resist": "60%",
+   "zap-resist": "60%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "15%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "60%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ようじゅつし",
+ "romanji": "Jutshushi",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a9/DQVI_DS_Sorcerer.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

@@ -1,0 +1,62 @@
+{
+ "name": "Beastmaster",
+ "source": "https://dragon-quest.org/w/index.php?title=Beastmaster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Beastmaster",
+   "bestiaryNumber": 157,
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/15/Beastmaster_snes.png",
+    "https://dragon-quest.org/w/images/4/4e/Beastmaster_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/a/aa/Beastmaster_ds.png"
+   ],
+   "hp": 180,
+   "mp": 36,
+   "attack": 154,
+   "defense": 155,
+   "agility": 81,
+   "exp": 400,
+   "gold": 110,
+   "tameRate": "1/4",
+   "spells": "Multiheal",
+   "skills": "Call for backup. (Ice-breaker); Weirdest Dance",
+   "item": "Devil armour 1/64",
+   "locations": "Mantleplace; Mt. Zugzwang",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "20%",
+   "drain-resist": "67%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "エビルマスター",
+ "romanji": "Evil Master",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/c/cb/Beastmaster_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

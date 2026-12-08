@@ -1,0 +1,61 @@
+{
+ "name": "Damselfly (DQIV)",
+ "source": "https://dragon-quest.org/w/index.php?title=Damselfly_%28DQIV%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Damselfly",
+   "kanji": "フェアリードラゴン",
+   "romanji": "Fearīdoragon",
+   "bestiaryNumber": 134,
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/25/Damselfly_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/a/a6/Damselfly_ds.png"
+   ],
+   "hp": 123,
+   "mp": 5,
+   "attack": 127,
+   "defense": 145,
+   "agility": 110,
+   "exp": 615,
+   "gold": 390,
+   "spells": "Fuddle",
+   "skills": "Sweet Breath; Weird Dance",
+   "item": "Seed of magic( 1/128)",
+   "locations": "Stairway to Zenithia (DQ4 Chapters 5 & 6); Doorway to Nadiria (DQ4 Chapters 5 & 6); Nadiria (DQ4 Chapters 5 & 6)",
+   "evasion": "1/8",
+   "frizz-resist": "75%",
+   "sizz-resist": "75%",
+   "bang-resist": "0%",
+   "crack-resist": "75%",
+   "woosh-resist": "75%",
+   "zap-resist": "25%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "75%",
+   "fuddle-resist": "100%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "フェアリードラゴン",
+ "romanji": "Fearīdoragon",
+ "old": "Fairy dragon (IV NES)",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

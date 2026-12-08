@@ -1,0 +1,73 @@
+{
+ "name": "Ursa panda",
+ "source": "https://dragon-quest.org/w/index.php?title=Ursa_panda",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Ursa panda",
+   "kanji": "あらくれパンダ",
+   "bestiaryNumber": "#044",
+   "family": "Beast",
+   "description": "Ursa minors that are so obsessed with pandas, they've basically become them. Their unassailable adorableness is their most effective weapon.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/62/Ursa_panda_XI_sprite.png"
+   ],
+   "hp": 1104,
+   "mp": 60,
+   "attack": 163,
+   "defense": 116,
+   "agility": 72,
+   "exp": 1273,
+   "gold": 62,
+   "skills": "Occasionally acts twice.; Becomes Pepped up.; Brutal hit; Plays with a beautiful ball and charms target.",
+   "items": "Ethereal stone (100%); Titan belt 1/8",
+   "locations": "Sniflheim region, first act; The Snærfelt, first act; Mount Huji, second act; The Fierce Forest, third act",
+   "evasion": "N/A",
+   "fire-resist": "-110%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "75%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "0%",
+   "charm-resist": "50%",
+   "beguile-resist": "75%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "あらくれパンダ",
+ "romanji": "Arakure panda",
+ "old": "None",
+ "first_game": "Dragon Quest XI; Dragon Quest X(Retroactively via 4.5's latter half)",
+ "caption": "Artwork from Dragon Quest Monsters Super Light.",
+ "art": [
+  "https://dragon-quest.org/w/images/9/98/DQMSL_Ursa_Panda.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest X",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

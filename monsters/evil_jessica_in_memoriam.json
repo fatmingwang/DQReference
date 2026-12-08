@@ -1,0 +1,39 @@
+{
+ "name": "Evil Jessica in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Evil_Jessica_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Evil Jessica in Memoriam",
+   "kanji": "追憶のゼシカ",
+   "romanji": "Tsuioku no zeshika",
+   "hp": 8850,
+   "mp": "Infinite",
+   "exp": 55555,
+   "gold": 0,
+   "attack": 480,
+   "defense": 138,
+   "agility": 192,
+   "bestiaryNumber": 326,
+   "family": "Special (Q family)",
+   "spells": "Kafrizzle; Kasizzle; Kacrackle; Kaboom; Magic Burst",
+   "skills": "Acts twice per turn.; Bewitching Pose.; Calls for backup. (Shadow in Memoriam); Evil Prayer",
+   "locations": "Memories Lane",
+   "items": "Seed of magic"
+  }
+ ],
+ "kanji": "追憶のゼシカ",
+ "romanji": "Tsuioku no zeshika",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "???",
+  "Dragon Quest VIII bosses"
+ ]
+}

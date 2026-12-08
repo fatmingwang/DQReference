@@ -1,0 +1,36 @@
+{
+ "name": "Octagoon",
+ "source": "https://dragon-quest.org/w/index.php?title=Octagoon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Octagoon",
+   "console": "DS",
+   "experience": 4620,
+   "gold": 110,
+   "droppedItem": "Magic beast hide (common, 1/32) ; Platinum ore (rare, 1/128)",
+   "skills": "(drop rubble on party); (charge full-tilt); Psyche Up",
+   "family": "Beast family",
+   "description": "As strong as steel, and with horns hard enough to hew rocks in two, only the toughest will best these heavyweight beasts.; They might look pretty po-faced, but they're actually rather amiable, even if they do like to live alone in quiet caves.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "アイアンブルドー",
+ "romanji": "Iron Burudō",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f5/DQIX_Octagoon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

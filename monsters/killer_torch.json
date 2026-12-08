@@ -1,0 +1,78 @@
+{
+ "name": "Killer torch",
+ "source": "https://dragon-quest.org/w/index.php?title=Killer_torch",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Killer torch",
+   "kanji": "キラートーチ",
+   "romanji": "Kirātōchi",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a5/DQT_Killer_Torch_icon.png"
+   ],
+   "family": "Inorganic",
+   "role": "Magic",
+   "lvl": 120,
+   "hp": 940,
+   "mp": 367,
+   "move": 2,
+   "attack": 206,
+   "defense": 242,
+   "agility": 440,
+   "wisdom": 380,
+   "weight": 35,
+   "bskill1": "Frizz",
+   "bskill2": "Zammle*",
+   "bskill3": "Magma Blast*",
+   "askill1": "Rage Awakening / Stats Up",
+   "askill2": "Woosh Res +25 / Stats Up",
+   "askill3": "Magma Blast Potency +5% / Stats Up; Frizz-type Spell Potency +10%: Raises Frizz-type spell potency by 10%.",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Magma Blast Potency +5% / Stats Up; Auto MP Regen (S): Restores 4% of max MP at action start.",
+   "lperk1": "Raises Frizz-type spell potency of allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "Max MP +10",
+   "bperk2": "WIS +10",
+   "bperk3": "Magma Blast Potency +2%",
+   "aperk1": "Rage Awakening: Triggers Channel Anger when HP drops to 50% or less, up to 1 time per battle.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Normal",
+   "poison-resist": "Immune",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Half Res",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Half Res",
+   "confusion-resist": "Super Weak",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "キラートーチ",
+ "romanji": "Kirātōchi",
+ "old": "Grim candle",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/08/DQX_Killer_Torch.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

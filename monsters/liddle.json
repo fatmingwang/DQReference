@@ -1,0 +1,33 @@
+{
+ "name": "Liddle",
+ "source": "https://dragon-quest.org/w/index.php?title=Liddle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI",
+   "template": "Enemy",
+   "name": "Liddle",
+   "console": "DS",
+   "hp": 320,
+   "mp": 0,
+   "attack": 55,
+   "defense": 51,
+   "agility": 45,
+   "experience": 305,
+   "gold": 124,
+   "droppedItem": "Boxer shorts",
+   "skills": "Selflessness; Use medicinal herb",
+   "locations": "Hut north of Wellshire"
+  }
+ ],
+ "kanji": "スモック",
+ "romanji": "Smok",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest VI bosses"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "name": "Gold lion",
+ "source": "https://dragon-quest.org/w/index.php?title=Gold_lion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Gold lion",
+   "kanji": "金獅子",
+   "romanji": "Kinshishi",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/48/DQT_Gold_Lion.png"
+   ],
+   "family": "Beast",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 830,
+   "mp": 316,
+   "move": 4,
+   "attack": 516,
+   "defense": 281,
+   "agility": 451,
+   "wisdom": 126,
+   "weight": 35,
+   "bskill1": "Lightning Slash",
+   "bskill2": "Dragon Slash*",
+   "bskill3": "Golden Howl*",
+   "askill1": "Instant Martial Potency Up/Stats Up",
+   "askill2": "Sizz Res +25/Stats Up",
+   "askill3": "Golden Howl Potency +5%/Stats Up; Max HP +20",
+   "askill4": "Crack Res +25/Stats Up",
+   "askill5": "Golden Howl Potency +5%/Stats Up; Determined Offence: Greatly raises damage dealt and raises damage taken for 2 turns at battle start.",
+   "lperk1": "Raises ATK of beast allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "ATK +10",
+   "bperk2": "AGL +15",
+   "bperk3": "Golden Howl Potency +2%",
+   "aperk1": "Instant Martial Potency Up: Raises martial potency/recover for three turns at battle start.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Super Weak",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Immune",
+   "blind-resist": "Half Res",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "金獅子",
+ "romanji": "Kinshishi",
+ "first_game": "DQ10",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/4/48/DQT_Gold_Lion.png"
+ ],
+ "appears_in": [
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Dragon Quest X bosses"
+ ]
+}

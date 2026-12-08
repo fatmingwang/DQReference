@@ -1,0 +1,62 @@
+{
+ "name": "Poltarrrgeist",
+ "source": "https://dragon-quest.org/w/index.php?title=Poltarrrgeist",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Poltarrrgeist",
+   "bestiaryNumber": 193,
+   "hp": 123,
+   "mp": 40,
+   "attack": 130,
+   "defense": 105,
+   "agility": 84,
+   "exp": 350,
+   "gold": 85,
+   "tameRate": "N/A",
+   "spells": "Multiheal",
+   "skills": "Call for backup. (Sea dog)",
+   "item": "Zombie mail 1/32",
+   "locations": "Ocean",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "100%",
+   "cool-breath-resist": "100%",
+   "woosh-resist": "67%",
+   "zap-resist": "67%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "100%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "67%",
+   "drain-resist": "20%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "67%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/47/Poltarrrgeist_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/b/b0/Poltarrrgeist.png"
+   ]
+  }
+ ],
+ "kanji": "キャプテンクック",
+ "romanji": "Captain Cook",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

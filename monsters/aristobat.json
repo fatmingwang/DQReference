@@ -1,0 +1,65 @@
+{
+ "name": "Aristobat",
+ "source": "https://dragon-quest.org/w/index.php?title=Aristobat",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Aristobat",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/74/Stunbat.gif"
+   ],
+   "hp": 113,
+   "mp": 10,
+   "exp": 99,
+   "gold": 82,
+   "attack": 89,
+   "defense": 130,
+   "agility": 84,
+   "tameRate": "Na",
+   "bestiaryNumber": "#088",
+   "spells": "Dazzle; Midheal",
+   "skills": "Paralysis Attack",
+   "locations": "Chateau de Sass region; Dread Realm",
+   "items": "Moonwort bulb 1/32",
+   "evasion": "1/16",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "15%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "こうもりはくしゃく",
+ "romanji": "Koumorihakushaku",
+ "old": "Stunbat",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/ff/Aristobat_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Bats"
+ ]
+}

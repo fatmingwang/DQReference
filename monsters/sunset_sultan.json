@@ -1,0 +1,57 @@
+{
+ "name": "Sunset sultan",
+ "source": "https://dragon-quest.org/w/index.php?title=Sunset_sultan",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Sunset sultan",
+   "hp": 1360,
+   "mp": 430,
+   "attack": 590,
+   "defense": 500,
+   "wisdom": 490,
+   "agility": 430,
+   "bestiary": "#223",
+   "rank": "F",
+   "in-game-description": "These bat-winged monsters are most active at dusk. Watching them fade from view with the setting sun is a surprisingly soul-stirring sight",
+   "talents": "Breath Taker (lv. 1)",
+   "traits": "Agent of Chaos (lv. 1); Magical Moment (lv. 20); Major Downer (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Insult to Injury (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "%0",
+   "dark-resist": "75%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "old": "None",
+ "first_game": "DQM3",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": [
+  "Bats"
+ ]
+}

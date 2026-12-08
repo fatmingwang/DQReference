@@ -1,0 +1,67 @@
+{
+ "name": "Evil Jessica",
+ "source": "https://dragon-quest.org/w/index.php?title=Evil_Jessica",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Evil Jessica",
+   "kanji": "呪われしゼシカ",
+   "romanji": "Cursed Jessica",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/cb/HQDQ8-271.gif"
+   ],
+   "hp": 1970,
+   "mp": 255,
+   "exp": 7800,
+   "gold": 0,
+   "attack": 180,
+   "defense": 138,
+   "agility": 82,
+   "bestiaryNumber": "#271",
+   "description": "Jessica, with her mind enslaved by the evil will of the scepter. Thankfully, the power of Dominico's magic aura restored her to her former self.",
+   "family": "???",
+   "spells": "Kafrizzle; Kasizzle; Kacrackle; Kasnooze",
+   "skills": "Tears the dimension (summons 3 shadows); Sometimes attacks twice per round",
+   "locations": "Arcadia",
+   "items": "None",
+   "evasion": "1/16",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "25%",
+   "woosh-resist": "0%",
+   "crack-resist": "50%",
+   "zap-resist": "0%",
+   "flame-resist": "50%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "呪われしゼシカ",
+ "romanji": "Cursed Jessica",
+ "old": "None",
+ "first_game": "DQ8",
+ "art": [
+  "https://dragon-quest.org/w/images/8/85/Evil_Jessica.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses"
+ ]
+}

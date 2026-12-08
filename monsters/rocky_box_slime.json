@@ -1,0 +1,47 @@
+{
+ "name": "Rocky box slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Rocky_box_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Builders",
+   "template": "DQBEnemy",
+   "name": "Rocky box slime",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7c/Rocky_Box_Slime.png"
+   ],
+   "chapter-1-hp": "14~24",
+   "chapter-1-attack": "8~10",
+   "chapter-1-defense": "8~12",
+   "chapter-1-items": "Small stones (★☆☆), Pumice (★☆☆)",
+   "chapter-1-locations": "Random cliff tops",
+   "chapter-2-hp": "27~32",
+   "chapter-2-attack": "10~12",
+   "chapter-2-defense": "4~8",
+   "chapter-2-items": "Small stones (★☆☆), Pumice (★☆☆)",
+   "chapter-2-locations": "Random cliff tops",
+   "chapter-3-hp": "35~42",
+   "chapter-3-attack": "19~22",
+   "chapter-3-defense": "6~11",
+   "chapter-3-items": "Small stones (★☆☆), Pumice (★☆☆)",
+   "chapter-3-locations": "Random cliff tops",
+   "final-chapter-hp": "11~23",
+   "final-chapter-attack": "22~26",
+   "final-chapter-defense": "2~4",
+   "final-chapter-items": "Small stones (★★☆), Pumice (★☆☆)",
+   "final-chapter-locations": "Random cliff tops"
+  }
+ ],
+ "kanji": "ボックススライム岩",
+ "old": "None",
+ "first_game": "DQB",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7c/Rocky_Box_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

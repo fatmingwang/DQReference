@@ -1,0 +1,38 @@
+{
+ "name": "Darkbird in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Darkbird_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Darkbird in Memoriam",
+   "kanji": "追憶の暗黒鳥",
+   "romanji": "Tsuioku no ankoku tor",
+   "hp": 2500,
+   "mp": "Infinite",
+   "exp": 0,
+   "gold": 0,
+   "attack": 470,
+   "defense": 130,
+   "agility": 198,
+   "bestiaryNumber": 320,
+   "family": "Special (Bird)",
+   "spells": "Multiheal; Kasap",
+   "skills": "Desperate attack; Grabs hold of a Party 8 member. (125% damage)",
+   "locations": "Memories Lane"
+  }
+ ],
+ "kanji": "追憶の暗黒鳥",
+ "romanji": "Tsuioku no ankoku tori",
+ "old": "None",
+ "first_game": "DQ8 (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Birds",
+  "Dragon Quest VIII bosses"
+ ]
+}

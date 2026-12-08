@@ -1,0 +1,61 @@
+{
+ "name": "Fuzzy",
+ "source": "https://dragon-quest.org/w/index.php?title=Fuzzy",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Fuzzy",
+   "kanji": "ぴぴぼう",
+   "romanji": "Pipibou",
+   "hp": 1330,
+   "mp": 460,
+   "attack": 540,
+   "defense": 310,
+   "wisdom": 690,
+   "agility": 520,
+   "bestiary": "#512",
+   "rank": "S",
+   "in-game-description": "These bright and bubbly monsters are always out on location, hunting for talented monster wranglers. Their fluffy fur is said to have the aroma of caramel popcorn",
+   "talents": "Fuzzy Thinker (lv. 1)",
+   "traits": "Strangely Alluring (lv. 1); Bigger Upper (lv. 20); Close Scraper (lv. 40)",
+   "ltraits": "Tactical Commander (lv. 1); Low Heal (lv. 1); Crafty Devil (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "N/A",
+   "fusions": "N/A",
+   "fire-resist": "-25%",
+   "water-resist": "25%",
+   "wind-resist": "-25%",
+   "earth-resist": "50%",
+   "explosion-resist": "-25%",
+   "ice-resist": "0%",
+   "electricity-resist": "50%",
+   "light-resist": "125%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "-25%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "25%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "25%",
+   "poison-resist": "25%",
+   "instant-death-resist": "50%"
+  }
+ ],
+ "kanji": "ぴぴぼう",
+ "romanji": "Pipibou",
+ "old": "None",
+ "first_game": "DQM3",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a7/Fizzy_alternate_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

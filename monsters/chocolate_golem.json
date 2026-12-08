@@ -1,0 +1,62 @@
+{
+ "name": "Chocolate golem",
+ "source": "https://dragon-quest.org/w/index.php?title=Chocolate_golem",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Chocolate golem",
+   "kanji": "チョコゴーレム",
+   "romanji": "Chokogooremu",
+   "hp": 1410,
+   "mp": 310,
+   "attack": 550,
+   "defense": 630,
+   "wisdom": 340,
+   "agility": 440,
+   "bestiary": "#292",
+   "rank": "F",
+   "in-game-description": "Colossi crafted entierly of chocolate. When it's time to seek a mate, they wrap themselves up in big red ribbons before unleashing their most spirited attacks",
+   "talents": "Materialist (lv. 1)",
+   "traits": "Stunning Touch (lv. 1); Strangely Alluring (lv. 20); Ultra Crafty Cragger (lv. 40)",
+   "ltraits": "Tactical Commander (lv. 1); Stunning Skin (lv. 1); Ultra Crafty Stunner (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "0%",
+   "water-resist": "0%",
+   "wind-resist": "-25%",
+   "earth-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "25%",
+   "confusion-resist": "50%",
+   "sleep-resist": "-25%",
+   "paralysis-resist": "25%",
+   "stun-resist": "25%",
+   "poison-resist": "50%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "チョコゴーレム",
+ "romanji": "Chokogooremu",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/1f/DQMSL_Chocolate_Golem.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

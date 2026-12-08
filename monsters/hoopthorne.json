@@ -1,0 +1,70 @@
+{
+ "name": "Hoopthorne",
+ "source": "https://dragon-quest.org/w/index.php?title=Hoopthorne",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Hoopthorne",
+   "kanji": "ラプソンフープ",
+   "romanji": "Rapusonfūpu",
+   "bestiaryNumber": 723,
+   "family": "??? family",
+   "description": "A disgraceful demon that has inherited the powers of a long-forgotten lord of evil. Each of the spheres that surround it contains enough power to lay waste to an entire world.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/68/Hoopthorne_XI_sprite.png"
+   ],
+   "hp": 6000,
+   "mp": 778,
+   "attack": 420,
+   "defense": 700,
+   "agility": 280,
+   "exp": 20000,
+   "gold": 10000,
+   "spells": "Magic Burst",
+   "skills": "Attacks three time (if Orgodelotl dies); Becomes pepped up; Busts out some irresistible moves; Desperate attack; Ferocious Roar; Lullab-Eye; Says a dark prayer (restores MP); Scepter Ball; Siren Spike Strike; Summons a swirling cyclone; Wrath of the Gods",
+   "items": "Godbird sceptre",
+   "locations": "Hall of Remembrance",
+   "evasion": "0/64",
+   "fire-resist": "25%",
+   "ice-resist": "-110%",
+   "wind-resist": "25%",
+   "rock-resist": "25%",
+   "light-resist": "-110%",
+   "dark-resist": "25%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "25%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ラプソンフープ",
+ "romanji": "Rapusonfūpu",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/e/ea/DQXIS_Hoopthorne.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters"
+ ]
+}

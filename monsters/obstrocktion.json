@@ -1,0 +1,44 @@
+{
+ "name": "Obstrocktion",
+ "source": "https://dragon-quest.org/w/index.php?title=Obstrocktion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Obstrocktion",
+   "listNumber": 36,
+   "fieldNotes": "Relatives of the rockbomb, restricted to the Isle of the Fault. Their prodigious proportions prohibit passage. Try as they might, no one can work out why they're always so stony-faced and quarry-some.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/84/Obstrocktion_DQH_series.png"
+   ],
+   "exp": 71,
+   "gold": "63g",
+   "item": "None",
+   "locations": "Only appears during the story-line. The MFamilies is not missable."
+  },
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Obstrocktion",
+   "kanji": "グレートロック",
+   "romaji": "Gurēto rokku",
+   "listNumber": 37,
+   "fieldNotes": "The prodigious proportions of these highly evolved versions of the rockbomb prohibit people from passing. Try as they might, no one can work out why they're always so stony-faced and quarry-some.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/84/Obstrocktion_DQH_series.png"
+   ],
+   "exp": 30,
+   "gold": "63g",
+   "markedVersion": "Yes",
+   "locations": "Story"
+  }
+ ],
+ "old": "n/a",
+ "first_game": "Dragon Quest Heroes",
+ "appears_in": [
+  "Dragon Quest Heroes",
+  "Dragon Quest Heroes II"
+ ],
+ "categories": []
+}

@@ -1,0 +1,40 @@
+{
+ "name": "Scarlet fever",
+ "source": "https://dragon-quest.org/w/index.php?title=Scarlet_fever",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Scarlet Fever",
+   "console": "DS",
+   "hp": 743,
+   "mp": 28,
+   "attack": 429,
+   "defense": 478,
+   "agility": 319,
+   "experience": 5600,
+   "gold": 115,
+   "droppedItem": "Lava lump (common, 1/16); Fire blade (1/128)",
+   "skills": "Blazing Fire breath; Burning Breath; Attacks twice per round",
+   "spells": "None",
+   "family": "Elemental",
+   "bestiaryNumber": 242,
+   "description": "Rivers run dry, animals die, and the grass and trees are burnt to cinders when the scarlet fever walks the land.; ; These hellfire-exhaling horrors are born when souls that cannot rest are engulfed in evil auras. None can rest while they live.",
+   "locations": "Grotto; Brigadoom (quest-only)"
+  }
+ ],
+ "kanji": "エビルフレイム",
+ "romanji": "Evil Flame",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/19/DQIX_Scarlet_Fever.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "Spiny slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Spiny_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Spiny slime",
+   "kanji": "スピンスライム",
+   "romanji": "supin suraimu",
+   "hp": 1360,
+   "mp": 450,
+   "attack": 610,
+   "defense": 540,
+   "wisdom": 410,
+   "agility": 420,
+   "bestiary": "#025",
+   "rank": "E",
+   "in-game-description": "Slimes which somehow managed to grow spines after gobbling down some iffy food. They attack by using their spikes to rotate at rapid speed, like the tops they resemble",
+   "talents": "Fortifier, Defence Booster I, Sleep Suppressor",
+   "traits": "Spiky Skin, Insta-Accel, Tit for Tat",
+   "ltraits": "Tactical Genius, Strong Starter, Parting Gift",
+   "habitat": "Circle of Fortitude, middle & upper echelon; Circle of Temper, middle & upper echelon",
+   "items": "Smelling salts; Quick ring",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "25%",
+   "electricity-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "50%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "スピンスライム",
+ "romanji": "supin suraimu",
+ "first_game": "Dragon Quest Monsters: Caravan Heart",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0c/DQMCH_Spin_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

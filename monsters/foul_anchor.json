@@ -1,0 +1,66 @@
+{
+ "name": "Foul anchor",
+ "source": "https://dragon-quest.org/w/index.php?title=Foul_anchor",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Foul anchor",
+   "kanji": "デッドアンカー",
+   "romanji": "Deddoankā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0d/HQDQ8-252.gif"
+   ],
+   "hp": 47,
+   "mp": 16,
+   "exp": 121,
+   "gold": 33,
+   "attack": 109,
+   "defense": 184,
+   "agility": 68,
+   "bestiaryNumber": 252,
+   "family": "Aquatic",
+   "description": "Fearsome and angry wharf-monsters. Use spells to attack them, as weapons have little or no effect on their tough steel bodies.",
+   "spells": "None",
+   "skills": "Tension-lowering attack; Wind Sickles",
+   "locations": "Ocean",
+   "items": "Iron lance 1/32; Farmer's scythe 1/64",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "woosh-resist": "50%",
+   "crack-resist": "50%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "15%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "0%",
+   "drain-resist": "50%"
+  }
+ ],
+ "kanji": "デッドアンカー",
+ "romanji": "Deddoankā",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/ac/DQVIII_Foul_anchor_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Swords",
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

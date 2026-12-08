@@ -1,0 +1,122 @@
+{
+ "name": "Sabrecat",
+ "source": "https://dragon-quest.org/w/index.php?title=Sabrecat",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Sabrecat",
+   "kanji": "サーベルウルフ",
+   "romanji": "Sāberu Urufu",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/1/1b/DQII_Saber-tiger.png"
+     ],
+     "hp": 25,
+     "mp": 0,
+     "exp": 40,
+     "gold": 55,
+     "attack": 70,
+     "defense": 20,
+     "agility": 48,
+     "spells": "Acts twice per turn.; Desperate attack",
+     "locations": "Sanctum region; Dragonlord's Castle; Lighthouse",
+     "item": "Copper sword 1/16",
+     "evasion": "5/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "3/7",
+     "snooze-resist": "2/7",
+     "thwack-resist": "2/7",
+     "fizzle-resist": "7/7",
+     "kasap-resist": "2/7"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/2/26/DQII_Sabertiger.png",
+      "https://dragon-quest.org/w/images/5/5f/DQII_Saber_tiger.png",
+      "https://dragon-quest.org/w/images/6/68/DQII_Sabrecat.png",
+      "https://dragon-quest.org/w/images/6/6d/Sabrecat_%28II%29_Erdrick_Trilogy_Switch.png"
+     ],
+     "hp": 25,
+     "mp": 0,
+     "exp": 45,
+     "gold": 55,
+     "attack": 70,
+     "defense": 20,
+     "agility": 42,
+     "spells": "Acts twice per turn.; Desperate attack",
+     "locations": "Sanctum region; Dragonlord's Castle; Lighthouse",
+     "item": "Copper sword 1/16",
+     "evasion": "5/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "2/7",
+     "snooze-resist": "1/7",
+     "thwack-resist": "2/7",
+     "fizzle-resist": "7/7",
+     "kasap-resist": "0/7"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Sabrecat",
+   "kanji": "サーベルウルフ",
+   "romanji": "Sāberu Urufu",
+   "bestiaryNumber": "#102",
+   "family": "Beast",
+   "description": "Though incredibly curious by nature, sabrecats are also easily bored―except when it comes to claw-sharpening, which they're completely obsessed with",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5c/Sabrecat_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 105,
+   "mp": 8,
+   "exp": 334,
+   "gold": 18,
+   "attack": 158,
+   "defense": 187,
+   "agility": 74,
+   "spells": "N/A",
+   "skills": "Critical Hit; War Cry",
+   "item": "Antidotal herb (1/64)",
+   "steal": "Strong medicine (1/8)",
+   "locations": "Burrowell region",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "0%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "サーベルウルフ",
+ "romanji": "Sāberu Urufu",
+ "old": "Saber Tiger (NES); SaberTger (GBC)",
+ "first_game": "Dragon Quest II",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/af/SaberTigerArt.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II",
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": []
+}

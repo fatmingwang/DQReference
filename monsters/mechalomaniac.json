@@ -1,0 +1,61 @@
+{
+ "name": "Mechalomaniac",
+ "source": "https://dragon-quest.org/w/index.php?title=Mechalomaniac",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Mechalomaniac",
+   "kanji": "エビルフランケン",
+   "romanji": "Ebirufuranken",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5c/Evilfranken.gif"
+   ],
+   "hp": 720,
+   "mp": 30,
+   "exp": 846,
+   "gold": 96,
+   "attack": 340,
+   "defense": 200,
+   "agility": 120,
+   "tameRate": "NA",
+   "bestiaryNumber": 166,
+   "spells": "Dazzle",
+   "skills": "Backdraft; Gust Slash; Tongue Bashing; Wind Sickles; Will target ally with lowest HP",
+   "locations": "Fungeon",
+   "items": "Flail of destruction 1/4096",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "60%",
+   "bang-resist": "25%",
+   "crack-resist": "100%",
+   "woosh-resist": "60%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "100%",
+   "poison-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "100%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "エビルフランケン",
+ "romanji": "Ebirufuranken",
+ "old": "None",
+ "first_game": "DQ6",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

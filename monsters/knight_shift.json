@@ -1,0 +1,66 @@
+{
+ "name": "Knight shift",
+ "source": "https://dragon-quest.org/w/index.php?title=Knight_shift",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Knight shift",
+   "kanji": "モシャスナイト",
+   "romanji": "Moshasu naito",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7b/Disguiser_DQVII_PSX.gif"
+   ],
+   "hp": 315,
+   "mp": 100,
+   "exp": "268 (PS1); 402 (3DS)",
+   "gold": "92 (PS1); 138 (3DS)",
+   "attack": 181,
+   "defense": 150,
+   "agility": 105,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#200",
+   "spells": "Morph",
+   "skills": "Desperate attack",
+   "locations": "Roamer Encampment region (present); Cathedral of Blight region; Cathedral of Blight (water and wind areas); Cave to Another World; Cave to Yet Another World",
+   "items": "Cautery sword 1/64",
+   "evasion": "2/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "50%",
+   "burning-breath-resist": "100%",
+   "army-resist": "50%"
+  }
+ ],
+ "kanji": "モシャスナイト",
+ "romanji": "[[Morph",
+ "old": "Disguiser",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c4/DQVII_Disguiser.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon"
+ ],
+ "categories": []
+}

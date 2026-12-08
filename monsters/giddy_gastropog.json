@@ -1,0 +1,41 @@
+{
+ "name": "Giddy gastropog",
+ "source": "https://dragon-quest.org/w/index.php?title=Giddy_gastropog",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Giddy Gastropog",
+   "console": "DS",
+   "hp": 90,
+   "mp": 15,
+   "attack": 104,
+   "defense": 140,
+   "agility": 50,
+   "experience": 580,
+   "gold": 100,
+   "droppedItem": "Toad oil (common, 1/8); Silver bracelets (rare, 1/64)",
+   "skills": "Defending Champion",
+   "spells": "Fuddle",
+   "family": "Bug",
+   "bestiaryNumber": 109,
+   "description": "Strange snails that are fond of Fuddle. They're darned durable, and entirely untouchable when they shrink into their shells.; ; They have to watch their backs constantly, as gastropogs are always trying to pinch their slightly snazzier shells.",
+   "locations": "Urdus Marshland; Pluvi Isle; Grotto"
+  }
+ ],
+ "kanji": "メダパニつむり",
+ "romanji": "[[Fuddle",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/ce/Giddy_Gastropog.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

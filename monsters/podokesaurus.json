@@ -1,0 +1,60 @@
+{
+ "name": "Podokesaurus",
+ "source": "https://dragon-quest.org/w/index.php?title=Podokesaurus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Podokesaurus",
+   "kanji": "はしりとかげ",
+   "romanji": "Hashiritokage",
+   "bestiaryNumber": 103,
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ef/Podokesaurus_DQIV_NES.png",
+    "https://dragon-quest.org/w/images/e/ea/Podokesaurus_ds.png"
+   ],
+   "hp": 114,
+   "mp": 36,
+   "attack": 98,
+   "defense": 40,
+   "agility": 74,
+   "exp": 270,
+   "gold": 81,
+   "spells": "Multiheal",
+   "skills": "Occasionally acts twice per turn",
+   "item": "Seed of agility( 1/64)",
+   "locations": "Briny Lair; Colossus; Summoned by Wyvern",
+   "evasion": "1/32",
+   "frizz-resist": "75%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "75%",
+   "fuddle-resist": "75%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "はしりとかげ",
+ "romanji": "Hashiritokage",
+ "old": "Pokodesaur (IV NES)",
+ "first_game": "DQ4",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3f/DQIV_DS_Podokesaurus.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

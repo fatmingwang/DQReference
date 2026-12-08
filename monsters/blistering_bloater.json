@@ -1,0 +1,70 @@
+{
+ "name": "Blistering bloater",
+ "source": "https://dragon-quest.org/w/index.php?title=Blistering_bloater",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Blistering bloater",
+   "kanji": "ファイヤーケロッグ",
+   "romanji": "Faiyā keroggu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e7/Flametoad.gif"
+   ],
+   "hp": 155,
+   "mp": 0,
+   "exp": "85 (PS1); 128 (3DS)",
+   "gold": "42 (PS1); 63 (3DS)",
+   "attack": 95,
+   "defense": 87,
+   "agility": 67,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#128",
+   "spells": "None",
+   "skills": "Flame Breath",
+   "locations": "Malign Shrine; Nottagen (after the Demon King's resurrection)",
+   "items": "Turban 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "50%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ファイヤーケロッグ",
+ "romanji": "Faiyā keroggu",
+ "old": "FlameToad",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9b/DQVII_FlameToad.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

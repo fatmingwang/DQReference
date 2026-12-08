@@ -1,0 +1,65 @@
+{
+ "name": "Petiteel",
+ "source": "https://dragon-quest.org/w/index.php?title=Petiteel",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Petiteel",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ee/Petiteel.png"
+   ],
+   "level": 35,
+   "hp": "5/10",
+   "mp": "6/10",
+   "attack": "7/10",
+   "defense": "5/10",
+   "wisdom": "6/10",
+   "agility": "5/10",
+   "family": "Water",
+   "in-game-description": "Small, slippery and hard to hit.",
+   "abilities": "Speed, Ramming, TwinHits",
+   "habitat": "Sea World",
+   "breeding": "Water family x Slime family",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "None",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "None",
+   "rock-resist": "None",
+   "zap-resist": "None",
+   "water-resist": "Strong",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "None",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "None",
+   "poison-resist": "Immune",
+   "paralysis-resist": "Strong",
+   "fuddle-resist": "None",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "None",
+   "sap-resist": "None",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Weak",
+   "stun-resist": "None",
+   "ban-dance-resist": "None",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "プチイール",
+ "romanji": "puchi īru",
+ "old": "Petiteel",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Aquatics",
+  "Articles with content from Wikia"
+ ]
+}

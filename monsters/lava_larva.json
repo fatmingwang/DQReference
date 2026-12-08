@@ -1,0 +1,60 @@
+{
+ "name": "Lava larva",
+ "source": "https://dragon-quest.org/w/index.php?title=Lava_larva",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Lava larva",
+   "bestiaryNumber": 20,
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/15/Larvaking.gif",
+    "https://dragon-quest.org/w/images/9/94/Lavalarva_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/c/c2/Lava_larva.png"
+   ],
+   "hp": 50,
+   "mp": 0,
+   "attack": 26,
+   "defense": 17,
+   "agility": 19,
+   "exp": 17,
+   "gold": 10,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Fire Breath",
+   "item": "Medicinal herb 1/8",
+   "locations": "Dwarf's Den",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "67%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "ラーバキング",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

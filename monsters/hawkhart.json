@@ -1,0 +1,59 @@
+{
+ "name": "Hawkhart",
+ "source": "https://dragon-quest.org/w/index.php?title=Hawkhart",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "variant": "Dragon Quest Monsters: Joker",
+   "name": "Hawkhart",
+   "family": "Incarni",
+   "rank": "???",
+   "description": "A divine bird who can command the element of fire.",
+   "weapons": "Swords, Spears, Axes, Claws, Staves",
+   "traits": "Psycho",
+   "resistances": "Vulnerable to Water, Healed by Fire, Fizzleproof",
+   "skill": "Hawkhart",
+   "location": "Xeroph Isle",
+   "breeding chart": "Incarnus x Demon family rank B or lower"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Dragon Quest Monsters: Joker 2",
+   "name": "Hawkhart",
+   "family": "???",
+   "rank": "???",
+   "size": "S",
+   "weapons": "Swords, Axes, Spears, Claws, Staves",
+   "traits": "Psycho, Hit Squad",
+   "resistances": "Vulnerable to Zam, Immune to Fizzle",
+   "skill": "Hawkhart",
+   "location": "-",
+   "breeding chart": "Incarnus x Demon family (rank A or lower)"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Hawkhart",
+   "console": "DS",
+   "hp": 820,
+   "mp": 400,
+   "bestiaryNumber": 413
+  }
+ ],
+ "kanji": "ガルハート",
+ "romanji": "Gulheart",
+ "first_game": "Dragon Quest Monsters: Joker",
+ "caption": "Artwork by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e0/Hawkhart.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2"
+ ],
+ "categories": []
+}

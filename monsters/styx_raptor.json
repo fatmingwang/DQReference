@@ -1,0 +1,78 @@
+{
+ "name": "Styx raptor",
+ "source": "https://dragon-quest.org/w/index.php?title=Styx_raptor",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Styx raptor",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8e/Styx_raptor_DQTR_portrait.jpg"
+   ],
+   "treasure": 3,
+   "safekeeping": "90%",
+   "bestiaryNumber": "#45",
+   "family": "Bird",
+   "trivia": "Flying assassin, an omen of death; With claws lighting quick they will steal your last breath; When they swoop for their prey, nothing ever gets left",
+   "habitats": "The Wingswept Moors; The Snarl",
+   "hp1": 44,
+   "mp1": 12,
+   "strength1": 24,
+   "defence1": 12,
+   "deftness1": 14,
+   "magic1": 11,
+   "hp2": 587,
+   "mp2": 480,
+   "strength2": 430,
+   "defence2": 377,
+   "deftness2": 500,
+   "magic2": 350,
+   "ability1": "Beaky Bullet",
+   "ability2": "In a Flap",
+   "ability3": "Mercurial Claws",
+   "ability4": "Sundown Slash",
+   "ability5": "Thin Air",
+   "ability6": "Whirlwing",
+   "daname": "Spin Cyclone",
+   "target": "Area",
+   "element": "Wind",
+   "trait1": "Daredevil",
+   "trait2": "Glutton for Punishment",
+   "trait3": "Lone Wolf",
+   "trait4": "Restless Heart",
+   "trait5": "Slippery Devil",
+   "fire-resist": "Normal",
+   "water-resist": "Normal",
+   "wind-resist": "Very strong",
+   "earth-resist": "Normal",
+   "explosion-resist": "Normal",
+   "ice-resist": "Quite strong",
+   "electricity-resist": "Weak",
+   "gravity-resist": "Normal",
+   "light-resist": "Weak",
+   "dark-resist": "Strong",
+   "slash-resist": "Normal",
+   "impact-resist": "Normal",
+   "piercing-resist": "Weak",
+   "sleep-resist": "Quite strong",
+   "stun-resist": "Quite strong",
+   "poison-resist": "Normal",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "デスレイブン",
+ "romanji": "Desrabun",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/49/Styx_raptor_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

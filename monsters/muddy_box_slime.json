@@ -1,0 +1,35 @@
+{
+ "name": "Muddy box slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Muddy_box_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Builders",
+   "template": "DQBEnemy",
+   "name": "Muddy box slime",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/96/Muddy_Box_Slime.png"
+   ],
+   "chapter-2-hp": "26~32",
+   "chapter-2-attack": "10~13",
+   "chapter-2-defense": "4~8",
+   "chapter-2-items": "Mossy earth (★★☆), Pot (★☆☆)",
+   "chapter-3-hp": "21~24",
+   "chapter-3-attack": "12~14",
+   "chapter-3-defense": "4~8",
+   "chapter-3-items": "Mossy earth (★★☆), Pot (★☆☆)"
+  }
+ ],
+ "kanji": "ボックススライム土",
+ "old": "None",
+ "first_game": "DQB",
+ "art": [
+  "https://dragon-quest.org/w/images/9/96/Muddy_Box_Slime.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

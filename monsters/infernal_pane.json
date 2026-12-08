@@ -1,0 +1,59 @@
+{
+ "name": "Infernal pane",
+ "source": "https://dragon-quest.org/w/index.php?title=Infernal_pane",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Infernal Pane",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ec/Infernalpane_DQVI_SNES.gif"
+   ],
+   "hp": 408,
+   "mp": 30,
+   "exp": 696,
+   "gold": 156,
+   "attack": 115,
+   "defense": 188,
+   "agility": 150,
+   "bestiaryNumber": 113,
+   "spells": "Morph",
+   "skills": "Dazzleflash",
+   "locations": "Mortamor's Dreadlair; Fungeon 6",
+   "items": "Silver cuirass 1/128",
+   "evasion": "0%",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "bang-resist": "100%",
+   "crack-resist": "100%",
+   "woosh-resist": "100%",
+   "zap-resist": "25%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "50%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "100%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "100%",
+   "cool-breath-resist": "100%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "のろいのカガミ",
+ "romanji": "Cursed Mirror",
+ "old": "None",
+ "first_game": "DQ6",
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

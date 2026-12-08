@@ -1,0 +1,66 @@
+{
+ "name": "Shadow in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Shadow_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Shadow in Memoriam",
+   "kanji": "追憶のシャドー",
+   "romanji": "Tsuioku no shadō",
+   "hp": 1640,
+   "mp": "Infinite",
+   "exp": 0,
+   "gold": 0,
+   "attack": 495,
+   "defense": 172,
+   "agility": 176,
+   "bestiaryNumber": "#327",
+   "family": "Special (Elemental)",
+   "description": "An extra in the eleventh challenge you encounter down Memories Lane, this shadow is never far behind Evil Jessica, but only manages physical attacks in the main.",
+   "spells": "None",
+   "skills": "Desperate attack; C-c-cold Breath",
+   "locations": "Memories Lane",
+   "items": "None",
+   "evasion": "1/16",
+   "attack-resist": "60%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "flame-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "100%",
+   "crack-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "zap-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "0%",
+   "drain-resist": "0%"
+  }
+ ],
+ "kanji": "追憶のシャドー",
+ "romanji": "Tsuioku no shadō",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a1/DQVIII_Shadow_in_Memoriam.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Elementals"
+ ]
+}

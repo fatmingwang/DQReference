@@ -1,0 +1,59 @@
+{
+ "name": "Preying manta",
+ "source": "https://dragon-quest.org/w/index.php?title=Preying_manta",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Preying manta",
+   "kanji": "さつじんえい",
+   "romanji": "Satsujin'ei",
+   "bestiaryNumber": 179,
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/04/Preyingmanta_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/4/42/Preying_manta_ds.png"
+   ],
+   "hp": 40,
+   "mp": 0,
+   "attack": 50,
+   "defense": 45,
+   "agility": 23,
+   "exp": 70,
+   "gold": 24,
+   "spells": "None",
+   "skills": "Calls for backup",
+   "item": "Seed of life( 1/64)",
+   "locations": "Ocean south of Casabranca (DQ4 Chapters 5 & 6)",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "25%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "75%",
+   "sap-resist": "75%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "さつじんえい",
+ "romanji": "Satsujin'ei",
+ "old": "Guzzle ray",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4e/PreyingMantaArt.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": []
+}

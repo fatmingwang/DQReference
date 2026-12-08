@@ -1,0 +1,78 @@
+{
+ "name": "Platypunk the Sage",
+ "source": "https://dragon-quest.org/w/index.php?title=Platypunk_the_Sage",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Platypunk the Sage",
+   "kanji": "セージももんじゃ",
+   "romanji": "Sēji momonja",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/33/DQT_Platypunk_the_Sage.png"
+   ],
+   "family": "Beast",
+   "role": "Magic",
+   "lvl": 120,
+   "hp": 1107,
+   "mp": 390,
+   "move": "2-3",
+   "attack": 207,
+   "defense": 242,
+   "agility": 457,
+   "wisdom": 397,
+   "weight": 35,
+   "bskill1": "Magic Dawn",
+   "bskill2": "Shimmering Heat*",
+   "bskill3": "Dark Blaze*",
+   "askill1": "Move +1/Stats Up",
+   "askill2": "Woosh Res +25/Stats Up",
+   "askill3": "Dark Blaze Potency +5%/Stats Up; Helpful Cock-a-doodle-doo: Cures with Cock-a-doodle-doo if any is put to sleep by an enemy within a 1 to 3-space range up to four times per battle.",
+   "askill4": "Zam Res +25/Stats Up",
+   "askill5": "Dark Blaze Potency +5%/Stats Up; Max HP +30",
+   "lperk1": "Raises Sizz-type spell potency of allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "Max MP +10",
+   "bperk2": "WIS +10",
+   "bperk3": "Dark Blaze Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Immune",
+   "poison-resist": "Super Weak",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Half Res",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "セージももんじゃ",
+ "romanji": "Sēji momonja",
+ "old": "None",
+ "first_game": "DQMJ3",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/3/33/DQT_Platypunk_the_Sage.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

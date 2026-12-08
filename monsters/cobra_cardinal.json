@@ -1,0 +1,37 @@
+{
+ "name": "Cobra cardinal",
+ "source": "https://dragon-quest.org/w/index.php?title=Cobra_cardinal",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Main series",
+   "name": "Cobra cardinal",
+   "console": "DS",
+   "hp": 236,
+   "mp": 90,
+   "attack": 163,
+   "defense": 198,
+   "agility": 160,
+   "experience": 2180,
+   "gold": 184,
+   "droppedItem": "Fizzle-retardant blouse (common, 1/128); Elfin elixir (rare, 1/256)",
+   "spells": "Kasnooze; Kazing; Zammle",
+   "family": "Demon",
+   "bestiaryNumber": 197,
+   "description": "Masters of most forms of magic, who are admired by many monsters, and cause chaos with Kazing, Kasnooze and Zammle.; They like to joke that studying all the spells in the world takes a lot of 'cobrains' because it's 'cardinally hard'.",
+   "locations": "Realm of the Mighty; Eastern Stornway (island); Western Coffinwell (outside tower); Grotto"
+  }
+ ],
+ "kanji": "じごくのメンドーサ",
+ "romanji": "jigoku no mendōsa",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Demons",
+  "Snakes"
+ ]
+}

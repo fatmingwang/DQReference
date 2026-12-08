@@ -1,0 +1,60 @@
+{
+ "name": "Chocolate whisp",
+ "source": "https://dragon-quest.org/w/index.php?title=Chocolate_whisp",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Chocolate whisp",
+   "kanji": "チョコホイップ",
+   "romanji": "Chyoko hoippu",
+   "hp": 1350,
+   "mp": 540,
+   "attack": 490,
+   "defense": 350,
+   "wisdom": 610,
+   "agility": 510,
+   "bestiary": "#452",
+   "rank": "E",
+   "in-game-description": "This chocolatey chap has both creaminess and sponginess to spare. Its favorutie prank is substituting ingredients one by one until all that's left is chocolate",
+   "talents": "Outlaw (lv. 1)",
+   "traits": "Detox (lv. 1); Naked Ambition (lv. 20); Bigger Upper (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Rando-Mister (lv. 1); Collective Punishment (lv. 60)",
+   "habitat": "Circle of Indulgence - Upper Echelon ()",
+   "items": "Sage's elixir (Common); Seed of agility (Rare)",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "25%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "-25%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "0%",
+   "stun-resist": "0%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "チョコホイップ",
+ "romanji": "Chyoko hoippu",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/2/2f/Chocolate_whisp_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

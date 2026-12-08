@@ -1,0 +1,22 @@
+{
+ "name": "DrakMachine",
+ "source": "https://dragon-quest.org/w/index.php?title=DrakMachine",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "kanji": "ドラゴンマシン",
+ "romanji": "doragon mashin (Dragon Machine)",
+ "first_game": "DQMCH",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e7/DQMTW3D_DrakMachine.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Dragons"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "name": "Wyatt",
+ "source": "https://dragon-quest.org/w/index.php?title=Wyatt",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Wyatt",
+   "kanji": "ナプト",
+   "romanji": "Naputo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/98/DQVII_Hellguard.png"
+   ],
+   "hp": 270,
+   "mp": 30,
+   "exp": 280,
+   "gold": 70,
+   "attack": 80,
+   "defense": 55,
+   "agility": 95,
+   "tameRate": "N/a",
+   "bestiaryNumber": "Unnumbered boss",
+   "spells": "None",
+   "skills": "Occasionally acts twice per turn; Roundhouse Kick; Wind Sickles; Knuckle Sandwich",
+   "locations": "Allblades Arena",
+   "items": "N/a",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "50%",
+   "drain-resist": "0%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "ナプト",
+ "romanji": "Naputo",
+ "old": "Naputo",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3e/DQVII_Wight_Prowler.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest VII bosses"
+ ]
+}

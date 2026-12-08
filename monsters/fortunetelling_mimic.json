@@ -1,0 +1,21 @@
+{
+ "name": "Fortunetelling mimic",
+ "source": "https://dragon-quest.org/w/index.php?title=Fortunetelling_mimic",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "kanji": "おみくじミミック",
+ "romanji": "Omikuji mimikku",
+ "old": "Lucky lurker",
+ "first_game": "Dragon Quest Monsters: Super Light",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b8/DQT_Fortunetelling_Mimic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Walk"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

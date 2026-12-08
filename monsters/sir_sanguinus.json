@@ -1,0 +1,53 @@
+{
+ "name": "Sir Sanguinus",
+ "source": "https://dragon-quest.org/w/index.php?title=Sir_Sanguinus",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "bestiaryNumber": 288,
+   "name": "Sir Sanguinus",
+   "family": "Zombie",
+   "hp": 5200,
+   "mp": 255,
+   "attack": 319,
+   "defense": 377,
+   "agility": 182,
+   "experience": 40000,
+   "gold": 1537,
+   "droppedItem": "Sacred armour (5%); Brain drainer (2%); Crimson boots (steal)",
+   "description": "A crimson crusader who spurs his steed ever onward in search of victims in whose blood he can bathe.; Not just his armour, but his body itself is built of blood, and he uses the claret of those he kills to strengthen his sanguine self.",
+   "fire": 150,
+   "ice": 50,
+   "blast": 150,
+   "dark": 50,
+   "light": 100,
+   "drnmp": 100,
+   "dazzle": 50,
+   "fizzle": 50,
+   "petri": 50,
+   "charm": 15,
+   "blunt": 75,
+   "sap": 50,
+   "decelerate": 75,
+   "mrdown": 50,
+   "spells": "Kacrack",
+   "skills": "Multithrust, Disruptive Wave, Magic Barrier, Attacks twice per round"
+  }
+ ],
+ "kanji": "ブラッドナイト",
+ "romanji": "Blood Knight",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f8/Sir_Sanguinus.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

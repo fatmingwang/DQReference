@@ -1,0 +1,68 @@
+{
+ "name": "Darkest Despair",
+ "source": "https://dragon-quest.org/w/index.php?title=Darkest_Despair",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Darkest despair",
+   "kanji": "絶望の巨人",
+   "romanji": "Zetsubō no Kyojin",
+   "bestiaryNumber": "#673",
+   "family": "Dragon",
+   "description": "The Luminary's fear of failure made flesh. Appears alongside Abject Terror in order to drag those who have lost faith in life down into the depths of hell.",
+   "hp": 4200,
+   "mp": 999,
+   "attack": 650,
+   "defense": 550,
+   "agility": 120,
+   "exp": 6000,
+   "gold": 2000,
+   "spells": "Kazammle; Kazing (3DS & S edition 2D); Zing (All 3D versions)",
+   "skills": "Blazing Blue Blast; Becomes pepped up; Defends; Falcon Slash; Gigathrow; Inferno Slash; Seven random physical strikes; War Cry",
+   "items": "None",
+   "locations": "Drustan's Labyrinth",
+   "evasion": "N/A",
+   "fire-resist": "75%",
+   "ice-resist": "-125%",
+   "wind-resist": "-125%",
+   "rock-resist": "-125%",
+   "light-resist": "75%",
+   "dark-resist": "75%",
+   "zap-resist": "75%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "99%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "75%",
+   "stun-resist": "99%",
+   "stumble-resist": "50%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "絶望の巨人",
+ "romanji": "Zetsubō no Kyojin",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses"
+ ]
+}

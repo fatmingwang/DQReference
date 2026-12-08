@@ -1,0 +1,62 @@
+{
+ "name": "Devilfish",
+ "source": "https://dragon-quest.org/w/index.php?title=Devilfish",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Devilfish",
+   "kanji": "たこまじん",
+   "romanji": "Takomajin",
+   "bestiaryNumber": 182,
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/60/Devilfish_nes.png",
+    "https://dragon-quest.org/w/images/6/67/Devilfish_ds.png"
+   ],
+   "hp": 120,
+   "mp": 0,
+   "attack": 53,
+   "defense": 12,
+   "agility": 29,
+   "exp": 120,
+   "gold": 72,
+   "spells": "None",
+   "skills": "Acts twice per turn; Cool Breath",
+   "item": "Hunter's bow( 1/128)",
+   "locations": "Ocean near Zamoksva; Ocean near Havre Léon",
+   "evasion": "0/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "25%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "たこまじん",
+ "romanji": "Takomajin",
+ "old": "Giant Octapod (DQ IV NES)",
+ "first_game": "Dragon Quest IV",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f2/Devilfish_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Cephalopods"
+ ]
+}

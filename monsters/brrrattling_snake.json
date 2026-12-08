@@ -1,0 +1,62 @@
+{
+ "name": "Brrrattling snake",
+ "source": "https://dragon-quest.org/w/index.php?title=Brrrattling_snake",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Brrattling snake",
+   "bestiaryNumber": 29,
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8a/Brrrattling_snake_snes.png",
+    "https://dragon-quest.org/w/images/c/c3/Brrrattlingsnake_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/7/75/Brrrattlingsnake_DQV_DS.png"
+   ],
+   "hp": 29,
+   "mp": 0,
+   "attack": 30,
+   "defense": 31,
+   "agility": 22,
+   "exp": 22,
+   "gold": 12,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Cool Breath",
+   "item": "Bone stake 1/32",
+   "locations": "Winter Palace; Ancient Ruins",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "67%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "67%",
+   "zap-resist": "67%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "カパーラナーガ",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7e/Brrrattling_snake_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Snakes"
+ ]
+}

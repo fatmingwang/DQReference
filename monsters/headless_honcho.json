@@ -1,0 +1,74 @@
+{
+ "name": "Headless honcho",
+ "source": "https://dragon-quest.org/w/index.php?title=Headless_honcho",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "variant": "Dragon Quest XI",
+   "name": "Headless Honcho",
+   "kanji": "ゾンビ師団長",
+   "romanji": "Zonbi shidanchō",
+   "bestiaryNumber": "#211",
+   "family": "Undead",
+   "description": "Headless commanders in the army of a certain Spectral Sentinel who keep their underlings in line with judicious use of their massive morning stars.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5e/Headless_hunter_XI_sprite.png"
+   ],
+   "hp": 690,
+   "mp": 30,
+   "attack": 143,
+   "defense": 156,
+   "agility": 75,
+   "exp": 3300,
+   "gold": 2500,
+   "spells": "None",
+   "skills": "Blocks attacks with its shield; Desperate attack; Becomes Pepped up; Swings its weapon with reckless abandon (three random attacks on party members at 60% damage each); Lets out a blood-curdling whinny (damages entire party and can stun); Air Pollution",
+   "items": "N/a",
+   "locations": "Heliodor Region (second act)",
+   "evasion": "N/a",
+   "fire-resist": "-150%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "-125%",
+   "dark-resist": "25%",
+   "zap-resist": "-125%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "50%",
+   "fuddle-resist": "50%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "0%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ゾンビ師団長",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fe/DQXI_Headless_Hunter.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters",
+  "Zombie family"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "name": "Neo Dragonlord",
+ "source": "https://dragon-quest.org/w/index.php?title=Neo_Dragonlord",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "LordDraco",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1b/Lorddraco.png"
+   ],
+   "level": 80,
+   "hp": "6/10",
+   "mp": "10/10",
+   "attack": "7/10",
+   "defense": "6/10",
+   "wisdom": "6/10",
+   "agility": "7/10",
+   "family": "???",
+   "in-game-description": "DracoLord's, form when enraged",
+   "abilities": "Bolt, Focus, HellBlast",
+   "breeding": "DracoLord (Dragon) x Orligon",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Strong",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "Weak",
+   "drain-resist": "Immune",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Immune",
+   "paralysis-resist": "Immune",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Immune",
+   "dazzle-resist": "Immune",
+   "sap-resist": "Immune",
+   "decelerate-resist": "Immune",
+   "fizzle-resist": "Immune",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Immune",
+   "curse-resist": "Immune"
+  }
+ ],
+ "kanji": "しん・りゅうおう",
+ "romanji": "Shin Ryūō",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f0/DQM2_3DS_Neo_Dragonlord.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragons",
+  "Final forms"
+ ]
+}

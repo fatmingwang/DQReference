@@ -1,0 +1,77 @@
+{
+ "name": "Halloween king",
+ "source": "https://dragon-quest.org/w/index.php?title=Halloween_king",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "variant": "Dragon Quest Tact",
+   "name": "Halloween king",
+   "kanji": "ハロウィンキング",
+   "romanji": "Harou~inkingu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3e/DQT_Halloween_King.png"
+   ],
+   "family": "Slime",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1158,
+   "mp": 428,
+   "move": 2,
+   "attack": 322,
+   "defense": 322,
+   "agility": 376,
+   "wisdom": 120,
+   "weight": 35,
+   "bskill1": "Ironclad Defence",
+   "bskill2": "Sweet Drop*",
+   "bskill3": "Halloween Press*",
+   "askill1": "Happy Halloween! / Stats Up",
+   "askill2": "Bang Res +25 / Stats Up",
+   "askill3": "Halloween Press Potency +5% / Stats Up; Stun Success Rate +5%",
+   "askill4": "Zap Res +25 / Stats Up",
+   "askill5": "Halloween Press Potency +5% / Stats Up; Stun Success Rate +5%",
+   "lperk1": "Raises martial potency of slime allies, including himself, by 10% in a 5x5 square around him.",
+   "bperk1": "Max HP +20",
+   "bperk2": "Max MP +10",
+   "bperk3": "Halloween Press Potency +2%",
+   "aperk1": "Happy Halloween!: Occasionally follows up with Sweet Drop if attack target is within follow-up range when attacking.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Super Weak",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Immune",
+   "curse-resist": "Half Res",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "ハロウィンキング",
+ "romanji": "Harou~inkingu",
+ "first_game": "DQStars",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3e/DQT_Halloween_King.png"
+ ],
+ "appears_in": [
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest Tact bosses",
+  "Dragon Quest Tact monsters",
+  "Slimes"
+ ]
+}

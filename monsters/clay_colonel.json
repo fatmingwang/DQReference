@@ -1,0 +1,61 @@
+{
+ "name": "Clay colonel",
+ "source": "https://dragon-quest.org/w/index.php?title=Clay_colonel",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7RemakeExclusiveEnemy",
+   "name": "Clay colonel",
+   "kanji": "せっかちどぐう",
+   "romanji": "Sekkachi dogū",
+   "hp": 430,
+   "mp": 17,
+   "exp": 355,
+   "gold": 234,
+   "attack": 185,
+   "defense": 92,
+   "agility": 104,
+   "tameRate": "1/64",
+   "bestiaryNumber": "DLC #024",
+   "spells": "Kasap",
+   "skills": "Weird Whacker; Desperate attack (250% damage)",
+   "locations": "Muscle Mountain; To the Victor the Spoils!",
+   "items": "Cypress stick 1/16",
+   "evasion": "0/64",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "60%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "50%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "100%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "90%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "せっかちどぐう",
+ "romanji": "Sekkachi dogū",
+ "first_game": "Dragon Quest VII (3DS)",
+ "caption": "Appearance in VIIs 'The Big Book of Beasts' in the remake",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b3/DQVII_Clay_colonel.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII 3DS"
+ ],
+ "categories": []
+}

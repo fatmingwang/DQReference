@@ -1,0 +1,64 @@
+{
+ "name": "Marine mollusk",
+ "source": "https://dragon-quest.org/w/index.php?title=Marine_mollusk",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Marine mollusk",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d6/Seaflower.gif"
+   ],
+   "hp": 64,
+   "mp": 0,
+   "exp": 96,
+   "gold": 78,
+   "attack": 68,
+   "defense": 48,
+   "agility": 50,
+   "tameRate": "NA",
+   "bestiaryNumber": 172,
+   "spells": "None",
+   "skills": "None",
+   "items": "Magic water 1/128",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "シーフラワー",
+ "romanji": "Sea Flower",
+ "old": "Sea-flower",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/ae/DQVI_SFC_Marine_Mollusk.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

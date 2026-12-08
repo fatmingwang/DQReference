@@ -1,0 +1,44 @@
+{
+ "name": "Brrearthenwarrior",
+ "source": "https://dragon-quest.org/w/index.php?title=Brrearthenwarrior",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "float": "left",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fc/DQIX_Brrearthenwarrior_Sprite.png"
+   ],
+   "name": "Brrearthenwarrior",
+   "console": "DS",
+   "hp": 125,
+   "mp": 0,
+   "attack": 125,
+   "defense": 135,
+   "agility": 105,
+   "experience": 800,
+   "gold": 149,
+   "droppedItem": "Ice crystal (common, 1/32); Ice shield (rare, 1/256)",
+   "skills": "Kacrackle Slash; Chilly Breath",
+   "family": "Material",
+   "bestiaryNumber": 127,
+   "description": "Nippy knights on a quest to rid the world of evil with Chilly Breath and Kacrackle Slash.; ; They say that the first frost is the worst frost, but the best frost is the one the brrearthenwarrior brings.",
+   "locations": "Snowberia; Snowberian Coast; Cringle Coast; Grotto"
+  }
+ ],
+ "kanji": "ふゆしょうぐん",
+ "romanji": "Fuyu shiyōgun",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b7/DQIX_Brrearthenwarrior.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Keshi Keshi"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

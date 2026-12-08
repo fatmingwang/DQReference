@@ -1,0 +1,81 @@
+{
+ "name": "Demon cloud",
+ "source": "https://dragon-quest.org/w/index.php?title=Demon_cloud",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Demon cloud",
+   "kanji": "ましょうぐも",
+   "romanji": "Mashōgumo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a0/DQT_Demon_Cloud.png"
+   ],
+   "family": "Inorganic",
+   "role": "Debuff",
+   "lvl": 110,
+   "hp": 881,
+   "mp": 301,
+   "move": 2,
+   "attack": 218,
+   "defense": 328,
+   "agility": 411,
+   "wisdom": 130,
+   "weight": 25,
+   "bskill1": "Darkness Breath",
+   "bskill2": "Cursed Mist*",
+   "bskill3": "Dark Flames*",
+   "askill1": "Breath Potency +5%/Stats Up",
+   "askill2": "Bang Res +25/Stats Up",
+   "askill3": "Dark Flames Potency +5%/Stats Up",
+   "askill4": "Zap Res +25/Stats Up",
+   "askill5": "Dark Flames Potency +5%/Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "Max MP +5",
+   "bperk2": "Dark Flames Potency +5%",
+   "bperk3": "N/a",
+   "aperk1": "Breath Potency +5%: Raises breath potency by 5%.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Half Res",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Super Weak",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Half Res",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Super Weak"
+  }
+ ],
+ "kanji": "ましょうぐも",
+ "romanji": "Mashōgumo",
+ "first_game": "DQ10",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/86/DQMJ3_Demon_Cloud.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Champions",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Elementals"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Berzorker",
+ "source": "https://dragon-quest.org/w/index.php?title=Berzorker",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Berzorker",
+   "kanji": "バーサクオーク",
+   "romanji": "Bāsakuōku",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0b/Berzorker_DQVI_SNES.png",
+    "https://dragon-quest.org/w/images/d/db/DQVI_DS_Berzorker.png"
+   ],
+   "hp": 200,
+   "mp": 0,
+   "exp": 319,
+   "gold": 134,
+   "attack": 164,
+   "defense": 90,
+   "agility": 102,
+   "tameRate": "NA",
+   "bestiaryNumber": 135,
+   "spells": "None",
+   "skills": "Attacks fiercely (125% damage); Double Up; Harvest Moon",
+   "locations": "Weaver's Peak (Lower World); Greedmore Valley area",
+   "items": "Silver mail 1/128",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "15%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "15%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "バーサクオーク",
+ "romanji": "Bāsakuōku",
+ "old": "None",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/da/Berzorker_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

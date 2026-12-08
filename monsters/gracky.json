@@ -1,0 +1,77 @@
+{
+ "name": "Gracky",
+ "source": "https://dragon-quest.org/w/index.php?title=Gracky",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Gracky",
+   "kanji": "グレートドラキー",
+   "romanji": "Gureto doraki",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/36/DQT_Drackles.png"
+   ],
+   "family": "Demon",
+   "role": "Magic",
+   "lvl": 120,
+   "hp": 922,
+   "mp": 355,
+   "move": 2,
+   "attack": 228,
+   "defense": 218,
+   "agility": 417,
+   "wisdom": 368,
+   "weight": 35,
+   "bskill1": "Enchanted Whisper",
+   "bskill2": "Survival Strains*",
+   "bskill3": "Great Zam*",
+   "askill1": "Super Dracky/Stats Up",
+   "askill2": "Woosh Res +25/Stats Up",
+   "askill3": "Great Zam Potency +5%/Stats Up; Rare Magic Barrier: Rarely greatly raises Spell Res for 4 turns at action start.",
+   "askill4": "Zap Res +25/Stats Up",
+   "askill5": "Great Zam Potency +5%/Stats Up; Rare MP Regen: Rarely recovers MP at action start.",
+   "lperk1": "Lowers enemy ATK by 5% in a 5x5 square around him.",
+   "bperk1": "WIS +10",
+   "bperk2": "Max HP +20",
+   "bperk3": "Great Zam Potency +2%",
+   "aperk1": "Super Dracky: Raises Zam-type spell potency by 20%.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Very Weak",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zap-resist": "Half Res",
+   "zam-resist": "Normal",
+   "snooze-resist": "Normal",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Half Res",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Super Weak",
+   "hobble-resist": "Normal",
+   "stun-resist": "Half Res",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Super Weak",
+   "confusion-resist": "Normal",
+   "charm-resist": "Immune"
+  }
+ ],
+ "kanji": "グレートドラキー",
+ "romanji": "Gureto doraki",
+ "old": "None",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fc/DQVIII_Gracky.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Bats",
+  "Dragon Quest Tact monsters"
+ ]
+}

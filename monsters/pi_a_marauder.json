@@ -1,0 +1,67 @@
+{
+ "name": "Piña marauder",
+ "source": "https://dragon-quest.org/w/index.php?title=Pi%C3%B1a_marauder",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Devipine",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fd/Devipine_DQM2_GBC.png"
+   ],
+   "level": 40,
+   "hp": "5/10",
+   "mp": "4/10",
+   "attack": "4/10",
+   "defense": "3/10",
+   "wisdom": "2/10",
+   "agility": "3/10",
+   "family": "Plant",
+   "abilities": "Beat, PoisonGas, SleepAir",
+   "breeding": "Plant family x Gulpple",
+   "frizz-resist": "Weak",
+   "sizz-resist": "Weak",
+   "fire-breath-resist": "Weak",
+   "bang-resist": "Weak",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Strong",
+   "rock-resist": "None",
+   "zap-resist": "Strong",
+   "water-resist": "Strong",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "Strong",
+   "whack-resist": "None",
+   "kamikazee-resist": "Weak",
+   "poison-resist": "Weak",
+   "paralysis-resist": "None",
+   "fuddle-resist": "None",
+   "snooze-resist": "None",
+   "dazzle-resist": "None",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "None"
+  }
+ ],
+ "kanji": "デビルパイン",
+ "old": "Devipine",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/19/DQM2-3D_Devil_Pine_Artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

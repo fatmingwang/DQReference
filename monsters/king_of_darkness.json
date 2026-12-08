@@ -1,0 +1,30 @@
+{
+ "name": "King of Darkness",
+ "source": "https://dragon-quest.org/w/index.php?title=King_of_Darkness",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Builders",
+   "template": "DQBEnemy",
+   "name": "King of Darkness",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/52/King_of_Darkness.png"
+   ],
+   "final-chapter-hp": 1120,
+   "final-chapter-attack": 48,
+   "final-chapter-defense": 52,
+   "final-chapter-items": "N/A",
+   "final-chapter-locations": "Patchwork Island (Red teleportal)"
+  }
+ ],
+ "first_game": "Dragon Quest Builders",
+ "caption": "Art for Super Light.",
+ "art": [
+  "https://dragon-quest.org/w/images/1/14/King_of_Darkness_DQMSL_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders",
+  "Dragon Quest Monsters: Super Light"
+ ],
+ "categories": []
+}

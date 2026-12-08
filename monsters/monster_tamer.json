@@ -1,0 +1,60 @@
+{
+ "name": "Monster tamer",
+ "source": "https://dragon-quest.org/w/index.php?title=Monster_tamer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Monster tamer",
+   "bestiaryNumber": 85,
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f8/Monster_Tamer_DQV_SNES.png",
+    "https://dragon-quest.org/w/images/3/31/Monstertamer_DQV_PS2.png"
+   ],
+   "hp": 80,
+   "mp": 0,
+   "attack": 75,
+   "defense": 58,
+   "agility": 53,
+   "exp": 108,
+   "gold": 53,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Call for backup. (Bag o' laughs); Call for backup. (Cureslime); Call for backup. (Lesionnaire); Call for backup. (Phantaseyes)",
+   "item": "Thorn whip 1/16",
+   "locations": "Mostroferrato area; Stockenbarrel area; Mount Magmageddon area; Mount Magmageddon; Cataract Caves",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "20%",
+   "zap-resist": "20%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "67%",
+   "stun-resist": "20%"
+  }
+ ],
+ "kanji": "まものつかい",
+ "romanji": "Mamono tsukai",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/8/84/Monster_tamer_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

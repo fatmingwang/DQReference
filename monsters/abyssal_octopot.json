@@ -1,0 +1,73 @@
+{
+ "name": "Abyssal octopot",
+ "source": "https://dragon-quest.org/w/index.php?title=Abyssal_octopot",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Abyssal octopot",
+   "kanji": "テンタコルス",
+   "bestiaryNumber": "#515",
+   "family": "Nature",
+   "description": "Faithful followers of the squidzilla whose various dances, originally intended to honour their masters, are also quite useful in battle.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e6/Abyssal_octopot_XI_sprite.png"
+   ],
+   "hp": 469,
+   "mp": 40,
+   "attack": 212,
+   "defense": 227,
+   "agility": 205,
+   "exp": 1145,
+   "gold": 46,
+   "spells": "None",
+   "skills": "Hustle Dance; Sultry Dance; Tap Dance (3DS & 2D mode only); Wonderfully Weird Dance (3DS & 2D mode only)",
+   "items": "Densinium 1/16; Savvy sapphire 1/32",
+   "locations": "Insula Borealis (third act); Open Sea - North (third act, waters north of Insula Occidentalis); Summoned by Malicious grey gordon",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "-125%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "0%",
+   "fuddle-resist": "0%",
+   "snooze-resist": "0%",
+   "dazzle-resist": "0%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "50%",
+   "stumble-resist": "0%",
+   "charm-resist": "0%",
+   "beguile-resist": "0%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "テンタコルス",
+ "romanji": "Tentakorusu",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/34/Abyssal_octopot_official_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest X",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Cephalopods"
+ ]
+}

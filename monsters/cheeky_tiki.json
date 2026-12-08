@@ -1,0 +1,101 @@
+{
+ "name": "Cheeky tiki",
+ "source": "https://dragon-quest.org/w/index.php?title=Cheeky_tiki",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Cheeky tiki",
+   "kanji": "ガオン",
+   "romanji": "Gaon",
+   "bestiaryNumber": 102,
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f5/Cheekytiki_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/8/88/Cheeky_tiki_ds.png"
+   ],
+   "hp": 91,
+   "mp": 14,
+   "attack": 84,
+   "defense": 79,
+   "agility": 50,
+   "exp": 290,
+   "gold": 102,
+   "spells": "Swoosh",
+   "skills": "Calls for backup",
+   "item": "Falcon knife earrings( 1/128)",
+   "locations": "Estark's Crypt; Briny Lair; Diabolic Hall region",
+   "evasion": "1/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "75%",
+   "bang-resist": "100%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "25%",
+   "whack-resist": "75%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "75%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "100%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "25%",
+   "remake-changes": "None"
+  },
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/18/Cheekytiki_DQIX_DS.png"
+   ],
+   "name": "Cheeky tiki",
+   "console": "DS",
+   "hp": 117,
+   "mp": 9,
+   "attack": 107,
+   "defense": 127,
+   "agility": 100,
+   "experience": 660,
+   "gold": 100,
+   "droppedItem": "Fresh water (common, 1/16); Magic shield (rare, 1/128)",
+   "skills": "Whipping Boy",
+   "family": "Material",
+   "bestiaryNumber": 121,
+   "description": "With their dazzling defensive dexterity, these selfless souls often step in to protect their pals. Wallop 'em one by one.; ; Controversy rages in the world of zoology as to whether they're giant masks or winged mammals with widespread arms.",
+   "locations": "Gerzuun; Khaalag Coast"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Cheeky tiki",
+   "family": "Material",
+   "rank": "E",
+   "size": "S",
+   "weapons": "Swords, Claws, Staves",
+   "traits": "Crafty Dazzler",
+   "resistances": "Immune to Frizz, Bang, and Sizz. Vulnerable to Crack",
+   "skill": "Trickster",
+   "location": "Treepidation (night)",
+   "breeding chart": "Spitnik x Mental pitcher; Weaken beakon x Drohl drone"
+  }
+ ],
+ "kanji": "ガオン",
+ "romanji": "Gaon",
+ "old": "Maskan (IV NES)",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/af/DQIV_DS_Cheeky_Tiki.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

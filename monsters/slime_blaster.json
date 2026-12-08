@@ -1,0 +1,29 @@
+{
+ "name": "Slime blaster",
+ "source": "https://dragon-quest.org/w/index.php?title=Slime_blaster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "variant": "Dragon Quest Monsters: Joker 2 Professional",
+   "name": "Slime blaster",
+   "console": "DS",
+   "hp": 2000,
+   "mp": 600,
+   "bestiaryNumber": 363
+  }
+ ],
+ "kanji": "スラ・ブラスター",
+ "romanji": "Sura Burasuta",
+ "first_game": "Dragon Quest Monsters: Joker 2 Professional",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/bb/DQMJ2_Pro_Slime_Blaster.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

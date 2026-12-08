@@ -1,0 +1,98 @@
+{
+ "name": "Dark brownie",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_brownie",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Dark brownie",
+   "kanji": "ブラックチャック",
+   "romaji": "Burakkuchakku",
+   "listNumber": "#105",
+   "fieldNotes": "Fun-loving fiends who love nothing better than whacking away with their massive mallets. Their dinky, inky eyes are deep enough to swim in, and blend beautifully with their jet-black bodies.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b9/Dark_brownie_DQH2.png"
+   ],
+   "exp": 349,
+   "gold": "32g",
+   "markedVersion": "Yes",
+   "item": "Faerie flame, Bendy branch",
+   "locations": "Battle of the Pinnacle: Base, Battle of the Pinnacle: Centre, The Darkwood"
+  },
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Dark brownie",
+   "kanji": "ブラックチャック",
+   "romanji": "Burakkuchakku",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/55/DQT_Dark_Brownie_icon.png"
+   ],
+   "family": "Beast",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 1025,
+   "mp": 302,
+   "move": "2-3",
+   "attack": 495,
+   "defense": 361,
+   "agility": 322,
+   "wisdom": 120,
+   "weight": 35,
+   "bskill1": "Rambunctious",
+   "bskill2": "Muster Extra Strength*",
+   "bskill3": "Spinning Wheel*",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Spinning Wheel Potency +5% / Stats Up; Sporadic Damage Barrier: Occasionally grants a barrier that reduces damage by 15% for 3 turns at action start.",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Spinning Wheel Potency +5% / Stats Up; Rare Partyboost: Rarely raises ATK for 4 turns at action start.",
+   "lperk1": "Raises physical potency of beast allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "ATK +10",
+   "bperk3": "Spinning Wheel Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Super Weak",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "ブラックチャック",
+ "romanji": "Burakkuchakku",
+ "old": "None",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0e/DQX_Black_woodchuck_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes II",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Faeries"
+ ]
+}

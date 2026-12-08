@@ -1,0 +1,41 @@
+{
+ "name": "Vermil lion",
+ "source": "https://dragon-quest.org/w/index.php?title=Vermil_lion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Vermil lion",
+   "console": "DS",
+   "hp": 1378,
+   "mp": 36,
+   "attack": 564,
+   "defense": 626,
+   "agility": 455,
+   "experience": 8120,
+   "gold": 200,
+   "droppedItem": "Beast claws (common, 1/128); Divine dress (rare, 1/128)",
+   "skills": "Attacks twice per round; Dark Breath; Disruptive Wave; Feel the Burn; Ferocious Bite",
+   "family": "Beast",
+   "bestiaryNumber": 225,
+   "description": "They expunge spells with Disruptive Wave and burp forth black breath. Also able to mend themselves by meditating.; ; Cobbled together from bits of various beasts by dengerate demons, they curse their unhappy existence.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "じごくのヌエ",
+ "romanji": "Hell Nue",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a6/DQIX_Vermil_Lion.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

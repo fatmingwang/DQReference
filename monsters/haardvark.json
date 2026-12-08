@@ -1,0 +1,69 @@
+{
+ "name": "Haardvark",
+ "source": "https://dragon-quest.org/w/index.php?title=Haardvark",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Haardvark",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c4/Roari.gif"
+   ],
+   "hp": 14,
+   "mp": 0,
+   "exp": 13,
+   "gold": 14,
+   "attack": 20,
+   "defense": 15,
+   "agility": 7,
+   "tameRate": "NA",
+   "bestiaryNumber": 11,
+   "spells": "None",
+   "skills": "Muster Strength",
+   "locations": "Gardsbane Tower",
+   "items": "Medicinal herb 1/32",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "80%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "0%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "0%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "どくろあらい",
+ "romanji": "dokuro arai",
+ "old": "Roari",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8d/DQVI_Haardvark.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest VI",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": []
+}

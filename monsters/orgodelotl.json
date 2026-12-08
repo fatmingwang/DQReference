@@ -1,0 +1,70 @@
+{
+ "name": "Orgodelotl",
+ "source": "https://dragon-quest.org/w/index.php?title=Orgodelotl",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Orgodelotl",
+   "kanji": "モンス・デミーラ",
+   "romanji": "Monsu demīra",
+   "bestiaryNumber": "#722",
+   "family": "??? family",
+   "description": "A coralotl endowed with abilities that once belonged to a fiend that tried to rule over all creation. Capable of slipping through tears in time to travel to other dimensions.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a7/Orgodelotl_XI_sprite.png"
+   ],
+   "hp": 6000,
+   "mp": 778,
+   "attack": 570,
+   "defense": 400,
+   "agility": 150,
+   "exp": 20000,
+   "gold": 10000,
+   "spells": "None",
+   "skills": "Attacks three time (if Hoopthrone dies) Becomes pepped up; Disruptive Wave; Ferocious Roar; Infernal Fireball; Meditation; Spike Strike",
+   "items": "None",
+   "locations": "Hall of Remembrance",
+   "evasion": "0/64",
+   "fire-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "N/A",
+   "poof-resist": "N/A",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "fuddle-resist": "100%",
+   "snooze-resist": "100%",
+   "dazzle-resist": "50%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "25%",
+   "stun-resist": "100%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "100%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "モンス・デミーラ",
+ "romanji": "Monsu demīra",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7d/DQXIS_Orgodelotl.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest XI bosses",
+  "Dragon Quest XI characters"
+ ]
+}

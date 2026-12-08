@@ -1,0 +1,72 @@
+{
+ "name": "Spawny Devil",
+ "source": "https://dragon-quest.org/w/index.php?title=Spawny_Devil",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "variant": "Dragon Quest XI",
+   "name": "Spawny devil",
+   "kanji": "インプケイオス",
+   "romanji": "Inpukeiosu",
+   "bestiaryNumber": "#420",
+   "family": "Demon",
+   "description": "These frustrating little fellows have learned how to confuse their foes, but are also in the habit of annoying their friends by doing it to them too.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+   ],
+   "hp": 333,
+   "mp": 44,
+   "attack": 205,
+   "defense": 264,
+   "agility": 163,
+   "exp": 1414,
+   "gold": 304,
+   "spells": "Fullheal; Kaswoosh; Kafuddle",
+   "skills": "None",
+   "items": "Ethereal stone(Common); Enchanted stone(Rare - 3DS and Definitive only); Berserker's blade (Rare - Non-3DS and Non-Definitive)",
+   "locations": "The First Forest - Whale Way Station (third act)",
+   "evasion": "N/a",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "25%",
+   "light-resist": "-110%",
+   "dark-resist": "25%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "0%",
+   "fuddle-resist": "0%",
+   "snooze-resist": "0%",
+   "dazzle-resist": "0%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "0%",
+   "stun-resist": "-125%",
+   "stumble-resist": "0%",
+   "charm-resist": "0%",
+   "beguile-resist": "0%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "インプケイオス",
+ "romanji": "Inpukeiosu",
+ "first_game": "Dragon Quest XI",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

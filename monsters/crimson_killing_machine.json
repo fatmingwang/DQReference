@@ -1,0 +1,41 @@
+{
+ "name": "Crimson killing machine",
+ "source": "https://dragon-quest.org/w/index.php?title=Crimson_killing_machine",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Crimson killing machine",
+   "kanji": "キラークリムゾン",
+   "romaji": "Kirā kurimson",
+   "listNumber": 157,
+   "fieldNotes": "The ultimate in automatic mayhem. It draws its enemies in before annihilating them in one fell swoop. Its inventor feared its apocalyptic power, so production never passed the prototype phase.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/55/Crimson_killing_machine_DQH2.png"
+   ],
+   "exp": 32851,
+   "gold": "678g",
+   "markedVersion": "Yes",
+   "item": "Orichalcum, Darkonium",
+   "locations": "Dead Man’s Land, The Frosty Foothills"
+  }
+ ],
+ "kanji": "キラークリムゾン",
+ "romanji": "Kirā kurimson",
+ "old": "None",
+ "first_game": "DQMP; DQ10 (Retroactively)",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a3/Crimson_killing_machine_official_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes II",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest X",
+  "Dragon Quest XI",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": []
+}

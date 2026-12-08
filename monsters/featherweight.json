@@ -1,0 +1,59 @@
+{
+ "name": "Featherweight",
+ "source": "https://dragon-quest.org/w/index.php?title=Featherweight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Featherweight",
+   "kanji": "ドードーどり",
+   "romanji": "Dōdōdori",
+   "bestiaryNumber": 63,
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e7/Featherweight_DQIV_NES.gif"
+   ],
+   "hp": 52,
+   "mp": 0,
+   "attack": 47,
+   "defense": 40,
+   "agility": 26,
+   "exp": 50,
+   "gold": 51,
+   "spells": "None",
+   "skills": "Flees",
+   "item": "Feathered cap( 1/128)",
+   "locations": "Mamon Mine upper levels; Pharos Beacon; Mintos region",
+   "evasion": "1/16",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "25%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "ドードーどり",
+ "romanji": "Dōdōdori",
+ "old": "Garcoil Rooster",
+ "first_game": "Dragon Quest IV",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/16/DQIV_Featherweight.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Rivals"
+ ],
+ "categories": []
+}

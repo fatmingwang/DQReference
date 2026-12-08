@@ -1,0 +1,32 @@
+{
+ "name": "Wormonger",
+ "source": "https://dragon-quest.org/w/index.php?title=Wormonger",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "variant": "Profile",
+   "name": "Wormonger",
+   "family": "Nature",
+   "rank": "D",
+   "size": "L",
+   "weapons": "Staves",
+   "traits": "Poisonous, Paralyzing, Grand Slammer, Late Riser",
+   "resistances": "Immune to Donk, Whack, Poison, Confusion, Inaction, Paralysis, and Sleep",
+   "skill": "Wormonger",
+   "location": "Treepidation",
+   "breeding chart": "-"
+  }
+ ],
+ "kanji": "タイラントワーム",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c1/DQMJ2_Wormonger.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest Monsters: Joker 2 bosses"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Boarker",
+ "source": "https://dragon-quest.org/w/index.php?title=Boarker",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Boarker",
+   "kanji": "ハイオーク",
+   "romanji": "Haiōku",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/73/Highorc.gif",
+    "https://dragon-quest.org/w/images/e/e5/DQVI_DS_Boarker.png"
+   ],
+   "hp": 200,
+   "mp": 0,
+   "attack": 137,
+   "defense": 90,
+   "agility": 83,
+   "exp": 252,
+   "gold": 78,
+   "tameRate": "NA",
+   "bestiaryNumber": 115,
+   "skills": "Attacks fiercely (125% damage); Desperate attack",
+   "locations": "Cryptic Catacombs; Weaver's Peak area (Lower World); Dullerton area",
+   "items": "Chain sickle 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "15%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ハイオーク",
+ "romanji": "Haiōku",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e8/Boarker_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

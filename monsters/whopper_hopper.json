@@ -1,0 +1,63 @@
+{
+ "name": "Whopper hopper",
+ "source": "https://dragon-quest.org/w/index.php?title=Whopper_hopper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Whopper hopper",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/61/Banegaroo_DQVII_PSX.gif"
+   ],
+   "hp": 89,
+   "mp": 7,
+   "exp": "40 (PS1); 60 (3DS)",
+   "gold": "25 (PS1); 38 (3DS)",
+   "attack": 75,
+   "defense": 70,
+   "agility": 80,
+   "tameRate": "1/64",
+   "bestiaryNumber": 73,
+   "spells": "Sap",
+   "skills": "Leaping slash (125% damage); Falcon Slash",
+   "locations": "Providence; Mountaintop Tunnel",
+   "items": "Medicinal herb 1/64",
+   "evasion": "2/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "15%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ヘルジャンパー",
+ "romanji": "Herujanpā",
+ "old": "Banegaroo",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d6/DQVII_Whopper_hopper.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

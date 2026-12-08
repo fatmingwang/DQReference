@@ -1,0 +1,41 @@
+{
+ "name": "Bling badger",
+ "source": "https://dragon-quest.org/w/index.php?title=Bling_badger",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "bling badger",
+   "console": "DS",
+   "hp": 445,
+   "mp": 80,
+   "attack": 394,
+   "defense": 495,
+   "agility": 315,
+   "experience": 5800,
+   "gold": 196,
+   "droppedItem": "Magic beast hide (common, 1/8); Yggdrasil leaf (rare, 1/128)",
+   "family": "Beast",
+   "bestiaryNumber": 251,
+   "locations": "Grotto",
+   "description": "Grandmasters of the Way of the Badja, these shining paragons bring both brains and brawn to bear in their supreme style.; ; Legends tells that when the badjas bow down to their sacred solid-gold statue, the bling badgers will come to save them."
+  }
+ ],
+ "kanji": "ゴールドタヌ",
+ "romanji": "Gold Tanoo",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0d/DQIX_Bling_Badger.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Japanese mythology"
+ ]
+}

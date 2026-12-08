@@ -1,0 +1,61 @@
+{
+ "name": "Greater platypunk",
+ "source": "https://dragon-quest.org/w/index.php?title=Greater_platypunk",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Greater platypunk",
+   "kanji": "ビッグももんじゃ",
+   "romanji": "Biggu Momonjya",
+   "hp": 1460,
+   "mp": 310,
+   "attack": 520,
+   "defense": 660,
+   "wisdom": 290,
+   "agility": 380,
+   "bestiary": "#256",
+   "rank": "C",
+   "in-game-description": "The sizeable sovereigns of their species. They love nothing more than loafing about, leading to surprisingly lengthy lifespans. They absolutely adore acorns and playing with children",
+   "talents": "Party Monster (lv. 1)",
+   "traits": "Ultra Crafty Confuser (lv. 1); Confusing Touch (lv. 20); Crackmeister (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Last Gasp (lv. 1); Strong Starter (lv. 60)",
+   "habitat": "Circle of Indulgence - Upper Echelon ()",
+   "items": "Special medicine (Common); Seed of skill (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "25%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "ビッグももんじゃ",
+ "romanji": "Biggu Momonjya",
+ "first_game": "DQMCH",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f7/DQMCH_King_Platypunk.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

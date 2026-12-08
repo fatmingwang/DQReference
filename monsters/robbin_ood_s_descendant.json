@@ -1,0 +1,60 @@
+{
+ "name": "Robbin' 'Ood's Descendant",
+ "source": "https://dragon-quest.org/w/index.php?title=Robbin%27_%27Ood%27s_Descendant",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ1HD2DEnemy",
+   "name": "Robbin' 'Ood's Descendant",
+   "kanji": "カンダタ 子孫",
+   "romanji": "Kandata shison",
+   "bestiaryNumber": "#105",
+   "family": "Humanoid",
+   "description": "Descendant of a rogue of old who roams the land with his band of merry men stealing anything that isn't nailed down. He's quick-tempered and mercurial, but faithful to a tee, and well-loved by his lackeys as a result",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6e/Robbin_ood_1_DQ_III_HD_sprite.png"
+   ],
+   "hp": 176,
+   "mp": 0,
+   "exp": 330,
+   "gold": 154,
+   "attack": 67,
+   "defense": 44,
+   "agility": 14,
+   "spells": "N/A",
+   "skills": "Assesses the situation (wastes turn); Defend",
+   "item": "N/A",
+   "locations": "Craggy Cave",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "wind-resist": "25%",
+   "strike-resist": "0%",
+   "lightning-resist": "0%",
+   "whack-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "25%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "25%"
+  }
+ ],
+ "kanji": "カンダタ 子孫",
+ "romanji": "Kandata shison",
+ "old": "None",
+ "first_game": "DQ1HD",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e9/DQV_DS_Robbin%27_%27Ood.png"
+ ],
+ "appears_in": [
+  "Dragon Quest I HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest I HD-2D Remake bosses",
+  "Dragon Quest I HD-2D Remake characters"
+ ]
+}

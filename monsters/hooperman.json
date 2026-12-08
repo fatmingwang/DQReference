@@ -1,0 +1,71 @@
+{
+ "name": "Hooperman",
+ "source": "https://dragon-quest.org/w/index.php?title=Hooperman",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Hooperman",
+   "kanji": "ファンキーフープ",
+   "romanji": "Fankīfūpu",
+   "bestiaryNumber": "#454",
+   "family": "Demon",
+   "description": "Superstar dancers of the monster world who take the lead in every show going, much to the grey gordons' chagrin.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ed/Hooperman_XI_sprite.png"
+   ],
+   "hp": 1039,
+   "mp": 64,
+   "attack": 210,
+   "defense": 306,
+   "agility": 125,
+   "exp": 2020,
+   "gold": 710,
+   "spells": "Kaboom",
+   "skills": "Whips up a terrifying tornado (wind damage to entire party); Busts out some simply irresistible dance moves (beguiles entire party)",
+   "items": "Agate of evolution 1/32; Chronocrystal 1/64",
+   "locations": "Drustan's Labyrinth - Path to Trial Isle (third act)",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "0%",
+   "light-resist": "-125%",
+   "dark-resist": "50%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "50%",
+   "stun-resist": "99%",
+   "stumble-resist": "-125%",
+   "charm-resist": "25%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ファンキーフープ",
+ "romanji": "Fankīfūpu",
+ "first_game": "Dragon Quest XI",
+ "caption": "XI polygon model",
+ "art": [
+  "https://dragon-quest.org/w/images/3/30/DQXI_Hooperman.jpg"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Demons"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "name": "Slugly betsy",
+ "source": "https://dragon-quest.org/w/index.php?title=Slugly_betsy",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/63/Slugy_betsy.PNG"
+   ],
+   "name": "Slugly betsy",
+   "console": "DS",
+   "hp": 1477,
+   "mp": 120,
+   "attack": 404,
+   "defense": 236,
+   "agility": 170,
+   "experience": 5500,
+   "gold": 158,
+   "droppedItem": "Watermaul wand (common, 1/64); Nomadic deel (rare, 1/128)",
+   "spells": "Drain Magic; Kazing; Magic Barrier",
+   "family": "Demon",
+   "bestiaryNumber": 247,
+   "description": "Warty, weighty witches who watch over their own with support spells. Irksome if they cast Kazing or Magic Barrier.; ; They may look monstrous but love nothing more than looking after the little beasties of river, sea and shore.",
+   "locations": "Lonely Coast (high ground); Grotto"
+  }
+ ],
+ "kanji": "うみうしひめ",
+ "romanji": "Sea Slug Princess",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/16/DQIX_Slugly_Betsy.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Demons"
+ ]
+}

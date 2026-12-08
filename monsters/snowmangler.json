@@ -1,0 +1,80 @@
+{
+ "name": "Snowmangler",
+ "source": "https://dragon-quest.org/w/index.php?title=Snowmangler",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Snowmangler",
+   "family": "Slime",
+   "rank": "D",
+   "size": "S",
+   "weapons": "Spears, Hammers, Claws, Staves",
+   "traits": "Crackmeister, Crafty Cracker",
+   "resistances": "Vulnerable to Frizz and Fire Breath, Healed by Crack and Cold Breath",
+   "skill": "Crack & Sizz",
+   "location": "-",
+   "breeding chart": "Snail slime x Skipper; Slime x Dancing devil"
+  },
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Snowmangler",
+   "kanji": "スノーム",
+   "romanji": "Sunoma",
+   "family": "Slime family",
+   "hp": 1370,
+   "mp": 480,
+   "attack": 500,
+   "defense": 580,
+   "wisdom": 580,
+   "agility": 390,
+   "bestiary": 12,
+   "rank": "F",
+   "talents": "Crack Afficionado (Guaranteed); Wisdom Booster I (Potential Scouting)",
+   "traits": "Crackmeister (Lv. 1); Insta-Accel (Lv. 20); Deadly Touch (Lv. 40)",
+   "ltraits": "Tactical Genius (Lv. 1); Ultra Crafty Cracker (Lv. 1); Parting Gift (Lv. 60)",
+   "habitat": "Circle of Indulgence - Lower Echelon ( , while sunny); Circle of Temper - Middle Echelon ( , while rainy); Circle of Temper - Upper Echelon ( , while rainy)",
+   "items": "Magic water (Normal drop); Seed of Strength (Rare drop)",
+   "synthesis": "X ; (The parents need to be F rank.)",
+   "fusions": "X = ; X =",
+   "fire-resist": "-25%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "100%",
+   "electricity-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "50%",
+   "stun-resist": "25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "スノーム",
+ "romanji": "Sunomu (\"Snowme\" (from Snow + Slime))",
+ "old": "None",
+ "first_game": "DQMCH",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c0/DQMJ2_Snowmangler.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Sea dog",
+ "source": "https://dragon-quest.org/w/index.php?title=Sea_dog",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Sea dog",
+   "bestiaryNumber": 186,
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/13/Seadog.gif",
+    "https://dragon-quest.org/w/images/2/25/Seadog_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/8/80/Sea_dog.png"
+   ],
+   "hp": 88,
+   "mp": 0,
+   "attack": 89,
+   "defense": 63,
+   "agility": 57,
+   "exp": 113,
+   "gold": 45,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Flee; Slashes character (125% damage)",
+   "item": "Saw Blade 1/32",
+   "locations": "Ocean",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "67%",
+   "zap-resist": "67%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "67%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "20%"
+  }
+ ],
+ "kanji": "シードッグ",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b5/DQV_Sea_Dog.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

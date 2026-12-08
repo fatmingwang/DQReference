@@ -1,0 +1,74 @@
+{
+ "name": "Tigercub",
+ "source": "https://dragon-quest.org/w/index.php?title=Tigercub",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Tigercub",
+   "kanji": "ベビータイガー",
+   "romanji": "Bebī taigā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d0/DQT_Tigercub.png"
+   ],
+   "family": "Beast",
+   "role": "Attack",
+   "lvl": 105,
+   "hp": 472,
+   "mp": 173,
+   "move": 4,
+   "attack": 417,
+   "defense": 201,
+   "agility": 290,
+   "wisdom": 121,
+   "weight": 20,
+   "bskill1": "Bite",
+   "bskill2": "Demon Demeaner*",
+   "bskill3": "N/a",
+   "askill1": "Physical Potency +5% / Stats Up",
+   "askill2": "Woosh Res +25 / Stats Up",
+   "askill3": "Demon Demeaner Potency +5% / Stats Up",
+   "askill4": "Zam Res +25 / Stats Up",
+   "askill5": "Demon Demeaner Potency +5% / Stats Up",
+   "lperk1": "N/a",
+   "bperk1": "ATK +3",
+   "bperk2": "Demon Demeaner Potency +2%",
+   "bperk3": "N/a",
+   "aperk1": "Physical Potency +5%: Raises physical potency by 5%.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Super Weak",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Immune",
+   "blind-resist": "Half Res",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "ベビータイガー",
+ "romanji": "Bebī taigā",
+ "first_game": "DQMJ3",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4b/DQMJ3_Tigercub.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

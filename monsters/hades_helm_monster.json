@@ -1,0 +1,62 @@
+{
+ "name": "Hades' helm (Monster)",
+ "source": "https://dragon-quest.org/w/index.php?title=Hades%27_helm_%28Monster%29",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Hades' helm",
+   "bestiaryNumber": 135,
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/79/Satanhelm.gif",
+    "https://dragon-quest.org/w/images/6/66/Hadeshelm_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/d/db/Hades_helm.png"
+   ],
+   "hp": 115,
+   "mp": 0,
+   "attack": 130,
+   "defense": 135,
+   "agility": 95,
+   "exp": 294,
+   "gold": 95,
+   "tameRate": "1/64",
+   "spells": "None",
+   "skills": "MP curse.; Curses character's head. (stun)",
+   "item": "Hades' helm E 1/64",
+   "locations": "Diggery Pokery; Mantleplace",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "67%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "100%",
+   "zap-resist": "100%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "20%",
+   "poof-resist": "20%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "100%"
+  }
+ ],
+ "kanji": "サターンヘルム",
+ "old": "None",
+ "first_game": "DQ5",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/ad/DQV_Hades_Helm.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

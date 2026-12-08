@@ -1,0 +1,71 @@
+{
+ "name": "Dark minister",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_minister",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dark minister",
+   "kanji": "闇の司祭",
+   "romanji": "Yami no shisai",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2b/HQDQ8-185.gif"
+   ],
+   "hp": 193,
+   "mp": 16,
+   "exp": 316,
+   "gold": 101,
+   "attack": 163,
+   "defense": 177,
+   "agility": 108,
+   "bestiaryNumber": "#185",
+   "family": "Demon",
+   "description": "Loyal creatures that have dedicated their lives to freeing Rhapthorne through macabre rituals ever since his imprisonment by the seven sages.",
+   "spells": "Kaswoosh",
+   "skills": "Curse Attack (damages and stuns character for one turn)",
+   "locations": "Dark Godbird's Eyrie; After the fall of Black Citadel:; Western Farebury Region; Central Farebury Region (night only); Western Alexandria Region (day only)",
+   "items": "Leather cape 1/64; Saint's ashes 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "100%",
+   "crack-resist": "25%",
+   "zap-resist": "25%",
+   "flame-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "50%",
+   "remake-changes": "Amount of gold dropped increased to 152. Drops to 53 in the World of Light."
+  }
+ ],
+ "kanji": "闇の司祭",
+ "romanji": "Yami no shisai",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f4/DQVIII_Dark_Minister.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Dragon Quest of the Stars",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": []
+}

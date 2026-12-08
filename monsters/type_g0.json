@@ -1,0 +1,61 @@
+{
+ "name": "Type G0",
+ "source": "https://dragon-quest.org/w/index.php?title=Type_G0",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Type G0",
+   "kanji": "タイプG",
+   "romanji": "Taipu G",
+   "listNumber": "#065",
+   "fieldNotes": "A myriad of minor modifications make this modern marvel of murder the most mobile on the market. No one knows what the 'G' stands for, but it's more likely to be 'Genocidal' than 'Gentle'.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1e/Type_g0_DQH_series.png"
+   ],
+   "exp": 1408,
+   "gold": "96g",
+   "item": "Platinum ore, Warmaline, Classic meteorite bracer recipe, Luxury meteorite bracer recipe",
+   "locations": "Arba Town (Hero), Fields of Goold (Guardians of the Grassland), Guardian's Grove (Friends of the Forest), Protector's Pathway (Saviours of the Shrine), Sentinel's Square (Defenders of the Desert), The Mechanicoliseum (Grudge Match: Automatrons)"
+  },
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Type G0",
+   "kanji": "タイプG",
+   "romaji": "Taipu G",
+   "listNumber": "#143",
+   "fieldNotes": "A myriad of minor modifications make this modern marvel of murder the most mobile on the market.; No one knows what the 'G' stands for, but it's more likely to be 'Genocidal' than 'Gentle'.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/1e/Type_g0_DQH_series.png"
+   ],
+   "exp": 19983,
+   "gold": "800g",
+   "markedVersion": "Yes",
+   "item": "Darkonium, Red eye",
+   "locations": "Dead Man’s Land"
+  }
+ ],
+ "kanji": "タイプG",
+ "romanji": "Taipu G",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/66/DQX_Type_G0_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes",
+  "Dragon Quest Heroes II",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest X",
+  "Dragon Quest XI",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

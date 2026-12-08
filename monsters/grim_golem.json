@@ -1,0 +1,28 @@
+{
+ "name": "Grim golem",
+ "source": "https://dragon-quest.org/w/index.php?title=Grim_golem",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Grim golem",
+   "listNumber": 63,
+   "fieldNotes": "A battler of brick birthed from the earth by dark magic. It's bigger, badder and more brutal than its Golem brethren. Every time it tumbles down, an exasperating enchantment builds it back up again. There must be another way to defeat it...",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e6/Grim_golem_Dragon_Quest_Heroes.png"
+   ],
+   "exp": 120,
+   "gold": "83g",
+   "item": "None",
+   "locations": "Titan's Treehouse (Showdown: Grim Guardian)"
+  }
+ ],
+ "first_game": "Dragon Quest Heroes",
+ "appears_in": [
+  "Dragon Quest Heroes"
+ ],
+ "categories": [
+  "Dragon Quest Heroes: The World Tree's Woe and the Blight Below bosses"
+ ]
+}

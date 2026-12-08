@@ -1,0 +1,51 @@
+{
+ "name": "Grand Lizzier",
+ "source": "https://dragon-quest.org/w/index.php?title=Grand_Lizzier",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/a/a1/GrandLizzier.png"
+   ],
+   "bestiaryNumber": 265,
+   "name": "Grand Lizzier",
+   "hp": 1276,
+   "mp": 40,
+   "attack": 200,
+   "defense": 158,
+   "agility": 85,
+   "experience": 6200,
+   "gold": 1750,
+   "drop": "Dragon scale (100%)",
+   "skills": "Flame Breath, War Cry",
+   "family": "Dragon",
+   "description": "They fygg-altered form of the Queen of Gleeba's little lizard pal, who turn out held a torch for his mistress all along. He thought that eating a fygg would turn him into a mortal, but it only moved him up a short rung on the evolutionary ladder.",
+   "locations": "Gleeba - Mirage Mahal - The Plumbed Depths",
+   "ice": 125,
+   "wind": 50,
+   "earth": 50,
+   "light": 150,
+   "dark": 150,
+   "blast": 50,
+   "petri": 25,
+   "defdown": 25,
+   "agidown": 50,
+   "mrdown": 75,
+   "attract": 10
+  }
+ ],
+ "kanji": "アノン",
+ "romanji": "Anon",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/56/Grand_Lizzier.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

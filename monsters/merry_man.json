@@ -1,0 +1,98 @@
+{
+ "name": "Merry man",
+ "source": "https://dragon-quest.org/w/index.php?title=Merry_man",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Merry man",
+   "bestiaryNumber": "Unnumbered boss",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/89/Merry_man_DQV_SNES.png",
+    "https://dragon-quest.org/w/images/0/07/Merryman_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/7/75/Merryman_DQV_DS.png"
+   ],
+   "hp": 500,
+   "mp": 30,
+   "attack": 130,
+   "defense": 90,
+   "agility": 65,
+   "exp": 750,
+   "gold": 150,
+   "tameRate": "N/A",
+   "spells": "Snooze",
+   "skills": "None",
+   "item": "Mini medal 1/8",
+   "locations": "See below",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "20%",
+   "zap-resist": "20%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "0%",
+   "drain-resist": "0%",
+   "sap-resist": "20%",
+   "poison-resist": "100%",
+   "stun-resist": "20%"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Merry Man",
+   "kanji": "カンダタ子分",
+   "romanji": "Kandata kobun",
+   "listNumber": 104,
+   "fieldNotes": "A long-suffering servant of Robbin' 'Ood, who manages to stay merry despite his master's domineering manner. As a token of his undeclared devotion, Robbin' neglects his own wardrobe to garb his guardians in golden armour.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e8/Merry_man_DQH_series.png"
+   ],
+   "exp": 70,
+   "gold": "77g",
+   "item": "None",
+   "locations": "Only appears during the Alena and Kiryl quest-lines. The monster is not missable."
+  },
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Merry man",
+   "kanji": "カンダタ子分",
+   "romaji": "Kandata kobun",
+   "listNumber": 158,
+   "fieldNotes": "A long-suffering servant of Robbin' 'Ood, who manages to stay merry despite his master's domineering manner. As a token of his undeclared devotion, Robbin' neglects his own wardrobe to garb his guardians in golden armour.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e8/Merry_man_DQH_series.png"
+   ],
+   "exp": 1000,
+   "gold": "77g",
+   "markedVersion": "No",
+   "item": "None"
+  }
+ ],
+ "kanji": "カンダタこぶん（DQV）",
+ "romanji": "Kandata kobun",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes",
+  "Dragon Quest Heroes II",
+  "Dragon Quest Treasures",
+  "Dragon Quest V"
+ ],
+ "categories": [
+  "Dragon Quest V bosses",
+  "Pages with broken file links"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Nomeg",
+ "source": "https://dragon-quest.org/w/index.php?title=Nomeg",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [],
+ "first_game": "Dragon Quest Swords",
+ "caption": "Ingame art.",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f1/Nomeg.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Swords"
+ ],
+ "categories": [
+  "Dragon Quest Swords mirror bosses"
+ ]
+}

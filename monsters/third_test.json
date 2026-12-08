@@ -1,0 +1,67 @@
+{
+ "name": "Third Test",
+ "source": "https://dragon-quest.org/w/index.php?title=Third_Test",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Third Test",
+   "kanji": "しれんその3",
+   "romanji": "Shiren sono 3",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/27/Thirdtrial.gif",
+    "https://dragon-quest.org/w/images/e/ea/DQVI_DS_Ewwicorn.png"
+   ],
+   "hp": 1300,
+   "mp": "Infinite",
+   "attack": 150,
+   "defense": 100,
+   "agility": 95,
+   "exp": 1250,
+   "gold": 680,
+   "tameRate": "NA",
+   "bestiaryNumber": "Unnumbered boss monster",
+   "spells": "Bound; Kasap",
+   "skills": "Rout with horn (125% damage); Lightning",
+   "locations": "Hallowed Hollow",
+   "items": "Seed of wisdom 1/256",
+   "evasion": "1/16",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "0%",
+   "woosh-resist": "25%",
+   "zap-resist": "100%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "100%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "100%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "しれんその3",
+ "romanji": "Shiren sono 3",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c1/DQVI_DS_Ewwnicorn.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": [
+  "Dragon Quest VI bosses"
+ ]
+}

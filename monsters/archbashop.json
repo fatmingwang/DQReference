@@ -1,0 +1,60 @@
+{
+ "name": "Archbashop",
+ "source": "https://dragon-quest.org/w/index.php?title=Archbashop",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Archbashop",
+   "bestiaryNumber": "#180",
+   "family": "Demon & Humanoid",
+   "description": "Mindlessly violent ministers who hate creation and absolutely adore destruction. They'll only rest when the world stands in ruins at last",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/28/Archbashop_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 769,
+   "mp": 200,
+   "exp": 13842,
+   "gold": 222,
+   "attack": 325,
+   "defense": 459,
+   "agility": 341,
+   "spells": "Kasizz; Kazing; Multiheal",
+   "skills": "Acts 1~2 times per turn",
+   "item": "Choker (1/256)",
+   "steal": "Seed of luck (1/64)",
+   "locations": "Nameless islands; Cave of Confusion",
+   "evasion": "?",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "25%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "はめつの使者",
+ "romanji": "Hametsu no shishya",
+ "first_game": "Dragon Quest X",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake",
+  "Dragon Quest X",
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

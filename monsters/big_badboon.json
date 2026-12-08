@@ -1,0 +1,125 @@
+{
+ "name": "Big badboon",
+ "source": "https://dragon-quest.org/w/index.php?title=Big_badboon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Big badboon",
+   "kanji": "バブーン",
+   "romanji": "Babūn",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/5/5d/Magic_Baboon_DQII_NES.png"
+     ],
+     "hp": 45,
+     "mp": 0,
+     "exp": 38,
+     "gold": 45,
+     "attack": 45,
+     "defense": 12,
+     "agility": 18,
+     "spells": "Calls for backup (Big badboon); Flee",
+     "locations": "Lianport region; Tantegel region",
+     "item": "Medicinal herb 1/16",
+     "evasion": "1/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "0/7",
+     "snooze-resist": "2/7",
+     "thwack-resist": "1/7",
+     "fizzle-resist": "7/7",
+     "kasap-resist": "1/7"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/6/6d/Baboon_DQII_SFC.png",
+      "https://dragon-quest.org/w/images/8/81/Magabboon_DQII_GBC.png",
+      "https://dragon-quest.org/w/images/8/88/Big_badboon_DQII_iOS.png",
+      "https://dragon-quest.org/w/images/4/4a/Big_Badboon_Erdrick_Trilogy_Switch.png"
+     ],
+     "hp": 38,
+     "mp": 0,
+     "exp": 40,
+     "gold": 45,
+     "attack": 45,
+     "defense": 12,
+     "agility": 18,
+     "spells": "Calls for backup (Big badboon); Flees",
+     "locations": "Rippleport region; Tantegel region",
+     "item": "Medicinal herb 1/16",
+     "evasion": "1/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "0/7",
+     "snooze-resist": "2/7",
+     "thwack-resist": "1/7",
+     "fizzle-resist": "7/7",
+     "kasap-resist": "1/7"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Big badboon",
+   "kanji": "バブーン",
+   "romanji": "Babūn",
+   "bestiaryNumber": "#061",
+   "family": "Beast",
+   "description": "Burly apes covered in gaudy green fur. They're exceptionally social animals, and enjoy hunting in packs",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/37/Big_badboon_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 91,
+   "mp": 5,
+   "exp": 132,
+   "gold": 9,
+   "attack": 91,
+   "defense": 102,
+   "agility": 16,
+   "spells": "N/A",
+   "skills": "Call for backup (same); Critical Hit",
+   "item": "Medicinal herb (1/64)",
+   "steal": "Moonwort bulb (1/8)",
+   "locations": "Northern Dragon's Horn region; Rippleport region",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "0%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "バブーン",
+ "romanji": "Babūn",
+ "old": "Magic Baboon (II NES) ; Magabboon (II GBC)",
+ "first_game": "Dragon Quest II",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5b/DQII_Big_Badboon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest II",
+  "Dragon Quest II HD-2D Remake",
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

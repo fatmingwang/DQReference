@@ -1,0 +1,78 @@
+{
+ "name": "Tanzaknight",
+ "source": "https://dragon-quest.org/w/index.php?title=Tanzaknight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Tanzaknight",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d0/Tanzaknight_DQTR_portrait.jpg"
+   ],
+   "treasure": 2,
+   "safekeeping": "95%",
+   "bestiaryNumber": "#32",
+   "family": "Material",
+   "trivia": "The extravagant platemail of a noble knight; Its colour depends on the angle of sight; Never don it—it's cursed, and hex you it might!",
+   "habitats": "See below",
+   "hp1": 50,
+   "mp1": 10,
+   "strength1": 22,
+   "defence1": 16,
+   "deftness1": 15,
+   "magic1": 10,
+   "hp2": 787,
+   "mp2": 380,
+   "strength2": 386,
+   "defence2": 460,
+   "deftness2": 385,
+   "magic2": 323,
+   "ability1": "Doughty Defence",
+   "ability2": "Enlightening Slice",
+   "ability3": "Meditation",
+   "ability4": "Miracle Slash",
+   "ability5": "Pearly Gates",
+   "ability6": "Perfect Execution",
+   "daname": "Gigagash",
+   "target": "Area",
+   "element": "Slash & Light",
+   "trait1": "Attention Seeker",
+   "trait2": "Counter-Debilitator",
+   "trait3": "Glutton for Punishment",
+   "trait4": "Shiny Skin",
+   "trait5": "Thick Skin",
+   "fire-resist": "Quite strong",
+   "water-resist": "Strong",
+   "wind-resist": "Normal",
+   "earth-resist": "Weak",
+   "explosion-resist": "Strong",
+   "ice-resist": "Normal",
+   "electricity-resist": "Weak",
+   "gravity-resist": "Normal",
+   "light-resist": "Weak",
+   "dark-resist": "Very strong",
+   "slash-resist": "Quite strong",
+   "impact-resist": "Normal",
+   "piercing-resist": "Quite strong",
+   "sleep-resist": "Normal",
+   "stun-resist": "Weak",
+   "poison-resist": "Very strong",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "タンザーナイト",
+ "romanji": "Tanzanaito",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/be/Tanzaknight_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Bejeweled monsters"
+ ]
+}

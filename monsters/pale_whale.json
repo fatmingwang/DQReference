@@ -1,0 +1,41 @@
+{
+ "name": "Pale whale",
+ "source": "https://dragon-quest.org/w/index.php?title=Pale_whale",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e7/Pale_whale_IX.png"
+   ],
+   "name": "Pale Whale",
+   "console": "DS",
+   "hp": 1456,
+   "mp": 126,
+   "attack": 748,
+   "defense": 586,
+   "agility": 79,
+   "experience": 7500,
+   "gold": 126,
+   "droppedItem": "Superior medicine (common, 1/16); Wizard's hat (rare, 1/128)",
+   "skills": "Blinding Light; Dazzleflash",
+   "spells": "None",
+   "family": "Aquatic",
+   "bestiaryNumber": "#255",
+   "locations": "Grotto",
+   "description": "Deep-sea dwellers who blind foes with Dazzleflash and blaze a trail with their bright breath. Darkness will defeat them.; ; They were the first beasts that the Great Architect Zenus placed in the oceans in the days of creation."
+  }
+ ],
+ "kanji": "オーシャンボーン",
+ "romanji": "Ocean Bone",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c0/DQIX_Pale_Whale.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": []
+}

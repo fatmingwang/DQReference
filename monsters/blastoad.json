@@ -1,0 +1,43 @@
+{
+ "name": "Blastoad",
+ "source": "https://dragon-quest.org/w/index.php?title=Blastoad",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d4/Blastoad_DQIX_DS.png"
+   ],
+   "name": "Blastoad",
+   "console": "DS",
+   "hp": 356,
+   "mp": 15,
+   "attack": 163,
+   "defense": 160,
+   "agility": 101,
+   "experience": 2100,
+   "gold": 156,
+   "droppedItem": "Toad oil (common, 1/8); Panacea (rare, 1/64)",
+   "skills": "Venomissile; Cannon Frogger; Great big lick",
+   "family": "Aquatic",
+   "bestiaryNumber": 180,
+   "description": "Heavy toad tanks that pound enemies with poisonous rounds, and whose tongue lashings would make even the toughest tremble.; ; Their favourite foods are gunpowder and bombs, but the beam-blasting killer machine has had them licking their lips of late.",
+   "locations": "Gittingham Palace; Djust Desert (high ground); Hermany (high ground); Grotto"
+  }
+ ],
+ "kanji": "キャノンキング",
+ "romanji": "Canon King",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/64/Dq9ds_monsterart_004.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

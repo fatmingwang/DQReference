@@ -1,0 +1,37 @@
+{
+ "name": "Thornella",
+ "source": "https://dragon-quest.org/w/index.php?title=Thornella",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Thornella",
+   "family": "Nature",
+   "rank": "A",
+   "size": "M",
+   "weapons": "Axes, Claws, Staves",
+   "traits": "Hit Squad, Big Hitter, Health Professional",
+   "resistances": "Vulnerable to Fire Breath, Immune to Crack, Whack, and Magical Sabotage",
+   "skill": "Thornella",
+   "location": "Dark World",
+   "breeding chart": "Gripevine x Dual duellers, Dorsal fiend, Mortella, or Exorsus"
+  }
+ ],
+ "kanji": "ローズダンス",
+ "romanji": "Rozu dansu",
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/68/DQMJ2_Thornella.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": [
+  "Plant monsters"
+ ]
+}

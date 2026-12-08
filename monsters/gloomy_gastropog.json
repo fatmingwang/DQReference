@@ -1,0 +1,40 @@
+{
+ "name": "Gloomy gastropog",
+ "source": "https://dragon-quest.org/w/index.php?title=Gloomy_gastropog",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Gloomy Gastropog",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d5/Dqxi-gloomy_gastropog.png"
+   ],
+   "console": "DS",
+   "hp": 144,
+   "mp": 70,
+   "attack": 133,
+   "defense": 210,
+   "agility": 144,
+   "experience": 1400,
+   "gold": 118,
+   "droppedItem": "Toad oil (common, 1/8); Spiked armour (rare, 1/256)",
+   "skills": "Pincushion; Sweet Breath",
+   "spells": "Kafuddle",
+   "family": "Bug",
+   "bestiaryNumber": 172,
+   "description": "The believe that the best offence is the dogged defence afforded by foiling attacks with Pincushion, Sweet Breath, and Kafuddle.; ; Corrupt carters often steal the shiny shells of these belligerent beasties to customize their carts with.",
+   "locations": "Gittish Empire; Pluvi Isle; Grotto"
+  }
+ ],
+ "kanji": "ダークデンデン",
+ "romanji": "dāku denden",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Amphibians",
+  "Frogs and toads"
+ ]
+}

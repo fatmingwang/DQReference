@@ -1,0 +1,69 @@
+{
+ "name": "Ice queen",
+ "source": "https://dragon-quest.org/w/index.php?title=Ice_queen",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Ice queen",
+   "kanji": "吹雪の魔女",
+   "romanji": "Fubuki no majo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7a/HQDQ8-165.gif"
+   ],
+   "hp": 221,
+   "mp": 0,
+   "exp": 186,
+   "gold": 56,
+   "attack": 125,
+   "defense": 124,
+   "agility": 88,
+   "bestiaryNumber": "#165",
+   "description": "A tension queen found in snowy mountain regions. Few can survive her Cool Breath when she's fully psyched up!",
+   "family": "Demon",
+   "spells": "None",
+   "skills": "Cool Breath; Laughs; Psyche Up",
+   "locations": "Blizzard Peaks",
+   "items": "Fishnet stockings 1/64; Staff of divine wrath 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "25%",
+   "crack-resist": "100%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "100%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "15%",
+   "paralysis-resist": "50%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "吹雪の魔女",
+ "romanji": "Fubuki no majo",
+ "old": "None",
+ "first_game": "DQ8",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/ad/DQVIII_Ice_Queen.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Japanese mythology"
+ ]
+}

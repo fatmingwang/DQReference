@@ -1,0 +1,52 @@
+{
+ "name": "Frou-fry",
+ "source": "https://dragon-quest.org/w/index.php?title=Frou-fry",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Frou-fry",
+   "family": "Dragon",
+   "rank": "F",
+   "description": "These creatures use their saw-like teeth to shred the bellies of their prey. Ouch!",
+   "weapons": "Axes, Hammers, Claws, Staves",
+   "traits": "-",
+   "resistances": "Parlysisproof",
+   "skill": "Icemeister, Ice Breath Ward",
+   "location": "Dragon Island",
+   "breeding chart": "Komodo x Dracky"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Frou-fry",
+   "family": "Dragon",
+   "rank": "F",
+   "size": "S",
+   "weapons": "Axes, Hammers, Claws, Staves",
+   "traits": "-",
+   "resistances": "Vulnerable to Dim, Immune to Paralysis.",
+   "skill": "Icemeister",
+   "location": "Iceolation",
+   "breeding chart": "Argon lizard x Beast family; Swarmtroop x Mischievous mole; Mischievous mole x Dracky"
+  }
+ ],
+ "kanji": "リザードキッズ",
+ "romanji": "Rizādokizzu",
+ "old": "None",
+ "first_game": "Joker",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b5/DQMJ_Frou-Fry.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

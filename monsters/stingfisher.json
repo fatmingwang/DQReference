@@ -1,0 +1,65 @@
+{
+ "name": "Stingfisher",
+ "source": "https://dragon-quest.org/w/index.php?title=Stingfisher",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Stingfisher",
+   "kanji": "ポイズンバード",
+   "romanji": "Poisun bādo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/34/Venombird.gif"
+   ],
+   "hp": 50,
+   "mp": 4,
+   "exp": "26 (PS1); 39 (3DS)",
+   "gold": "8 (PS1); 12 (3DS)",
+   "attack": 50,
+   "defense": 48,
+   "agility": 55,
+   "tameRate": "1/32",
+   "bestiaryNumber": "#045",
+   "spells": "Buff",
+   "skills": "Poison Attack",
+   "locations": "Al-Balad (past); Temple Palace (past)",
+   "items": "Antidotal herb 1/32",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "15%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "50%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ポイズンバード",
+ "romanji": "Poisun bādo",
+ "old": "VenomBird",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b1/DQVII_Stingfisher_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

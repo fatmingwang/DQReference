@@ -1,0 +1,70 @@
+{
+ "name": "Mild headache",
+ "source": "https://dragon-quest.org/w/index.php?title=Mild_headache",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Mild headache",
+   "kanji": "スカルブレード",
+   "romanji": "Sukaruburēdo",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/90/Skulblade.gif"
+   ],
+   "hp": 180,
+   "mp": 16,
+   "exp": "138 (PS1); 207 (3DS)",
+   "gold": "62 (PS1); 93 (3DS)",
+   "attack": 133,
+   "defense": 79,
+   "agility": 98,
+   "tameRate": "1/128",
+   "bestiaryNumber": "#158",
+   "spells": "None",
+   "skills": "Sword Dance",
+   "locations": "(Present, after the Demon King's resurrection):; Burnmont; Faraday",
+   "items": "Strength ring 1/128",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "100%",
+   "woosh-resist": "60%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "0%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "スカルブレード",
+ "romanji": "Sukaruburēdo",
+ "old": "SkulBlade",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a8/Mild_Headache.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Zombie family"
+ ]
+}

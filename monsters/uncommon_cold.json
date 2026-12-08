@@ -1,0 +1,40 @@
+{
+ "name": "Uncommon cold",
+ "source": "https://dragon-quest.org/w/index.php?title=Uncommon_cold",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Uncommon cold",
+   "console": "DS",
+   "hp": 907,
+   "mp": 28,
+   "attack": 528,
+   "defense": 487,
+   "agility": 356,
+   "experience": 6200,
+   "gold": 104,
+   "droppedItem": "Ice crystal (common, 1/32); Icicle dirk (1/128)",
+   "skills": "C-c-cold Breath",
+   "spells": "Kasnooze; Thwack",
+   "family": "Elemental",
+   "bestiaryNumber": 235,
+   "description": "Snow elementals that could freeze even fire, and will pitilessly turn all before them to ice unless taken out of play.; ; The souls of travellers who snuff it in snowstorms are set adrift on sleety winds to be consumed by the uncommon cold.",
+   "locations": "Cringle Coast (island); Grotto"
+  }
+ ],
+ "kanji": "マッドブリザード",
+ "romanji": "Mad Blizzard",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7b/Uncommon_Cold.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

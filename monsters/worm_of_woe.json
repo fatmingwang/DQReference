@@ -1,0 +1,86 @@
+{
+ "name": "Worm of woe",
+ "source": "https://dragon-quest.org/w/index.php?title=Worm_of_woe",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/5f/Venomworm.gif"
+   ],
+   "name": "Worm of woe",
+   "hp": 500,
+   "experience": 223,
+   "gold": 123,
+   "skills": "Poison Fog ; Spider Web ; Two Turns",
+   "family": "Insect",
+   "locations": "Nottagen"
+  },
+  {
+   "game": "Dragon Quest VII Reimagined",
+   "template": "DQ7REnemy",
+   "name": "Worm of woe",
+   "kanji": "ヘルワーム",
+   "romanji": "Heru wamu",
+   "bestiary": "No. 257",
+   "family": "Nature",
+   "exp": 2662,
+   "gold": 456,
+   "hp": "2,850/3,800/4,565",
+   "mp": 22,
+   "attack": 290,
+   "defense": 138,
+   "agility": "106/118/134",
+   "evasion": "N/A",
+   "in-game-description": "Creepy crawlies named for their terrible toxins, one tiny taste of which will send you into a world of woe",
+   "spells": "N/A",
+   "skills": "Acts twice per turn; Tackles character (125% damage + stun chance); Venom Mist",
+   "habitat": "Nottagen (past)",
+   "drop": "None",
+   "fire-resist": "-140%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "-140%",
+   "dark-resist": "0%",
+   "blunt-resist": "-120%",
+   "sap-resist": "-120%",
+   "deceleratle-resist": "0%",
+   "divine-resist": "0%",
+   "elemental-resist": "0%",
+   "status-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "poof-resist": "100%",
+   "instant-death-resist": "100%",
+   "sleep-resist": "-120%",
+   "confusion-resist": "50%",
+   "paralysis-resist": "80%",
+   "poison-resist": "100%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "100%",
+   "stun-resist": "50%",
+   "stumble-resist": "0%",
+   "laugh-resist": "100%",
+   "beguile-resist": "80%",
+   "charm-resist": "100%"
+  }
+ ],
+ "kanji": "ヘルワーム",
+ "romanji": "Heru wamu",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/8d/DQVII_Frightcrawler.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Dragon Quest VII Reimagined"
+ ],
+ "categories": [
+  "Bugs",
+  "Dragon Quest VII Reimagined bosses",
+  "Dragon Quest VII bosses"
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "name": "Fuddleguana",
+ "source": "https://dragon-quest.org/w/index.php?title=Fuddleguana",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Fuddleguana",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9e/Fuddleguana_DQVI_SNES.gif"
+   ],
+   "hp": 106,
+   "mp": 10,
+   "exp": 141,
+   "gold": 64,
+   "attack": 108,
+   "defense": 69,
+   "agility": 75,
+   "tameRate": "NA",
+   "bestiaryNumber": 89,
+   "spells": "Fuddle",
+   "skills": "Confusion Attack",
+   "locations": "The Spiegelspire; Dread Realm",
+   "items": "Lucida shard 1/256",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "15%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "メダパニとかげ",
+ "romanji": "[[Fuddle",
+ "old": "None",
+ "first_game": "DQ6",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

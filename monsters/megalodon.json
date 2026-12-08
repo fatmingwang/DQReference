@@ -1,0 +1,93 @@
+{
+ "name": "Megalodon",
+ "source": "https://dragon-quest.org/w/index.php?title=Megalodon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Megalodon",
+   "kanji": "シャークマジュ",
+   "romanji": "Shākumaju",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/73/HQDQ8-284.gif"
+   ],
+   "hp": 528,
+   "mp": 32,
+   "exp": 1350,
+   "gold": 301,
+   "attack": 288,
+   "defense": 145,
+   "agility": 115,
+   "bestiaryNumber": "#284",
+   "family": "???",
+   "description": "One of the main guardians of Rhapthorne and the Black Citadel. Draws upon the power of the deepest, darkest seas to destroy the World of Light.",
+   "spells": "Kasap",
+   "skills": "Brutal hit; Scorch",
+   "locations": "Black Citadel",
+   "items": "Yggdrasil dew",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "50%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "100%",
+   "drain-resist": "50%"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Megalodon",
+   "family": "Dragon",
+   "rank": "B",
+   "description": "Serpents that reside in only the cleanest of waters.",
+   "weapons": "Axes, Hammers, Claws, Staves",
+   "traits": "Artful Dodger",
+   "resistances": "Fizzleproof",
+   "skill": "Breath",
+   "location": "-",
+   "breeding chart": "Octavian sentry x Abyss diver"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Megalodon",
+   "family": "Dragon",
+   "rank": "B",
+   "size": "S",
+   "weapons": "Axes, Hammers, Claws, Staves",
+   "traits": "Artful Dodger, Magic Regenerator",
+   "resistances": "Immune to Fizzle and Magical Sabotage",
+   "skill": "Breath",
+   "location": "-",
+   "breeding chart": "Ethereal serpent x Rotten egg; Gasbagon x Dark slime knight"
+  }
+ ],
+ "kanji": "シャークマジュ",
+ "romanji": "Shākumaju",
+ "first_game": "Dragon Quest VIII",
+ "appears_in": [
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses"
+ ]
+}

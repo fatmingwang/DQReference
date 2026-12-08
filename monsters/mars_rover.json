@@ -1,0 +1,65 @@
+{
+ "name": "Mars rover",
+ "source": "https://dragon-quest.org/w/index.php?title=Mars_rover",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Mars rover",
+   "kanji": "マッドドッグ",
+   "romanji": "Maddodoggu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/3f/HQDQ8-90.gif"
+   ],
+   "hp": 78,
+   "mp": 0,
+   "exp": 56,
+   "gold": 17,
+   "attack": 77,
+   "defense": 63,
+   "agility": 58,
+   "bestiaryNumber": "#090",
+   "family": "Beast",
+   "description": "Quick-witted dog monsters. Their loud barks serve to intimidate the enemy and summon allies.",
+   "spells": "None",
+   "skills": "Call for backup (Mars rover); War Cry",
+   "locations": "Mole Hole",
+   "items": "Iron cuirass 1/128; Chain whip 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "25%",
+   "flame-resist": "0%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "15%",
+   "shock-resist": "15%",
+   "sleep-resist": "50%",
+   "confusion-resist": "15%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "0%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "マッドドッグ",
+ "romanji": "Maddodoggu",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d8/DQVIII_Mars_Rover.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

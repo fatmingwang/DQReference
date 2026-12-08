@@ -1,0 +1,68 @@
+{
+ "name": "Dark turkey",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_turkey",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dark turkey",
+   "kanji": "デスターキー",
+   "romanji": "Desutākī",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6c/HQDQ8-189.gif"
+   ],
+   "hp": "214*",
+   "mp": 12,
+   "exp": "309*",
+   "gold": "73* (PS2); 110* (3DS)",
+   "attack": "158*",
+   "defense": "129*",
+   "agility": "110*",
+   "bestiaryNumber": "#189",
+   "family": "Bird",
+   "description": "Once able to fly freely, these fearsome birds descended from the skies long ago to become swordsmen on terra firma. They taunt their foes by calling them 'chickens'.",
+   "spells": "Kasap*; Kabuff*",
+   "skills": "Wind Sickles; War Cry",
+   "locations": "World of Darkness; Dark Godbird's Eyrie; Summoned by Gemon; After the fall of Black Citadel:; Farebury Region; Alexandria Region (night only); Kingdom of Ascantha; Pickham Region; Kingdom of Trodain; West Argonia (day only); Hill on Argonia's Western Border (night only); Mountain Overlooking Desert (night only)",
+   "items": "Garter 1/32; Dream blade 1/128",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "woosh-resist": "25%",
+   "crack-resist": "25%",
+   "zap-resist": "0%",
+   "flame-resist": "25%",
+   "ice-resist": "25%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "50%",
+   "paralysis-resist": "50%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "15%",
+   "remake-changes": "Amount of gold dropped increased."
+  }
+ ],
+ "kanji": "デスターキー",
+ "romanji": "Desutākī",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/31/DQVIII_Dark_turkey.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

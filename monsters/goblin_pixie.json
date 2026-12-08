@@ -1,0 +1,61 @@
+{
+ "name": "Goblin pixie",
+ "source": "https://dragon-quest.org/w/index.php?title=Goblin_pixie",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Goblin pixie",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2b/Highmage.gif"
+   ],
+   "hp": 20,
+   "mp": 3,
+   "exp": 22,
+   "gold": 21,
+   "attack": 27,
+   "defense": 22,
+   "agility": 15,
+   "tameRate": "NA",
+   "bestiaryNumber": 18,
+   "spells": "Crack",
+   "skills": "None",
+   "items": "Cypress stick 1/64",
+   "evasion": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "15%",
+   "drain-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "60%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ハエまどう",
+ "romanji": "Fly Mage",
+ "old": "Fly mage",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/36/DQVI_DS_Goblin_Pixie.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

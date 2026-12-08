@@ -1,0 +1,43 @@
+{
+ "name": "Wight emperor",
+ "source": "https://dragon-quest.org/w/index.php?title=Wight_emperor",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Wight Emperor",
+   "console": "DS",
+   "hp": 488,
+   "mp": 120,
+   "attack": 465,
+   "defense": 455,
+   "agility": 242,
+   "experience": 5250,
+   "gold": 185,
+   "droppedItem": "Mitre (common, 1/64); Surplice (rare, 1/128)",
+   "spells": "Kazam; Kafuddle; Kathwack",
+   "family": "Undead",
+   "bestiaryNumber": 232,
+   "description": "Spine-chilling sorcerers who cast Kazam, Kafuddle and Kathwack. Face them unprepared at your own peril.; ; They believe that life is pain and death is eternal happiness, and love treating travellers to a taste of 'contentment'.",
+   "locations": "Grotto"
+  }
+ ],
+ "kanji": "ロードコープス",
+ "romanji": "Lord Corpse",
+ "first_game": "DQ9",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/70/DQIX_Wight_Emperor.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Zombie family"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Ripped rabbit",
+ "source": "https://dragon-quest.org/w/index.php?title=Ripped_rabbit",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Ripped rabbit",
+   "hp": 1390,
+   "mp": 290,
+   "attack": 640,
+   "defense": 380,
+   "wisdom": 290,
+   "agility": 550,
+   "bestiary": "#239",
+   "rank": "D",
+   "in-game-description": "There's nothing funny about these bunnies. They hopped out of the warren young and got their education in the school of hard knocks, meaning solitude holds no fear for them",
+   "talents": "Wild Child (lv. 1)",
+   "traits": "Agent of Chaos (lv. 1); Critical Triumph (lv. 20); Strangely Alluring (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Deadly Touch (lv. 1); Supreme Sidestepper (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "50%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "25%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "25%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "0%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "old": "None",
+ "first_game": "Dragon Quest X",
+ "art": [
+  "https://dragon-quest.org/w/images/d/de/Ripped_rabbit_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

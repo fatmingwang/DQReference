@@ -1,0 +1,60 @@
+{
+ "name": "Chicken poxer",
+ "source": "https://dragon-quest.org/w/index.php?title=Chicken_poxer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Chicken poxer",
+   "kanji": "マンルースター",
+   "romanji": "Manrusutā",
+   "bestiaryNumber": 95,
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/be/Chickenpoxer_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/c/cd/Chicken_poxer_ds.png"
+   ],
+   "hp": 85,
+   "mp": 0,
+   "attack": 81,
+   "defense": 80,
+   "agility": 61,
+   "exp": 108,
+   "gold": 40,
+   "spells": "None",
+   "skills": "Calls for backup; Hot Gas",
+   "item": "Chimaera wing( 1/64)",
+   "locations": "Femiscyra region",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "25%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "75%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "100%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "マンルースター",
+ "romanji": "Manrusutā",
+ "old": "Mantam",
+ "first_game": "Dragon Quest IV",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV",
+  "Dragon Quest Rivals"
+ ],
+ "categories": []
+}

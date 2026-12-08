@@ -1,0 +1,58 @@
+{
+ "name": "Kirk Buzzer",
+ "source": "https://dragon-quest.org/w/index.php?title=Kirk_Buzzer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Kirk Buzzer",
+   "kanji": "とうぞくバコタ",
+   "romanji": "Thief Bakota",
+   "bestiaryNumber": "None",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6b/KirkBuzzer_DQIV_NES.gif"
+   ],
+   "hp": 1000,
+   "mp": 255,
+   "attack": 138,
+   "defense": 125,
+   "agility": 79,
+   "exp": 7400,
+   "gold": "None",
+   "spells": "Crackle; Kabuff",
+   "skills": "Muster Strength",
+   "item": "Seed of agility (100%)",
+   "locations": "Cove's Cove",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "75%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "とうぞくバコタ",
+ "romanji": "Touzoku Bakota",
+ "old": "Bakor",
+ "first_game": "Dragon Quest II",
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Dragon Quest III HD-2D Remake characters",
+  "Dragon Quest III characters",
+  "Dragon Quest IV bosses"
+ ]
+}

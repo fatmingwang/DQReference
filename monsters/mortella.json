@@ -1,0 +1,32 @@
+{
+ "name": "Mortella",
+ "source": "https://dragon-quest.org/w/index.php?title=Mortella",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Mortella",
+   "family": "Demon",
+   "rank": "A",
+   "size": "M",
+   "weapons": "Whips, Spears, Claws, Staves",
+   "traits": "Hit Squad, Big Hitter, Paralyzing Touch, Heckling Hector",
+   "resistances": "Vulnerable to Blade Blunter, Immune to Cold Breath, Whack, and Decelerate",
+   "skill": "Mortella",
+   "location": "Dark World",
+   "breeding chart": "Overkilling machine x Dual duellers, Thornella, Dorsal fiend, or Exorsus"
+  }
+ ],
+ "first_game": "DQMJ2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b4/DQMJ2_Mortella.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

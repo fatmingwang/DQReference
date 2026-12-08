@@ -1,0 +1,59 @@
+{
+ "name": "Croc-a-bugle-doo",
+ "source": "https://dragon-quest.org/w/index.php?title=Croc-a-bugle-doo",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Croc-a-bugle-doo",
+   "kanji": "クロコマーチ",
+   "romanji": "Kuroko māchi",
+   "hp": 1390,
+   "mp": 610,
+   "attack": 580,
+   "defense": 270,
+   "wisdom": 380,
+   "agility": 460,
+   "bestiary": "#075",
+   "rank": "F",
+   "in-game-description": "They toot their surprisingly spiffy marching tune loud and proud in lock step with their crocodilian chums, inevitably bringing traffic to a standstill as they leisurely stride through the streets.",
+   "talents": "Fortifier (lv. 1); Attack Booster I (lv. 20); Bang Ward (lv. 40)",
+   "traits": "Metal Medley (lv. 1); Bigger Upper (lv. 20); Rando-Accel (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Decontaminate (lv. 1); Late Bloomer (lv. 60)",
+   "habitat": "Circle of Indulgence - Lower & Middle Echelons ()",
+   "items": "Smelling salts (Common); Seed of resilience (Rare)",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "explosion-resist": "25%",
+   "ice-resist": "0%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "クロコマーチ",
+ "romanji": "Kuroko māchi",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/8/85/DQM3_Croc-a-Bugle-Doo_Art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": []
+}

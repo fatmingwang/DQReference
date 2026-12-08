@@ -1,0 +1,63 @@
+{
+ "name": "Madder merman",
+ "source": "https://dragon-quest.org/w/index.php?title=Madder_merman",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Madder Merman",
+   "kanji": "レッドマーマン",
+   "romanji": "Reddo maman",
+   "bestiaryNumber": "#233",
+   "family": "Aquatic; Beast; Demon",
+   "description": "A monster met on the rocks where the mermaids like to sun themselves. It's particularly proud of its bright red body",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/01/Madder_merman_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 289,
+   "mp": 5,
+   "exp": 350,
+   "gold": 17,
+   "attack": 127,
+   "defense": 168,
+   "agility": 38,
+   "spells": "Sap",
+   "skills": "N/A",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Gaggle Rock",
+   "evasion": "N/A",
+   "fire-resist": "-150%",
+   "fire2-resist": "-125%",
+   "explosion-resist": "-125%",
+   "ice-resist": "25%",
+   "wind-resist": "-125%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "25%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "25%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "レッドマーマン",
+ "romanji": "Reddo maman",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses"
+ ]
+}

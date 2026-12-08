@@ -1,0 +1,32 @@
+{
+ "name": "Multicolour mannequin",
+ "source": "https://dragon-quest.org/w/index.php?title=Multicolour_mannequin",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Multicolour mannequin",
+   "listNumber": 139,
+   "fieldNotes": "A rainbow-coloured relative of the mud mannequin whose pottery body packs a serious magical punch. It takes a long time and carefully controlled exposure to the elements for its distinctive design to develop.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ea/Multicolour_mannequin_DQH2.png"
+   ],
+   "exp": 559,
+   "gold": "184g",
+   "markedVersion": "Yes",
+   "item": "Colourful cocoon, Technicolour dreamcloth",
+   "locations": "Greena Pastures"
+  }
+ ],
+ "kanji": "マッドレインボー",
+ "romanji": "Maddoreinbō",
+ "old": "n/a",
+ "first_game": "DQ10",
+ "appears_in": [
+  "Dragon Quest Heroes II",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

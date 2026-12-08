@@ -1,0 +1,37 @@
+{
+ "name": "Lethal charmour",
+ "source": "https://dragon-quest.org/w/index.php?title=Lethal_charmour",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Dragooner",
+   "kanji": "ガーディアン",
+   "romanji": "Gaadian",
+   "hp": 335,
+   "mp": 0,
+   "exp": 512,
+   "gold": 150,
+   "attack": 255,
+   "defense": 160,
+   "agility": 130,
+   "tameRate": "NA",
+   "bestiaryNumber": 158,
+   "spells": "None",
+   "skills": "Normal attack; Desperate attack; Dragon Slash; Calls for backup (Cureslime)",
+   "locations": "Undersea Treasure Chamber; Gallows Moor; Mortamor's Dreadlair; Fungeon",
+   "items": "Iron armour"
+  }
+ ],
+ "kanji": "ガーディアン",
+ "romanji": "Gaadian",
+ "old": "Dragooner (Dragon Quest VI DS)",
+ "first_game": "Dragon Quest VI",
+ "appears_in": [
+  "Dragon Quest Monster Battle Road Victory",
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Hippopotamiss",
+ "source": "https://dragon-quest.org/w/index.php?title=Hippopotamiss",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Hippopotamiss",
+   "bestiaryNumber": 132,
+   "hp": 138,
+   "mp": 2,
+   "attack": 135,
+   "defense": 160,
+   "agility": 56,
+   "exp": 295,
+   "gold": 50,
+   "tameRate": "N/A",
+   "spells": "Kaclang",
+   "skills": "Defend",
+   "item": "Iron shield 1/32",
+   "locations": "Stairway to Zenithia",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "67%",
+   "fire-breath-resist": "67%",
+   "bang-resist": "67%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "67%",
+   "zap-resist": "67%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "0%",
+   "drain-resist": "67%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "20%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/29/Hippopotamiss_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/6/62/Hippopotamiss.png"
+   ]
+  }
+ ],
+ "kanji": "ビヒーモス",
+ "romanji": "Behemoth",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

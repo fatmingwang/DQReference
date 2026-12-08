@@ -1,0 +1,67 @@
+{
+ "name": "Dark devildog",
+ "source": "https://dragon-quest.org/w/index.php?title=Dark_devildog",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Dark devildog",
+   "kanji": "ダークデーブル",
+   "romanji": "Dākudēburu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9a/HQDQ8-217.gif"
+   ],
+   "hp": 397,
+   "mp": 0,
+   "exp": 398,
+   "gold": 71,
+   "attack": 312,
+   "defense": 153,
+   "agility": 105,
+   "bestiaryNumber": "#217",
+   "family": "Beast",
+   "description": "These powerful dog-monsters are a handful in their own right, but become even more difficult to defeat when they call upon hell's gatekeepers for help.",
+   "spells": "None",
+   "skills": "Call for backup (Hell's gatekeeper); Throw a collar (Stun ally for 1 turn); War Cry",
+   "locations": "Dragovian Path",
+   "items": "Iron headgear 1/64; Life bracer 1/128",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "25%",
+   "woosh-resist": "25%",
+   "crack-resist": "50%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "50%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "ダークデーブル",
+ "romanji": "Dākudēburu",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/be/DQVIII_Dark_Devildog.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VIII",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": []
+}

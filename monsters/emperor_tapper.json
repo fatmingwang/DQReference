@@ -1,0 +1,25 @@
+{
+ "name": "Emperor tapper",
+ "source": "https://dragon-quest.org/w/index.php?title=Emperor_tapper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest X",
+   "template": "Enemy",
+   "name": "Emperor tapper",
+   "family": "Aquatic"
+  }
+ ],
+ "kanji": "こうていタップ",
+ "first_game": "DQ10",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/DQX_Emperor_Tapper.png"
+ ],
+ "appears_in": [
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

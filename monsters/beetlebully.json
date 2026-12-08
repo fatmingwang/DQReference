@@ -1,0 +1,53 @@
+{
+ "name": "Beetlebully",
+ "source": "https://dragon-quest.org/w/index.php?title=Beetlebully",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker",
+   "template": "DQMJmonster",
+   "name": "Beetlebully",
+   "family": "Nature",
+   "rank": "S",
+   "description": "Their huge horns are heralded as the horror of the insect world.",
+   "weapons": "Spears, Axes, Hammers, Staves",
+   "traits": "Psycho",
+   "resistances": "Vulnerable to Frizz, Dazzleproof",
+   "skill": "Bounty Hunter",
+   "location": "-",
+   "breeding chart": "Beetleboy x Metal king slime"
+  },
+  {
+   "game": "Dragon Quest Monsters: Joker 2",
+   "template": "DQMJ2monster",
+   "name": "Beetlebully",
+   "family": "Nature",
+   "rank": "S",
+   "size": "S",
+   "weapons": "Axes, Spears, Hammers, Staves",
+   "traits": "Psycho",
+   "resistances": "Vulnerable to Frizz, Immune to Poison, Confusion, Inaction, Paralysis, and Sleep",
+   "skill": "Bounty Hunter",
+   "location": "-",
+   "breeding chart": "Beetleboy x Metal king slime"
+  }
+ ],
+ "kanji": "ヘラクレイザー",
+ "romanji": "Herakureizā",
+ "first_game": "Dragon Quest Monsters: Joker",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/03/DQMJ_Beetlebully.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker",
+  "Dragon Quest Monsters: Joker 2",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

@@ -1,0 +1,32 @@
+{
+ "name": "Evil Beast Hihyurude",
+ "source": "https://dragon-quest.org/w/index.php?title=Evil_Beast_Hihyurude",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+   ],
+   "name": "Baboon beast",
+   "console": "DS",
+   "hp": 2100,
+   "mp": 400,
+   "attack": 550,
+   "defense": 640,
+   "agility": 560,
+   "bestiaryNumber": 388
+  }
+ ],
+ "kanji": "邪獣ヒヒュルデ",
+ "first_game": "Dragon Quest Monsters: Joker 2 Pro",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/0/04/DQMJ2_Pro_Baboon_Beast.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2 Pro"
+ ],
+ "categories": []
+}

@@ -1,0 +1,61 @@
+{
+ "name": "Box of Tricks",
+ "source": "https://dragon-quest.org/w/index.php?title=Box_of_Tricks",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ83DSEnemy",
+   "name": "Box of Tricks",
+   "kanji": "混沌の箱",
+   "romanji": "Chaotic box",
+   "hp": 500,
+   "mp": 255,
+   "exp": 1000,
+   "gold": 666,
+   "attack": 369,
+   "defense": 222,
+   "agility": 150,
+   "bestiaryNumber": "#306",
+   "family": "Special (Material)",
+   "description": "A chestful of trouble inside which chaos reins.",
+   "spells": "Thwack",
+   "skills": "Brutal strike; Sweet Breath",
+   "locations": "Isolated Plateau",
+   "items": "Seed of skill 1/32",
+   "evasion": "1/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "25%",
+   "woosh-resist": "50%",
+   "crack-resist": "50%",
+   "zap-resist": "0%",
+   "flame-resist": "50%",
+   "ice-resist": "50%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "100%",
+   "paralysis-resist": "100%",
+   "shock-resist": "50%",
+   "sleep-resist": "100%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "100%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "混沌の箱",
+ "romanji": "Chaotic box",
+ "first_game": "Dragon Quest VIII",
+ "art": [
+  "https://dragon-quest.org/w/images/0/0d/Box_of_tricks_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII 3DS"
+ ],
+ "categories": []
+}

@@ -1,0 +1,61 @@
+{
+ "name": "Combatterpillar",
+ "source": "https://dragon-quest.org/w/index.php?title=Combatterpillar",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Combatterpillar",
+   "bestiaryNumber": 7,
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/86/Combatterpillar_snes.png",
+    "https://dragon-quest.org/w/images/a/a2/Combatterpillar_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/4/42/Combatterpillar_DQV_DS.png"
+   ],
+   "hp": 15,
+   "mp": 0,
+   "attack": 12,
+   "defense": 8,
+   "agility": 5,
+   "exp": 4,
+   "gold": 4,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "None",
+   "item": "Seed of wisdom 1/128",
+   "locations": "Roundbeck area (G1); Uptaten Towers area (G1); Talon Tower area",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "cool-breath-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "0%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "グリーンワーム",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/2/25/DQV_Combatterpillar.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

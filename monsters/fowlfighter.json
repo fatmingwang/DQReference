@@ -1,0 +1,65 @@
+{
+ "name": "Fowlfighter",
+ "source": "https://dragon-quest.org/w/index.php?title=Fowlfighter",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Fowlfighter",
+   "kanji": "チキンドラゴ",
+   "romanji": "Chikindorago",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/f6/HQDQ8-206.gif"
+   ],
+   "hp": 285,
+   "mp": 255,
+   "exp": 376,
+   "gold": 60,
+   "attack": 245,
+   "defense": 165,
+   "agility": 118,
+   "bestiaryNumber": "#206",
+   "family": "Bird",
+   "description": "Bird-like monsters that patrol the halls of the Black Citadel. They carry swords consecrated by the Lord of Darkness himself.",
+   "spells": "None",
+   "skills": "Acts twice per turn on odd turns; Thin Air; War Cry",
+   "locations": "Black Citadel; After the fall of Black Citadel:; Kingdom of Ascantha; Princess Minnie's Castle; West Argonia (night only)",
+   "items": "Garter 1/64; Bastard sword 1/256",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "0%",
+   "flame-resist": "0%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "50%",
+   "poison-resist": "15%",
+   "paralysis-resist": "50%",
+   "shock-resist": "100%",
+   "sleep-resist": "50%",
+   "confusion-resist": "50%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "100%",
+   "dance-resist": "100%",
+   "sap-resist": "50%",
+   "drain-resist": "100%"
+  }
+ ],
+ "kanji": "チキンドラゴ",
+ "romanji": "Chikindorago",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/b/be/DQVIII_Fowlfighter.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

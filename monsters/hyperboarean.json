@@ -1,0 +1,62 @@
+{
+ "name": "Hyperboarean",
+ "source": "https://dragon-quest.org/w/index.php?title=Hyperboarean",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Hyperboarean",
+   "kanji": "アバランチャー",
+   "romanji": "Aburanchya",
+   "hp": 1390,
+   "mp": 330,
+   "attack": 610,
+   "defense": 530,
+   "wisdom": 300,
+   "agility": 480,
+   "bestiary": "#252",
+   "rank": "C",
+   "in-game-description": "These powerful porkers are pure trouble on trotters, capable of causing avalanches just for the fun of it. They are secretly rather proud of their sizeable yet shapely rumps",
+   "talents": "Paragon (lv. 1)",
+   "traits": "Miraculous Touch (lv. 1); Ultra Crafty Stunner (lv. 20); Close Scraper (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Uber Demonsbane (lv. 1); Evasive Impulse (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "0%",
+   "wind-resist": "50%",
+   "earth-resist": "50%",
+   "explosion-resist": "0%",
+   "ice-resist": "-25%",
+   "electricity-resist": "0%",
+   "light-resist": "0%",
+   "dark-resist": "25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "25%",
+   "confusion-resist": "-25%",
+   "sleep-resist": "50%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "アバランチャー",
+ "romanji": "Aburanchya",
+ "old": "None",
+ "first_game": "DQ10",
+ "art": [
+  "https://dragon-quest.org/w/images/4/44/Hyperboarean_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Greek mythology"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "name": "Chiromancer",
+ "source": "https://dragon-quest.org/w/index.php?title=Chiromancer",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest III HD-2D Remake",
+   "template": "DQ3HD2DEnemy",
+   "name": "Chiromancer",
+   "kanji": "ウォーロック",
+   "romanji": "Worokku",
+   "bestiaryNumber": "#151",
+   "family": "None",
+   "description": "A malevolent magician who guarded the blue orb alongside Madvlad. To make up for its self-perceived weakness, it learnt the Oomph spell, but this failed to prevent its downfall",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/10/Chiromancer_DQ_III_HD_sprite.png"
+   ],
+   "hp": 940,
+   "mp": 710,
+   "exp": 4960,
+   "gold": 1546,
+   "attack": 124,
+   "defense": 224,
+   "agility": 99,
+   "spells": "Dazzle; Oomph; Swoosh; Zing; Frizzle",
+   "skills": "Double Up; Muster Strength; Recovers HP per turn",
+   "item": "Somatic staff 1/256",
+   "locations": "Gaia's Navel",
+   "evasion": "1/64",
+   "fire-resist": "25%",
+   "fire2-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "0%",
+   "wind-resist": "25%",
+   "strike-resist": "0%",
+   "lightning-resist": "-150%",
+   "drain-magic-resist": "25%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stumble-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ウォーロック",
+ "romanji": "Worokku",
+ "old": "None",
+ "first_game": "DQ3HD",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/85/Chiromancer_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest III HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest III HD-2D Remake bosses"
+ ]
+}

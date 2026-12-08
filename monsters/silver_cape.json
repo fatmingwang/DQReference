@@ -1,0 +1,76 @@
+{
+ "name": "Silver cape",
+ "source": "https://dragon-quest.org/w/index.php?title=Silver_cape",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Silver cape",
+   "kanji": "シルバーマント",
+   "romanji": "Shirubāmanto",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/22/DQT_Silver_Cape.png"
+   ],
+   "family": "Undead",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 913,
+   "mp": 317,
+   "move": 2,
+   "attack": 495,
+   "defense": 242,
+   "agility": 453,
+   "wisdom": 162,
+   "weight": 35,
+   "bskill1": "Thunderstrike",
+   "bskill2": "Phantom Stroke*",
+   "bskill3": "Thunder Falcon Slash*",
+   "askill1": "Evasion Cape / Stats Up",
+   "askill2": "Sizz Res +25 / Stats Up",
+   "askill3": "Instant Move +: Raises Move for 1 turn at battle start. / Stats Up; Thunder Falcon Slash Potency +5%",
+   "askill4": "Crack Res +25 / Stats Up",
+   "askill5": "AGL +10 / Stats Up; Thunder Falcon Slash Potency +5%",
+   "lperk1": "Raises ATK of undead allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "ATK +10; AGL +15",
+   "bperk2": "Ghost Walker: Can phase through enemies and obstacles.",
+   "bperk3": "Thunder Falcon Slash Potency +2%",
+   "aperk1": "Evasion Cape: Raises evasion rate for 3 turns at battle start.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Half Res",
+   "poison-resist": "Half Res",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Normal",
+   "blind-resist": "Super Weak",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Immune",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "シルバーマント",
+ "romanji": "Shirubāmanto",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/6/62/DQX_Silver_Cape.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

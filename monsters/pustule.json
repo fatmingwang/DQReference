@@ -1,0 +1,67 @@
+{
+ "name": "Pustule",
+ "source": "https://dragon-quest.org/w/index.php?title=Pustule",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Pustule",
+   "kanji": "グロン",
+   "romanji": "Guron",
+   "sprites": [
+    "https://dragon-quest.org/w/images/3/34/Gron.gif"
+   ],
+   "hp": 140,
+   "mp": 6,
+   "exp": "71 (PS1); 107 (3DS)",
+   "gold": "25 (PS1); 38 (3DS)",
+   "attack": 99,
+   "defense": 40,
+   "agility": 55,
+   "tameRate": "1/128",
+   "bestiaryNumber": "#110",
+   "spells": "Kasap",
+   "skills": "Poison Attack; Tongue Bashing",
+   "locations": "Vogograd region; Mount Gora",
+   "items": "Hairband 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "100%",
+   "crack-resist": "0%",
+   "woosh-resist": "60%",
+   "zap-resist": "0%",
+   "whack-resist": "15%",
+   "poof-resist": "80%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "100%",
+   "drain-resist": "100%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "100%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "グロン",
+ "romanji": "Guron",
+ "old": "Gron",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e1/DQVII_Gron.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": [
+  "Zombie family"
+ ]
+}

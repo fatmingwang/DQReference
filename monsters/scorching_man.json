@@ -1,0 +1,69 @@
+{
+ "name": "Scorching man",
+ "source": "https://dragon-quest.org/w/index.php?title=Scorching_man",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Scorching man",
+   "kanji": "バーニングブレス",
+   "romanji": "Burning breath",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/20/Burning_breath_DQVI_SFC.png",
+    "https://dragon-quest.org/w/images/e/ea/Scorching_man_DQVI_DS.png"
+   ],
+   "hp": 88,
+   "mp": 0,
+   "exp": 132,
+   "gold": 63,
+   "attack": 70,
+   "defense": 59,
+   "agility": 55,
+   "tameRate": "NA",
+   "bestiaryNumber": "#068",
+   "spells": "None",
+   "skills": "Fire Breath; Flame Breath",
+   "locations": "Aridea region; Isle o' Smiles region; The Spiegelspire region; Murdaw's Keep",
+   "items": "Seed of wisdom 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "100%",
+   "sizz-resist": "100%",
+   "bang-resist": "60%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "25%",
+   "whack-resist": "50%",
+   "poof-resist": "80%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "100%",
+   "sap-resist": "15%",
+   "poison-resist": "0%",
+   "stun-resist": "15%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "100%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "100%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "バーニングブレス",
+ "romanji": "Bāninguburesu",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fc/DQVI_Scorching_man.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Elementals"
+ ]
+}

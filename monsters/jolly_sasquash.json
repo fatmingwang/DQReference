@@ -1,0 +1,72 @@
+{
+ "name": "Jolly sasquash",
+ "source": "https://dragon-quest.org/w/index.php?title=Jolly_sasquash",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Jolly sasquash",
+   "kanji": "ツリースロース",
+   "romanji": "Tsurīsurōsu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/84/DQT_Jolly_Sasquash.png"
+   ],
+   "family": "Beast",
+   "role": "Debuff",
+   "lvl": 120,
+   "hp": 1101,
+   "mp": 257,
+   "move": 2,
+   "attack": 382,
+   "defense": 368,
+   "agility": 323,
+   "wisdom": 178,
+   "weight": 35,
+   "bskill1": "Booming Helichopter",
+   "bskill2": "Kabuff*",
+   "bskill3": "Snowball Toss*; Talent Blossoming: Cold Fission",
+   "askill1": "Sporadic Snowball Toss Stance/Stats Up",
+   "askill2": "Crack Res +25/Stats Up",
+   "askill3": "Snowball Toss Potency +5%/Stats Up; Diamond Dust Potency +5%",
+   "askill4": "Bang Res +25/Stats Up",
+   "askill5": "Snowball Toss Potency +5%/Stats Up; Diamond Dust Potency +5%",
+   "lperk1": "Lowers enemy ATK by 5% in a 5x5 square around it.",
+   "bperk1": "ATK +10",
+   "bperk2": "Max HP +20",
+   "bperk3": "Snowball Toss Potency +2%",
+   "aperk1": "Sporadic Snowball Toss Stance: Occasionally attacks with Snowball Toss if within range to counter when attacked by enemy.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Normal",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Super Weak",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Immune",
+   "blind-resist": "Half Res",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "ツリースロース",
+ "romanji": "Tsurīsurōsu",
+ "first_game": "DQTact",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/8/84/DQT_Jolly_Sasquash.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

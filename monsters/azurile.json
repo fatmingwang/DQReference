@@ -1,0 +1,64 @@
+{
+ "name": "Azurile",
+ "source": "https://dragon-quest.org/w/index.php?title=Azurile",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Azurile",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/be/Azurile_DQM2_GBC.png"
+   ],
+   "level": 75,
+   "hp": "8/10",
+   "mp": "7/10",
+   "attack": "7/10",
+   "defense": "7/10",
+   "wisdom": "7/10",
+   "agility": "7/10",
+   "family": "Bird",
+   "in-game-description": "Flies and runs at the same speed.",
+   "abilities": "HellBlast, LifeSong, Meditate",
+   "breeding": "RainHawk x ??? family; Shantak x GoldGolem",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Immune",
+   "bang-resist": "Strong",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Immune",
+   "woosh-resist": "Immune",
+   "rock-resist": "Immune",
+   "zap-resist": "Immune",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Immune",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Strong",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "Immune",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Weak",
+   "dazzle-resist": "Weak",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Immune",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "キングアズライル",
+ "romanji": "King Azurile",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest Monsters 2",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Twisted Sister",
+ "source": "https://dragon-quest.org/w/index.php?title=Twisted_Sister",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Twister Sister",
+   "kanji": "ルナティックマージ",
+   "romanji": "Runateikku maji",
+   "bestiaryNumber": "#231",
+   "family": "Beast; Humanoid; Undead",
+   "description": "A monster met in the mountains north of Rippleport. It tried to tempt the people of the town away and encourage them to commit acts of evil",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/48/Twister_sister_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 520,
+   "mp": 176,
+   "exp": 1100,
+   "gold": 192,
+   "attack": 73,
+   "defense": 100,
+   "agility": 36,
+   "spells": "Dazzle; Heal; Sap; Sizzle",
+   "skills": "Acts 1~2 times per turn",
+   "item": "N/A",
+   "steal": "N/A",
+   "locations": "Mountains North of Rippleport",
+   "evasion": "N/A",
+   "fire-resist": "75%",
+   "fire2-resist": "75%",
+   "explosion-resist": "25%",
+   "ice-resist": "75%",
+   "wind-resist": "25%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "-125%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "100%",
+   "kamikazee-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "100%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "25%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "25%"
+  }
+ ],
+ "kanji": "ルナティックマージ",
+ "romanji": "Runateikku maji",
+ "old": "None",
+ "first_game": "DQ2HD",
+ "appears_in": [
+  "Dragon Quest II HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest II HD-2D Remake bosses",
+  "Dragon Quest II HD-2D Remake characters"
+ ]
+}

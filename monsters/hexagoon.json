@@ -1,0 +1,54 @@
+{
+ "name": "Hexagoon",
+ "source": "https://dragon-quest.org/w/index.php?title=Hexagoon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/f/fb/Hexagoon.png"
+   ],
+   "bestiaryNumber": 257,
+   "name": "Hexagoon",
+   "hp": 93,
+   "mp": 18,
+   "attack": 30,
+   "defense": 22,
+   "agility": 11,
+   "experience": 175,
+   "gold": 100,
+   "drop": "Magic beast hide 100%",
+   "family": "Beast",
+   "description": "Hideous hulk that once prowled the passage of the Hexagon, preying on travellers. The earth shakes with its every step. Its diet consists mainly of rocks and boulders, and it loves dark places, so the Hexagon made a marvellous home.",
+   "location": "The Hexagon - B1",
+   "fire": 100,
+   "ice": 100,
+   "wind": 100,
+   "earth": 100,
+   "light": 100,
+   "dark": 100,
+   "blast": 100,
+   "drnmp": 100,
+   "petri": 100,
+   "attract": 100,
+   "atkdown": 100,
+   "defdown": 100,
+   "agidown": 100,
+   "mrdown": 100
+  }
+ ],
+ "kanji": "ブルドーガ",
+ "romanji": "Bulldōga",
+ "caption": "Hexagoon sprite from Dragon Quest IX",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fb/Hexagoon.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Horriflying saucers",
+ "source": "https://dragon-quest.org/w/index.php?title=Horriflying_saucers",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Horrifying saucers",
+   "kanji": "おばけプレート",
+   "romanji": "Obake pureto",
+   "hp": 1410,
+   "mp": 260,
+   "attack": 630,
+   "defense": 380,
+   "wisdom": 420,
+   "agility": 470,
+   "bestiary": "#291",
+   "rank": "F",
+   "in-game-description": "Sick and tired of all the chips and cracks inflicted on them by careless humans, these grudgeful gangs of crockery have taken on monstrous form. Next time you drop a plate, be on your guard!",
+   "talents": "Thrill-Seeker (lv. 1)",
+   "traits": "Naked Ambition (lv. 1); Metal Medley (lv. 20); Rando-Mister (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Insult to Injury (lv. 1); Big Bully (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "25%",
+   "wind-resist": "-25%",
+   "earth-resist": "25%",
+   "explosion-resist": "0%",
+   "ice-resist": "50%",
+   "electricity-resist": "50%",
+   "light-resist": "0%",
+   "dark-resist": "0%",
+   "debilitation-resist": "-25%",
+   "bedazzlement-resist": "25%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "50%",
+   "sleep-resist": "-25%",
+   "paralysis-resist": "0%",
+   "stun-resist": "25%",
+   "poison-resist": "50%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "おばけプレート",
+ "romanji": "Obake pureto",
+ "old": "None",
+ "first_game": "DQM3",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/12/Horriflying_saucers_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

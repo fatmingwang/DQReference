@@ -1,0 +1,42 @@
+{
+ "name": "Wishmaster",
+ "source": "https://dragon-quest.org/w/index.php?title=Wishmaster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Wishmaster",
+   "console": "DS",
+   "hp": 663,
+   "mp": 255,
+   "attack": 513,
+   "defense": 563,
+   "agility": 96,
+   "experience": 5500,
+   "gold": 75,
+   "droppedItem": "Densinium (common, 1/32); Holy femail (rare, 1/128)",
+   "skills": "Crackerwhack",
+   "spells": "Kaboom",
+   "family": "Beast",
+   "bestiaryNumber": 211,
+   "locations": "Djust Desert (high ground); Grotto",
+   "description": "They pound the ground, toppling enemies all around, then, as if that wasn't enough, they clobber them with Kaboom as well.; ; Demons once worshipped by a long-forgotten civilisation. They granted wishes to those who made sacrifices in their name."
+  }
+ ],
+ "kanji": "ギリメカラ",
+ "romanji": "Girimekhala",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/55/DQIX_Wishmaster.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D"
+ ],
+ "categories": []
+}

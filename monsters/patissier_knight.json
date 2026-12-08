@@ -1,0 +1,73 @@
+{
+ "name": "Patissier knight",
+ "source": "https://dragon-quest.org/w/index.php?title=Patissier_knight",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Pâtissier knight",
+   "kanji": "パティシエナイト",
+   "romanji": "Patishienaito",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/9f/DQT_PatissierKnightArt.png"
+   ],
+   "family": "Slime",
+   "role": "Debuff",
+   "lvl": 120,
+   "hp": 940,
+   "mp": 315,
+   "move": 2,
+   "attack": 422,
+   "defense": 372,
+   "agility": 333,
+   "wisdom": 195,
+   "weight": 35,
+   "bskill1": "Heart Breaker",
+   "bskill2": "Chocolate Toss*",
+   "bskill3": "Sweet Rush*",
+   "askill1": "Cooking With Love / Stats Up",
+   "askill2": "Zam Res +25 / Stats Up",
+   "askill3": "Sweet Rush Potency +5% / Stats Up",
+   "askill4": "Frizz Res +25 / Stats Up",
+   "askill5": "Sweet Rush Potency +5% / Stats Up",
+   "lperk1": "Raises physical potency of slime allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "ATK +10",
+   "bperk2": "Max HP +20",
+   "bperk3": "Sweet Rush Potency +2%",
+   "aperk1": "Cooking With Love: Raises ATK and Move for 1 turns when another ally heals at least 1 HP",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Normal",
+   "woosh-resist": "Normal",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Super Weak",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Immune",
+   "curse-resist": "Half Res",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "パティシエナイト",
+ "romanji": "Patishienaito",
+ "first_game": "Dragon Quest Tact",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9f/DQT_PatissierKnightArt.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Slimes"
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "name": "Sand viper",
+ "source": "https://dragon-quest.org/w/index.php?title=Sand_viper",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Sand viper",
+   "kanji": "フルスネイカー",
+   "romanji": "Furusuneikā",
+   "bestiaryNumber": 186,
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/20/Sandviper_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/c/ce/Sand_viper_ds.png"
+   ],
+   "hp": 130,
+   "mp": 3,
+   "attack": 85,
+   "defense": 63,
+   "agility": 38,
+   "exp": 170,
+   "gold": 124,
+   "spells": "Fizzle",
+   "skills": "None",
+   "item": "Golden tiara( 1/128)",
+   "locations": "Cascade Cave",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "25%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "75%",
+   "drain-magic-resist": "75%",
+   "fizzle-resist": "75%",
+   "fuddle-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "フルスネイカー",
+ "old": "Doolsnake",
+ "first_game": "DQ4",
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Snakes"
+ ]
+}

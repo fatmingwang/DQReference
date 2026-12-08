@@ -1,0 +1,73 @@
+{
+ "name": "Blindfolded hammerhood",
+ "source": "https://dragon-quest.org/w/index.php?title=Blindfolded_hammerhood",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "variant": "Dragon Quest Tact",
+   "name": "Blindfolded hammerhood",
+   "kanji": "目隠しおおきづち",
+   "romanji": "Mekakushi ōkizuchi",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e0/DQT_Blindfolded_Hammerhood.png"
+   ],
+   "family": "Beast",
+   "role": "Attack",
+   "lvl": 120,
+   "hp": 940,
+   "mp": 346,
+   "move": "2-3",
+   "attack": 501,
+   "defense": 377,
+   "agility": 315,
+   "wisdom": 132,
+   "weight": 35,
+   "bskill1": "Straight Ahead!",
+   "bskill2": "Flourish*",
+   "bskill3": "Blind Melon Bash*",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Frizz Res +25 / Stats Up",
+   "askill3": "Blind Melon Bash Potency +5% / Stats Up; Rare Partyboost: Rarely raises ATK for 4 turns at action start.",
+   "askill4": "Sizz Res +25 / Stats Up",
+   "askill5": "Blind Melon Bash Potency +5% / Stats Up; Call of the Melon: Occasionally triggers Flourish when attacked by an enemy.",
+   "lperk1": "Raises physical potency of beast allies, including itself, by 10% in a 5x5 square around it.",
+   "bperk1": "Max HP +20",
+   "bperk2": "ATK +10",
+   "bperk3": "Blind Melon Bash Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Half Res",
+   "crack-resist": "Normal",
+   "woosh-resist": "Very Weak",
+   "bang-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "zam-resist": "Normal",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Normal",
+   "blind-resist": "Normal",
+   "curse-resist": "Super Weak",
+   "paralysis-resist": "Super Weak",
+   "confusion-resist": "Half Res",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "目隠しおおきづち",
+ "romanji": "Mekakushi ōkizuchi",
+ "first_game": "Dragon Quest Tact",
+ "caption": "Tact official art",
+ "art": [
+  "https://dragon-quest.org/w/images/e/e0/DQT_Blindfolded_Hammerhood.png"
+ ],
+ "appears_in": [],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

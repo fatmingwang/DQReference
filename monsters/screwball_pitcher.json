@@ -1,0 +1,59 @@
+{
+ "name": "Screwball pitcher",
+ "source": "https://dragon-quest.org/w/index.php?title=Screwball_pitcher",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Screwball pitcher",
+   "bestiaryNumber": 31,
+   "hp": 24,
+   "mp": 4,
+   "attack": 24,
+   "defense": 28,
+   "agility": 16,
+   "exp": 17,
+   "gold": 3,
+   "tameRate": "N/A",
+   "spells": "Kasap",
+   "skills": "Call for backup. (Bag o' laughs); Laughs and wastes turn.",
+   "item": "Seed of magic 1/128",
+   "locations": "Coburg area - checkpoint (G1); Ancient Ruins area (G1)",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "67%",
+   "crack-resist": "67%",
+   "cool-breath-resist": "67%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "67%",
+   "drain-resist": "67%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/19/Screwballpitcher_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/c/ca/Screwball_pitcher.png"
+   ]
+  }
+ ],
+ "kanji": "わらいぐさ",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

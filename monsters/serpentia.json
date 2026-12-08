@@ -1,0 +1,61 @@
+{
+ "name": "Serpentia",
+ "source": "https://dragon-quest.org/w/index.php?title=Serpentia",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Serpentia",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/7b/Serpentia.png"
+   ],
+   "level": 55,
+   "hp": "7/10",
+   "mp": "4/10",
+   "attack": "7/10",
+   "defense": "6/10",
+   "wisdom": "4/10",
+   "agility": "7/10",
+   "family": "Dragon",
+   "abilities": "DevilCut, RainSlash, SlimeBlow",
+   "breeding": "GreatDrak x Lionex, Octoraid, Skeletor",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Weak",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "None",
+   "drain-resist": "Weak",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Weak",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Strong",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Weak",
+   "decelerate-resist": "Weak",
+   "fizzle-resist": "Weak",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "Weak",
+   "gobstopper-resist": "Weak",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "じゃりゅうせんし",
+ "romanji": "Jyaryūsenshi",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Snakes"
+ ]
+}

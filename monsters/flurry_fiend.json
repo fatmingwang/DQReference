@@ -1,0 +1,60 @@
+{
+ "name": "Flurry fiend",
+ "source": "https://dragon-quest.org/w/index.php?title=Flurry_fiend",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Flurry fiend",
+   "kanji": "フルーリーサタン",
+   "romanji": "Fururi satan",
+   "family": "Demon family",
+   "hp": 1340,
+   "mp": 390,
+   "attack": 570,
+   "defense": 510,
+   "wisdom": 490,
+   "agility": 520,
+   "bestiary": 525,
+   "rank": "E",
+   "in-game-description": "These pint-sized demons sneak into fast-food restaurants at night and burn――or should that be freeze?――the midnight oild making ice cream. They think the manager doesn't see them as they scurry off each morning to hide...",
+   "talents": "Swirling Dervish (Unique talent)",
+   "traits": "Rando-Ping (Lv. 1); Bangmeister (Lv. 20); Trance State (Lv. 40)",
+   "ltraits": "Tactical Genius (Lv. 1); Echonomist (Lv. 1); Spongy Skin (Lv. 60)",
+   "habitat": "Download only",
+   "items": "This monster does not drop items",
+   "synthesis": "This monster cannot be synthesized",
+   "fusions": "This monster doesn't have any unique combination",
+   "fire-resist": "25%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "0%",
+   "electricity-resist": "-25%",
+   "light-resist": "0%",
+   "dark-resist": "50%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "25%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "50%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "-25%",
+   "stun-resist": "25%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "フルーリーサタン",
+ "romanji": "Fururi satan",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/8/84/Flurry_fiend_artwork.jpeg"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

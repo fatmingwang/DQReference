@@ -1,0 +1,61 @@
+{
+ "name": "Master Kung",
+ "source": "https://dragon-quest.org/w/index.php?title=Master_Kung",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IV: Chapters of the Chosen",
+   "template": "DQ4Enemy",
+   "name": "Master Kung",
+   "kanji": "カメレオンマン",
+   "romanji": "Kamereonman",
+   "bestiaryNumber": 196,
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/43/MasterKung_DQIV_NES.gif",
+    "https://dragon-quest.org/w/images/6/6c/Master_kung_ds.png"
+   ],
+   "hp": 40,
+   "mp": 6,
+   "attack": 28,
+   "defense": 28,
+   "agility": 50,
+   "exp": 136,
+   "gold": 60,
+   "spells": "Heal",
+   "skills": "Sleep Attack",
+   "item": "Seed of life(100%)",
+   "locations": "Taborov altar (DQ4 Chapter 2)",
+   "evasion": "0/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "75%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "100%",
+   "dazzle-resist": "25%",
+   "snooze-resist": "25%",
+   "drain-magic-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "25%",
+   "sap-resist": "0%",
+   "remake-changes": "None"
+  }
+ ],
+ "kanji": "カメレオンマン",
+ "romanji": "Kamereonman",
+ "old": "Chameleon Humanoid",
+ "first_game": "DQ4",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/5/5f/Master_Kung_modern.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IV"
+ ],
+ "categories": [
+  "Dragon Quest IV bosses"
+ ]
+}

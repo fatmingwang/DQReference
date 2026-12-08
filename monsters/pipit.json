@@ -1,0 +1,25 @@
+{
+ "name": "Pipit",
+ "source": "https://dragon-quest.org/w/index.php?title=Pipit",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: Joker 2 Professional",
+   "template": "Enemy",
+   "name": "Pipit",
+   "console": "DS",
+   "hp": 900,
+   "mp": 540,
+   "bestiaryNumber": 183
+  }
+ ],
+ "first_game": "Dragon Quest Monsters: Joker 2 Professional",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/98/DQMJ2_Pro_Pipit.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 2 Pro"
+ ],
+ "categories": []
+}

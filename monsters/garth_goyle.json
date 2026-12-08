@@ -1,0 +1,53 @@
+{
+ "name": "Garth Goyle",
+ "source": "https://dragon-quest.org/w/index.php?title=Garth_Goyle",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "DQ9Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/c/c0/GarthGoyle.png"
+   ],
+   "name": "Garth Goyle",
+   "console": "DS",
+   "romanji": "Stone Guard",
+   "kanji": "石の番人",
+   "bestiaryNumber": 263,
+   "hp": 1054,
+   "mp": 255,
+   "attack": 120,
+   "defense": 125,
+   "agility": 66,
+   "experience": 4134,
+   "gold": 1250,
+   "drop": "Terrible tattoo (100%)",
+   "spells": "Magic Barrier",
+   "family": "Material",
+   "description": "This stone sentry was created to stand guard over Zere Rocks. It seems to be looking for someone called Mason... Having lost its granite guardian, the statuesque town of Zere Rocks will surely now crumble into dust and blow away...",
+   "location": "Heights of Loneliness - Zere Rocks",
+   "fire": 50,
+   "ice": 100,
+   "wind": 125,
+   "earth": 50,
+   "light": 100,
+   "dark": 100,
+   "blast": 100,
+   "drnmp": 100,
+   "mrdown": 75
+  }
+ ],
+ "kanji": "石の番人",
+ "romanji": "Stone Guard",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/97/Garth_Goyle.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Dragon Quest IX bosses"
+ ]
+}

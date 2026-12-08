@@ -1,0 +1,79 @@
+{
+ "name": "Dread dracky",
+ "source": "https://dragon-quest.org/w/index.php?title=Dread_dracky",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Dread dracky",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/de/Dread_dracky_DQTR_portrait.jpg"
+   ],
+   "treasure": 2,
+   "safekeeping": "100%",
+   "bestiaryNumber": "#11",
+   "family": "Bird",
+   "trivia": "A nightmarish dracky with a devilish glare; Their looks are deceptive, they always declare; They just have a mean face, and they think it's unfair!",
+   "habitats": "The Wingswept Moors; The Snarl",
+   "hp1": 76,
+   "mp1": 12,
+   "strength1": 14,
+   "defence1": 6,
+   "deftness1": 12,
+   "magic1": 16,
+   "hp2": 713,
+   "mp2": 280,
+   "strength2": 395,
+   "defence2": 443,
+   "deftness2": 445,
+   "magic2": 423,
+   "ability1": "Gnoxious Gnashers",
+   "ability2": "Kasap",
+   "ability3": "Shocking Swirlwind",
+   "ability4": "Sound Beating",
+   "ability5": "Sting-Song",
+   "ability6": "Sweet Breath",
+   "daname": "Star Shower",
+   "target": "Area",
+   "element": "Light",
+   "trait1": "Clown",
+   "trait2": "Daredevil",
+   "trait3": "Double-Sided Fist",
+   "trait4": "Poisoner",
+   "trait5": "Slim Pickings",
+   "fire-resist": "Quite strong",
+   "water-resist": "Normal",
+   "wind-resist": "Strong",
+   "earth-resist": "Normal",
+   "explosion-resist": "Weak",
+   "ice-resist": "Normal",
+   "electricity-resist": "Weak",
+   "gravity-resist": "Strong",
+   "light-resist": "Weak",
+   "dark-resist": "Very strong",
+   "slash-resist": "Normal",
+   "impact-resist": "Normal",
+   "piercing-resist": "Weak",
+   "sleep-resist": "Quite strong",
+   "stun-resist": "Normal",
+   "poison-resist": "Normal",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "デビルドラキー",
+ "romanji": "Debiru doraki",
+ "old": "None",
+ "first_game": "Dragon Quest Monster Parade",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/93/Dread_dracky_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures",
+  "Dragon Quest: Monster Parade"
+ ],
+ "categories": [
+  "Bats"
+ ]
+}

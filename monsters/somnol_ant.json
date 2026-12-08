@@ -1,0 +1,131 @@
+{
+ "name": "Somnol ant",
+ "source": "https://dragon-quest.org/w/index.php?title=Somnol_ant",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest II: Luminaries of the Legendary Line",
+   "template": "DQ2Enemy",
+   "name": "Somnol ant",
+   "kanji": "ラリホーアント",
+   "romanji": "Rarihō anto",
+   "versions": {
+    "nes": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/0/0c/DQ2-NES-SOMNOL-ANT.png"
+     ],
+     "hp": 14,
+     "mp": "Unlimited",
+     "exp": 18,
+     "gold": 8,
+     "attack": 18,
+     "defense": 13,
+     "agility": 20,
+     "spells": "Snooze",
+     "locations": "Lake Cave; Moonbrooke region; Pillar of Winds; Tantegel region; Lighthouse",
+     "item": "Tombola ticket ( 1/8)",
+     "evasion": "1/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "2/7",
+     "snooze-resist": "2/7",
+     "thwack-resist": "0/7",
+     "fizzle-resist": "0/7",
+     "kasap-resist": "0/7"
+    },
+    "remake": {
+     "sprites": [
+      "https://dragon-quest.org/w/images/8/8a/Somnol_ant_DQII_SFC.png",
+      "https://dragon-quest.org/w/images/9/90/Magic_ant_DQII_GBC.png",
+      "https://dragon-quest.org/w/images/b/be/Somnol_ant_DQII_iOS.png",
+      "https://dragon-quest.org/w/images/f/f7/Somnol_Ant_Erdrick_Trilogy_Switch.png"
+     ],
+     "hp": 14,
+     "mp": 6,
+     "exp": 21,
+     "gold": 8,
+     "attack": 18,
+     "defense": 13,
+     "agility": 18,
+     "spells": "Snooze",
+     "locations": "Lake Cave; Moonbrooke region; Pillar of Winds; Tantegel region; Lighthouse",
+     "item": "Tombola ticket 1/8",
+     "evasion": "1/64",
+     "fire-resist": "0/7",
+     "dazzle-resist": "2/7",
+     "snooze-resist": "1/7",
+     "thwack-resist": "0/7",
+     "fizzle-resist": "0/7",
+     "kasap-resist": "0/7"
+    }
+   }
+  },
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ2HD2DEnemy",
+   "name": "Somnol nat",
+   "kanji": "ラリホーアント",
+   "romanji": "Rarihō anto",
+   "bestiaryNumber": "#034",
+   "family": "Bug",
+   "description": "Annoying insects that send foes to sleep before sneaking off back to their nest with them. They have ot movie so slowly to keep their victims from stirring that they sometimes wake and make a break for freedom",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6e/Somnol_ant_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 44,
+   "mp": 6,
+   "exp": 22,
+   "gold": 10,
+   "attack": 47,
+   "defense": 59,
+   "agility": 22,
+   "spells": "Snooze",
+   "skills": "Call for backup (somnol ant)",
+   "item": "Medicinal herb (1/64)",
+   "steal": "Medicinal herb (1/8)",
+   "locations": "Moonbrooke region; Pillar of Winds region",
+   "evasion": "N/A",
+   "fire-resist": "0%",
+   "fire2-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "-125%",
+   "wind-resist": "0%",
+   "strike-resist": "0%",
+   "dark-resist": "0%",
+   "lightning-resist": "0%",
+   "drain-magic-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "stun-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "0%"
+  }
+ ],
+ "kanji": "ラリホーアント",
+ "romanji": "[[Snooze",
+ "old": "Magic Ant (II NES) ; MagicAnt (II GBC)",
+ "first_game": "Dragon Quest II",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c8/DQII_Somnol_Ant.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Builders 2",
+  "Dragon Quest II",
+  "Dragon Quest II HD-2D Remake",
+  "Dragon Quest Keshi Keshi",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest of the Stars",
+  "Torneko's Great Adventure 3: Mysterious Dungeon",
+  "Torneko: The Last Hope",
+  "Young Yangus and the Mysterious Dungeon"
+ ],
+ "categories": [
+  "Bugs"
+ ]
+}

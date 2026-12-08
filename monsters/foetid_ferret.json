@@ -1,0 +1,60 @@
+{
+ "name": "Foetid ferret",
+ "source": "https://dragon-quest.org/w/index.php?title=Foetid_ferret",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Foetid ferret",
+   "bestiaryNumber": 22,
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d2/Skunker.gif",
+    "https://dragon-quest.org/w/images/6/6b/Foetidferret_DQV_PS2.png"
+   ],
+   "hp": 28,
+   "mp": 0,
+   "attack": 28,
+   "defense": 21,
+   "agility": 21,
+   "exp": 15,
+   "gold": 11,
+   "tameRate": "N/A",
+   "spells": "None",
+   "skills": "Flee; Sandstorm",
+   "item": "Chimaera wing 1/16",
+   "locations": "Dwarf's Den; Coburg area; Outside Talon Tower",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "fire-breath-resist": "0%",
+   "bang-resist": "67%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "20%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "100%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%"
+  }
+ ],
+ "kanji": "スカンカー",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/96/DQV_Foetid_Ferret.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

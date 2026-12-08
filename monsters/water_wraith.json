@@ -1,0 +1,58 @@
+{
+ "name": "Water wraith",
+ "source": "https://dragon-quest.org/w/index.php?title=Water_wraith",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Water Wraith",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/59/Ondina.gif"
+   ],
+   "hp": 200,
+   "mp": 50,
+   "exp": 106,
+   "gold": 126,
+   "attack": 92,
+   "defense": 66,
+   "agility": 62,
+   "tameRate": "NA",
+   "bestiaryNumber": 189,
+   "spells": "Kazing; Midheal",
+   "skills": "Wastes turn.",
+   "items": "Seed of life 1/256",
+   "evasion": "0%",
+   "frizz-resist": "60%",
+   "sizz-resist": "60%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "60%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "50%",
+   "drain-resist": "15%",
+   "fizzle-resist": "15%",
+   "fuddle-resist": "15%",
+   "sap-resist": "15%",
+   "poison-resist": "100%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "100%",
+   "burning-breath-resist": "80%",
+   "army-resist": "25%"
+  }
+ ],
+ "kanji": "オンディーナ",
+ "romanji": "Oondina (Undine)",
+ "old": "None",
+ "first_game": "DQ6",
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}

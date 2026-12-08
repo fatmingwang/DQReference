@@ -1,0 +1,59 @@
+{
+ "name": "Eyepod",
+ "source": "https://dragon-quest.org/w/index.php?title=Eyepod",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Eyepod",
+   "bestiaryNumber": 56,
+   "hp": 49,
+   "mp": 5,
+   "attack": 55,
+   "defense": 40,
+   "agility": 31,
+   "exp": 42,
+   "gold": 38,
+   "tameRate": "N/A",
+   "spells": "Dazzle",
+   "skills": "Dazzleflash",
+   "item": "Chimaera wing 1/8",
+   "locations": "Coburg castle dungeon; Abovitall Tower",
+   "evasion": "0/64",
+   "frizz-resist": "67%",
+   "sizz-resist": "100%",
+   "fire-breath-resist": "100%",
+   "bang-resist": "67%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "20%",
+   "zap-resist": "0%",
+   "whack-resist": "20%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "20%",
+   "snooze-resist": "100%",
+   "fuddle-resist": "0%",
+   "dazzle-resist": "100%",
+   "fizzle-resist": "67%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b7/Eyepod_DQV_PS2.png"
+   ]
+  }
+ ],
+ "kanji": "インスペクター",
+ "romanji": "Insupekutā",
+ "old": "None",
+ "first_game": "DQ5",
+ "art": [
+  "https://dragon-quest.org/w/images/3/38/Eyepod_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest V"
+ ],
+ "categories": []
+}

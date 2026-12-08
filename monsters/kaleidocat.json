@@ -1,0 +1,78 @@
+{
+ "name": "Kaleidocat",
+ "source": "https://dragon-quest.org/w/index.php?title=Kaleidocat",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Kaleidocat",
+   "kanji": "マーブルン",
+   "romanji": "Māburun",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0b/DQT_Kaleidocat.png"
+   ],
+   "family": "Beast",
+   "role": "Magic",
+   "lvl": 130,
+   "hp": 905,
+   "mp": 445,
+   "move": 2,
+   "attack": 350,
+   "defense": 295,
+   "agility": 486,
+   "wisdom": 426,
+   "weight": 50,
+   "bskill1": "Boom",
+   "bskill2": "Magic Veil*",
+   "bskill3": "Myafrizz*; Talent Blossoming: Catmurta",
+   "askill1": "Frizzmeister/Stats Up",
+   "askill2": "Frizz Res +25/Stats Up",
+   "askill3": "Myafrizz Potency +5%/Stats Up; Catmurta Potency +5%",
+   "askill4": "Woosh Res +25/Stats Up",
+   "askill5": "Myafrizz Potency +5%/Stats Up; Catmurta Potency +5%",
+   "lperk1": "Raises spell potency of beast allies, including itself, by 20% in a 5x5 square around it.",
+   "bperk1": "WIS +15; AGL +20",
+   "bperk2": "Slow Starter: Raises WIS at action start for 2 turns.",
+   "bperk3": "Myafrizz Potency +2%",
+   "aperk1": "Frizzmeister: Lowers Frizz-type ability MP cost, raises potency.",
+   "frizz-resist": "Half Res",
+   "sizz-resist": "Normal",
+   "crack-resist": "Very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Normal",
+   "zam-resist": "Normal",
+   "zap-resist": "Very Weak",
+   "snooze-resist": "Super Weak",
+   "poison-resist": "Half Res",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Super Weak",
+   "martial-seal-resist": "Normal",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Half Res",
+   "stun-resist": "Immune",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "マーブルン",
+ "romanji": "Māburun",
+ "old": "None",
+ "first_game": "DQ10",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/1/18/DQX_Kaleidocat.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "name": "Corrupt carter",
+ "source": "https://dragon-quest.org/w/index.php?title=Corrupt_carter",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "name": "Corrupt carter",
+   "console": "DS",
+   "hp": 155,
+   "mp": 12,
+   "attack": 138,
+   "defense": 200,
+   "agility": 147,
+   "experience": 1550,
+   "gold": 120,
+   "droppedItem": "Iron ore (common, 1/32); Handrills (rare, 1/64)",
+   "skills": "Normal attack; Charges into the party",
+   "spells": "Kabuff",
+   "family": "Humanoid",
+   "bestiaryNumber": 164,
+   "description": "Armoured chariots that are bolstered even further with Kabuff, then battered at breakneck speed into the enemy.; The drivers tried to paint cool designs on their carts, but they hated them, so they had to clean them off.",
+   "locations": "The Magmaroo; Urdus Marshland (high ground); Cringle Coast (island)"
+  }
+ ],
+ "kanji": "エビルチャリオット",
+ "romanji": "Evil Chariot",
+ "first_game": "Dragon Quest IX",
+ "appears_in": [
+  "Dragon Quest IX",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

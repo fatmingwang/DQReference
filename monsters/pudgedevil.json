@@ -1,0 +1,61 @@
+{
+ "name": "Pudgedevil",
+ "source": "https://dragon-quest.org/w/index.php?title=Pudgedevil",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Pudgedevil",
+   "kanji": "ブースカ",
+   "hp": 368,
+   "mp": 80,
+   "exp": 1140,
+   "gold": 156,
+   "attack": 286,
+   "defense": 113,
+   "agility": 87,
+   "tameRate": "N/A",
+   "bestiaryNumber": 162,
+   "spells": "Kaboom; Magic Barrier",
+   "skills": "Freezing Blizzard; Call for backup (Cureslime)",
+   "locations": "Mortamor's Dreadlair; Fungeon 6",
+   "items": "Duplic hat 1/256",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "60%",
+   "bang-resist": "60%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "100%",
+   "drain-resist": "50%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "15%",
+   "poison-resist": "50%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "60%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "25%",
+   "burning-breath-resist": "100%",
+   "army-resist": "60%"
+  }
+ ],
+ "kanji": "ブースカ",
+ "romanji": "Booska",
+ "first_game": "DQ6",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c7/Murdaw_Super_Famicom_art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest VI",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

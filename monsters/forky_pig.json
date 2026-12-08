@@ -1,0 +1,65 @@
+{
+ "name": "Forky pig",
+ "source": "https://dragon-quest.org/w/index.php?title=Forky_pig",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Forky pig",
+   "kanji": "ブタあくま",
+   "romanji": "Pig akuma",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/0f/Pigdemon.gif"
+   ],
+   "hp": 66,
+   "mp": 7,
+   "exp": "24 (PS1); 36 (3DS)",
+   "gold": "13 (PS1); 20 (3DS)",
+   "attack": 55,
+   "defense": 49,
+   "agility": 35,
+   "tameRate": "1/16",
+   "bestiaryNumber": 40,
+   "spells": "Kasap",
+   "skills": "Chilly Breath; Defend",
+   "locations": "Western Cave; Dungeon of Descent",
+   "items": "Leather armour 1/64",
+   "evasion": "0/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": 15,
+   "poof-resist": "80%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "15%",
+   "fizzle-resist": "0%",
+   "fuddle-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "10%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ブタあくま",
+ "romanji": "Pig akuma",
+ "old": "PigDemon",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9d/DQVII_Forky_Pig.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII"
+ ],
+ "categories": []
+}

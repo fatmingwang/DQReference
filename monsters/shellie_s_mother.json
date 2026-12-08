@@ -1,0 +1,80 @@
+{
+ "name": "Shellie's mother",
+ "source": "https://dragon-quest.org/w/index.php?title=Shellie%27s_mother",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Shellie's mother",
+   "kanji": "つむりんママ",
+   "romanji": "Tsumurin mama",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/51/DQT_Shellies_Mother_icon.png"
+   ],
+   "family": "Slime",
+   "role": "Magic",
+   "lvl": 120,
+   "hp": 861,
+   "mp": 425,
+   "move": 2,
+   "attack": 233,
+   "defense": 403,
+   "agility": 282,
+   "wisdom": 342,
+   "weight": 35,
+   "bskill1": "Defence",
+   "bskill2": "Hypno Squall Orb*",
+   "bskill3": "Zap Wave*",
+   "askill1": "Mam's Compassion / Stats Up",
+   "askill2": "Crack Res +25 / Stats Up",
+   "askill3": "Zap Wave Potency +5% / Stats Up; Max HP +30",
+   "askill4": "Bang Res +25 / Stats Up",
+   "askill5": "Zap Wave Potency +5% / Stats Up; Mam's Lightning: Attacks with Mam's Lightning if enemy is within 1 to 3-space range up to 3 times per battle.",
+   "lperk1": "Raises Zap-type potency of allies, including herself, by 10% in a 5x5 square around her.",
+   "bperk1": "DEF +15",
+   "bperk2": "WIS +10",
+   "bperk3": "Zap Wave Potency +2%",
+   "aperk1": "Mam's Compassion: Heals 15% of max HP, raises WIS and DEF for 3 turns at action start on even turns until turn 6.",
+   "frizz-resist": "Very Weak",
+   "sizz-resist": "Normal",
+   "crack-resist": "Half Res",
+   "woosh-resist": "Normal",
+   "bang-resist": "Half Res",
+   "zap-resist": "Normal",
+   "zam-resist": "Very Weak",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Half Res",
+   "martial-seal-resist": "Super Weak",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Normal",
+   "stun-resist": "Super Weak",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Normal",
+   "confusion-resist": "Normal",
+   "charm-resist": "Half Res"
+  }
+ ],
+ "kanji": "つむりんママ",
+ "romanji": "Tsumurin mama",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/e/eb/DQX_Mama_snail_slime_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Parade",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest Tact monsters",
+  "Rarefied monsters",
+  "Slimes"
+ ]
+}

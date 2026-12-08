@@ -1,0 +1,64 @@
+{
+ "name": "Pummel horse",
+ "source": "https://dragon-quest.org/w/index.php?title=Pummel_horse",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest V: Hand of the Heavenly Bride",
+   "template": "DQ5Enemy",
+   "name": "Pummel horse",
+   "bestiaryNumber": 141,
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/d2/Rampone.gif",
+    "https://dragon-quest.org/w/images/4/45/Pummelhorse_DQV_PS2.png",
+    "https://dragon-quest.org/w/images/d/d5/Pummel_horse.png"
+   ],
+   "hp": 128,
+   "mp": 4,
+   "attack": 138,
+   "defense": 101,
+   "agility": 75,
+   "exp": 350,
+   "gold": 98,
+   "tameRate": "N/A",
+   "spells": "Buff",
+   "skills": "Closes the Wagon",
+   "item": "Monster munchies 1/32",
+   "locations": "Neverglade area; Neverglade",
+   "evasion": "0/64",
+   "frizz-resist": "20%",
+   "sizz-resist": "20%",
+   "fire-breath-resist": "20%",
+   "bang-resist": "20%",
+   "crack-resist": "20%",
+   "cool-breath-resist": "20%",
+   "woosh-resist": "20%",
+   "zap-resist": "0%",
+   "whack-resist": "67%",
+   "kamikazee-resist": "0%",
+   "poof-resist": "67%",
+   "snooze-resist": "67%",
+   "fuddle-resist": "20%",
+   "dazzle-resist": "20%",
+   "fizzle-resist": "0%",
+   "drain-resist": "100%",
+   "sap-resist": "0%",
+   "poison-resist": "20%",
+   "stun-resist": "20%"
+  }
+ ],
+ "kanji": "ラムポーン",
+ "romanji": "Rampone",
+ "old": "None",
+ "first_game": "Dragon Quest V",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/ce/DQV_DS_Pummel_Horse.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest V",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": []
+}

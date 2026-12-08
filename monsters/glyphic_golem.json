@@ -1,0 +1,79 @@
+{
+ "name": "Glyphic golem",
+ "source": "https://dragon-quest.org/w/index.php?title=Glyphic_golem",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Treasures",
+   "template": "DQTreasuresEnemy",
+   "name": "Glyphic golem",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b3/Glyphic_golem_dqtr_portrait.jpg"
+   ],
+   "treasure": 3,
+   "safekeeping": "95%",
+   "bestiaryNumber": "#40",
+   "family": "Material",
+   "trivia": "A walking statue that's never been good; You'll be cursed if you touch one, so knock on wood; The glyphs on its bricks are not understood",
+   "habitats": "The Snarl",
+   "items": "None",
+   "hp1": 48,
+   "mp1": 16,
+   "strength1": 19,
+   "defence1": 17,
+   "deftness1": 8,
+   "magic1": 22,
+   "hp2": 750,
+   "mp2": 400,
+   "strength2": 400,
+   "defence2": 400,
+   "deftness2": 375,
+   "magic2": 367,
+   "ability1": "Arms Race",
+   "ability2": "Forbearance",
+   "ability3": "Multifists",
+   "ability4": "Shadow Slash",
+   "ability5": "Shadowy Shockwave",
+   "ability6": "Twisted Fist",
+   "daname": "Ground Slam",
+   "target": "Area",
+   "element": "Earth & Impact",
+   "trait1": "Paragon",
+   "trait2": "Restless Heart",
+   "trait3": "Slim Pickings",
+   "trait4": "Thick Skin",
+   "trait5": "N/A",
+   "fire-resist": "Strong",
+   "water-resist": "Normal",
+   "wind-resist": "Weak",
+   "earth-resist": "Strong",
+   "explosion-resist": "Normal",
+   "ice-resist": "Quite strong",
+   "electricity-resist": "Normal",
+   "gravity-resist": "Weak",
+   "light-resist": "Weak",
+   "dark-resist": "Very strong",
+   "slash-resist": "Normal",
+   "impact-resist": "Weak",
+   "piercing-resist": "Normal",
+   "sleep-resist": "Weak",
+   "stun-resist": "Strong",
+   "poison-resist": "Very strong",
+   "debilitation-resist": "Normal"
+  }
+ ],
+ "kanji": "カースゴーレム",
+ "romanji": "Kāsugōremu",
+ "old": "None",
+ "first_game": "DQTreasures",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a7/Glyphic_golem_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Treasures"
+ ],
+ "categories": [
+  "Egyptian mythology"
+ ]
+}

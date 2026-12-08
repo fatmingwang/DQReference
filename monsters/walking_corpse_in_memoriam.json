@@ -1,0 +1,37 @@
+{
+ "name": "Walking Corpse in Memoriam",
+ "source": "https://dragon-quest.org/w/index.php?title=Walking_Corpse_in_Memoriam",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8RemakeExclusiveEnemy",
+   "name": "Walking Corpse in Memoriam",
+   "kanji": "追憶のくさった死体",
+   "romanji": "Tsuioku no kusattashitai",
+   "hp": 1880,
+   "mp": "Infinite",
+   "exp": 0,
+   "gold": 0,
+   "attack": 460,
+   "defense": 132,
+   "agility": 138,
+   "bestiaryNumber": 311,
+   "family": "Special (Undead)",
+   "skills": "Desperate attack; Muster Strength; Rake n’ Break",
+   "locations": "Memories Lane"
+  }
+ ],
+ "kanji": "追憶のくさった死体",
+ "romanji": "Tsuioku no kusattashitai",
+ "old": "None",
+ "first_game": "Dragon Quest VIII (3DS)",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": [
+  "Dragon Quest VIII bosses",
+  "Undead"
+ ]
+}

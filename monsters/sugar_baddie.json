@@ -1,0 +1,58 @@
+{
+ "name": "Sugar baddie",
+ "source": "https://dragon-quest.org/w/index.php?title=Sugar_baddie",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Sugar baddie",
+   "kanji": "スイーツまじん",
+   "romanji": "Suītsu majin",
+   "hp": 1350,
+   "mp": 530,
+   "attack": 610,
+   "defense": 340,
+   "wisdom": 570,
+   "agility": 420,
+   "bestiary": "#378",
+   "rank": "E",
+   "in-game-description": "Former pâtisseries who sold their souls to become unrivalled in the art of cake-making. The fruits of their labour are undoubtedly first-rate, but their calorie counts are nothing short of criminal",
+   "talents": "Sweet-Talker (lv. 1); Attack Booster I (lv. 20); Sleep Suppressor (lv. 40)",
+   "traits": "Evasive Impulse (lv. 1); Strangely Alluring (lv. 20); Miraculous Touch (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Über Slimesbane (lv. 1); Critical Mastermind (lv. 60)",
+   "habitat": "Circle of Indulgence - Middle & Upper Echelon (); Battenburg",
+   "items": "Magic water (Common); Ring of wisdom (Rare)",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "50%",
+   "wind-resist": "50%",
+   "earth-resist": "0%",
+   "explosion-resist": "0%",
+   "ice-resist": "25%",
+   "electricity-resist": "-25%",
+   "light-resist": "-25%",
+   "dark-resist": "50%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "0%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "50%",
+   "confusion-resist": "50%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "-25%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "25%"
+  }
+ ],
+ "kanji": "スイーツまじん",
+ "romanji": "Suītsu majin",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/f/f1/DQM3_Sugar_Baddy_Art.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

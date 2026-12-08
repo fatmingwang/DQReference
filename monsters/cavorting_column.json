@@ -1,0 +1,70 @@
+{
+ "name": "Cavorting column",
+ "source": "https://dragon-quest.org/w/index.php?title=Cavorting_column",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Cavorting column",
+   "kanji": "ミステリピラー",
+   "romanji": "Misuteripirā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6d/Magicpost.gif"
+   ],
+   "hp": 190,
+   "mp": 16,
+   "exp": "123 (PS1); 185 (3DS)",
+   "gold": "95 (PS1); 143 (3DS)",
+   "attack": 116,
+   "defense": 87,
+   "agility": 69,
+   "tameRate": "1/128",
+   "bestiaryNumber": "#145",
+   "spells": "Kabuff",
+   "skills": "Weird Dance; Weirder Dance",
+   "locations": "The Beacon (present)",
+   "items": "Dancer's mail 1/256",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "60%",
+   "woosh-resist": "100%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "90%",
+   "dazzle-resist": "100%",
+   "snooze-resist": "15%",
+   "drain-resist": "0%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "15%",
+   "sap-resist": "50%",
+   "poison-resist": "0%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "0%",
+   "fire-breath-resist": "15%",
+   "cool-breath-resist": "15%",
+   "strike-resist": "50%",
+   "burning-breath-resist": "90%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ミステリピラー",
+ "romanji": "Misuteripirā",
+ "old": "MagicPost",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/cf/DQVII_MagicPost.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest VII",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

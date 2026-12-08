@@ -1,0 +1,70 @@
+{
+ "name": "Tundragster",
+ "source": "https://dragon-quest.org/w/index.php?title=Tundragster",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Tundragster",
+   "kanji": "せつげんりゅう",
+   "romanji": "setsugen ryū",
+   "hp": 1420,
+   "mp": 330,
+   "attack": 600,
+   "defense": 460,
+   "wisdom": 250,
+   "agility": 490,
+   "bestiary": "#094",
+   "rank": "D",
+   "in-game-description": "Dragons with scales as white as snow. Superstitious folk living in cold regions believe them to cause natural disasters and as such steer well clear",
+   "talents": "Paragon",
+   "traits": "Attacking Impulse (lv. 1); Insta-Accel (lv. 20); Ultra Crafty Cracker (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Little Menace (lv. 1); Rando-Accel (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "-25%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "0%",
+   "explosion-resist": "50%",
+   "ice-resist": "75%",
+   "electricity-resist": "0%",
+   "light-resist": "25%",
+   "dark-resist": "50%",
+   "debilitation-resist": "50%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "0%",
+   "confusion-resist": "0%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "0%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "せつげんりゅう",
+ "romanji": "setsugen ryū",
+ "old": "Tundra dragon (A Hero's Bonds)",
+ "first_game": "Dragon Quest X",
+ "caption": "In Dragon Quest X.",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d8/DQX_Tundra_Dragon.jpg"
+ ],
+ "appears_in": [
+  "A Hero's Bonds",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest: Monster Battle Scanner"
+ ],
+ "categories": [
+  "Dinosaurs"
+ ]
+}

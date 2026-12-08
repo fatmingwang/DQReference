@@ -1,0 +1,70 @@
+{
+ "name": "Nail blighter",
+ "source": "https://dragon-quest.org/w/index.php?title=Nail_blighter",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "variant": "Dragon Quest VII",
+   "name": "Nail blighter",
+   "kanji": "アサシンクロー",
+   "romanji": "Asashinkurō",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/88/Nailman.gif"
+   ],
+   "hp": 69,
+   "mp": 0,
+   "exp": "31 (PS1); 47 (3DS)",
+   "gold": "15 (PS1); 23 (3DS)",
+   "attack": 70,
+   "defense": 58,
+   "agility": 60,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#048",
+   "spells": "None",
+   "skills": "None",
+   "locations": "Temple Palace; Likeness of the Great Evil; Wetlock; Inside the Time Frame; Mountaintop Tunnel",
+   "items": "Assassin's dagger 1/64",
+   "evasion": "1/64",
+   "frizz-resist": "0%",
+   "sizz-resist": "0%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "dazzle-resist": "15%",
+   "snooze-resist": "15%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "50%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "アサシンクロー",
+ "romanji": "Asashinkurō",
+ "old": "NailMan",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/d3/DQVII_Nail_blighter.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Rivals",
+  "Dragon Quest VII",
+  "Dragon Quest X"
+ ],
+ "categories": [
+  "Aquatics"
+ ]
+}

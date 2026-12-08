@@ -1,0 +1,81 @@
+{
+ "name": "Gaia dragon",
+ "source": "https://dragon-quest.org/w/index.php?title=Gaia_dragon",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Gaia dragon",
+   "kanji": "ドラゴンガイア",
+   "bestiaryNumber": "#545",
+   "family": "Dragon",
+   "description": "These most ancient of evils rise up from deep underground, and bring a destruction so complete that not a trace of their enemies remains.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/9/95/Gaia_dragon_XI_sprite.png"
+   ],
+   "hp": 1859,
+   "mp": 64,
+   "attack": 588,
+   "defense": 408,
+   "agility": 138,
+   "exp": 4970,
+   "gold": 730,
+   "spells": "None",
+   "skills": "Acts twice per turn; Ferocious Roar; Infernorb; Uses the eye of the dragon (blocks all damage for one turn)",
+   "items": "Serpent skin 1/8; Earthwyrm's eye 1/128",
+   "locations": "The Eerie Valley (third act)",
+   "evasion": "N/A",
+   "fire-resist": "50%",
+   "ice-resist": "50%",
+   "wind-resist": "25%",
+   "rock-resist": "25%",
+   "light-resist": "25%",
+   "dark-resist": "25%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "75%",
+   "fuddle-resist": "75%",
+   "snooze-resist": "50%",
+   "dazzle-resist": "75%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "75%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "ドラゴンガイア",
+ "romanji": "Doragongaia",
+ "first_game": "Dragon Quest X",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/7/7d/Gaia_dragon_artwork.png"
+ ],
+ "appears_in": [
+  "A Hero's Bonds",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Joker 3 Pro",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest XI",
+  "Dragon Quest: Monster Battle Scanner",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Dragon Quest X bosses",
+  "Dragons",
+  "Greek mythology"
+ ]
+}

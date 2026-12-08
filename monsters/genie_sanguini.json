@@ -1,0 +1,142 @@
+{
+ "name": "Genie sanguini",
+ "source": "https://dragon-quest.org/w/index.php?title=Genie_sanguini",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b1/Geniesanguini_DQIX_DS.png"
+   ],
+   "name": "Genie sanguini",
+   "console": "DS",
+   "kanji": "マポレーナ",
+   "romanji": "Maporēna",
+   "hp": 155,
+   "mp": 37,
+   "attack": 89,
+   "defense": 155,
+   "agility": 162,
+   "experience": 1260,
+   "gold": 96,
+   "droppedItem": "Prayer ring 1/64; Saint's ashes 1/128",
+   "skills": "Fluffing around (wastes turn); Kerplunk Dance; Gritty Ditty; Critical bite",
+   "family": "Demon",
+   "bestiaryNumber": 189,
+   "description": "Cute little critters that can sing a Gritty Ditty to pump up their pals, or do the Kerplunk Dance to bring them back from beyond.; ; Little sanguinis who were supposed to mature into bloody manguinis, but grew into these lovable lumps instead.",
+   "locations": "Realm of the Mighty; Western Coffinwell (Loch Storn)"
+  },
+  {
+   "game": "Dragon Quest Heroes: The World Tree's Woe and the Blight Below",
+   "template": "DQHEnemy",
+   "name": "Genie sanguini",
+   "kanji": "マポレーナ",
+   "romanji": "Maporēna",
+   "listNumber": "#078",
+   "fieldNotes": "Sanguinis who stayed teeny when they turned into sprites. They sing a Gritty Ditty to pump up their pals in battle. Considerate companions, they're the first to flutter over to foundering friends and proffer a helping paw.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/64/Genie_sanguini_DQH_series.png"
+   ],
+   "exp": 40,
+   "gold": "42g",
+   "item": "Pale pearl, Technicolour dreamcloth",
+   "locations": "Arba Town (Recruit, Captain, Hero), Guardian's Grove (Friends of the Forest), Protector's Pathway (Saviours of the Shrine), Sentinel's Square (Defenders of the Desert), The Fault (Hero), Warden's Wood (Heroes of the Hideaway)"
+  },
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "Genie sanguini",
+   "kanji": "マポレーナ",
+   "listNumber": "#117",
+   "fieldNotes": "Sanguinis who stayed teeny when they turned into sprites. They sing a Gritty Ditty to pump up their pals in battle. Considerate companions, they're the first to flutter over to foundering friends and proffer a helping paw.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/64/Genie_sanguini_DQH_series.png"
+   ],
+   "exp": 40,
+   "gold": "42g",
+   "markedVersion": "Yes",
+   "item": "Faerie fluff, Technicolour dreamcloth",
+   "locations": "Blacka Pastures"
+  },
+  {
+   "game": "Dragon Quest Tact",
+   "template": "DQTactEnemy",
+   "name": "Genie sanguini",
+   "kanji": "マポレーナ",
+   "romanji": "Maporēna",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/75/Genie_Sanguini_Tact.png"
+   ],
+   "family": "Demon",
+   "role": "Support",
+   "lvl": 130,
+   "hp": 1077,
+   "mp": 471,
+   "move": "2-3",
+   "attack": 356,
+   "defense": 363,
+   "agility": 442,
+   "wisdom": 362,
+   "weight": 50,
+   "bskill1": "Violent Roar",
+   "bskill2": "Cheer*",
+   "bskill3": "Song of Salvation*",
+   "askill1": "Move +1 / Stats Up",
+   "askill2": "Zam Res +25 / Stats Up",
+   "askill3": "Song of Salvation Potency +5% / Stats Up",
+   "askill4": "Woosh Res +25 / Stats Up",
+   "askill5": "Song of Salvation Potency +5% / Stats Up",
+   "lperk1": "Lowers martial MP cost by 10% in a 5x5 square around it.",
+   "bperk1": "Max HP +30; DEF +20",
+   "bperk2": "Genie Sanguini Fury: When attacked by enemy: Attacks with Violent Roar if within range to counter",
+   "bperk3": "Song of Salvation Potency +2%",
+   "aperk1": "Move +1: Raises Move by 1.",
+   "frizz-resist": "Normal",
+   "sizz-resist": "Normal",
+   "crack-resist": "very Weak",
+   "woosh-resist": "Half Res",
+   "bang-resist": "Very Weak",
+   "zap-resist": "Normal",
+   "zam-resist": "Half Res",
+   "snooze-resist": "Immune",
+   "poison-resist": "Normal",
+   "physical-seal-resist": "Normal",
+   "spell-seal-resist": "Normal",
+   "martial-seal-resist": "Half Res",
+   "breath-seal-resist": "Normal",
+   "hobble-resist": "Super Weak",
+   "stun-resist": "Half Res",
+   "blind-resist": "Normal",
+   "curse-resist": "Normal",
+   "paralysis-resist": "Super Weak",
+   "confusion-resist": "Normal",
+   "charm-resist": "Normal"
+  }
+ ],
+ "kanji": "マポレーナ",
+ "romanji": "Maporēna",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/8/84/DQIX_Genie_sanguini.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes",
+  "Dragon Quest Heroes II",
+  "Dragon Quest IX",
+  "Dragon Quest Monsters: Joker 2 Pro",
+  "Dragon Quest Monsters: Joker 3",
+  "Dragon Quest Monsters: Super Light",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest Rivals",
+  "Dragon Quest Walk",
+  "Dragon Quest X",
+  "Dragon Quest of the Stars",
+  "Dragon Quest: Scan Battlers"
+ ],
+ "categories": [
+  "Demons",
+  "Dragon Quest Tact monsters"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "name": "Sugarstar slime",
+ "source": "https://dragon-quest.org/w/index.php?title=Sugarstar_slime",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Sugarstar slime",
+   "kanji": "こんぺいとう",
+   "romanji": "Konpeitou",
+   "hp": 1280,
+   "mp": 420,
+   "attack": 480,
+   "defense": 490,
+   "wisdom": 630,
+   "agility": 640,
+   "bestiary": "#023",
+   "rank": "E",
+   "in-game-description": "These sparkly, spikey slimes are said to hail from beyond the stars. Said to always be snacking on sugar, even their skin is sweet",
+   "talents": "Cupid, HP Booster I, Sizz Ward",
+   "traits": "Spiky Skin, Trance State, Metal Medley",
+   "ltraits": "Tactical Genius, Uber Bossesbane, Heaven-Sent",
+   "habitat": "Circle of Caprice, middel echelon",
+   "items": "Amor seco essence; Seasoning",
+   "synthesis": "X",
+   "fire-resist": "25%",
+   "water-resist": "25%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "0%",
+   "electricity-resist": "50%",
+   "light-resist": "50%",
+   "dark-resist": "-25%",
+   "debilitation-resist": "0%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "-25%",
+   "confusion-resist": "25%",
+   "sleep-resist": "25%",
+   "paralysis-resist": "75%",
+   "stun-resist": "0%",
+   "poison-resist": "0%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "こんぺいとう",
+ "romanji": "Konpeitou",
+ "first_game": "Dragon Quest Monsters: Caravan Heart",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a7/DQM2-3D_Confetti_Artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Heroes: Rocket Slime",
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Caravan Heart",
+  "Dragon Quest Monsters: The Dark Prince",
+  "Dragon Quest Monsters: The Withered World"
+ ],
+ "categories": [
+  "Slimes"
+ ]
+}

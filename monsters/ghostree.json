@@ -1,0 +1,66 @@
+{
+ "name": "GhosTree",
+ "source": "https://dragon-quest.org/w/index.php?title=GhosTree",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "GhosTree",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/29/Ghostree.png"
+   ],
+   "level": 50,
+   "hp": "4/10",
+   "mp": "4/10",
+   "attack": "5/10",
+   "defense": "3/10",
+   "wisdom": "5/10",
+   "agility": "4/10",
+   "family": "Plant",
+   "abilities": "EerieLite, LureDance, RobMagic",
+   "habitat": "Sky World, Cemetery",
+   "breeding": "Stubsuck x Puppetor, Zombie family",
+   "frizz-resist": "None",
+   "sizz-resist": "None",
+   "fire-breath-resist": "None",
+   "bang-resist": "None",
+   "crack-resist": "None",
+   "ice-breath-resist": "None",
+   "woosh-resist": "Strong",
+   "rock-resist": "None",
+   "zap-resist": "Strong",
+   "water-resist": "Weak",
+   "gigaslash-resist": "None",
+   "magic-burst-resist": "None",
+   "drain-resist": "Strong",
+   "whack-resist": "Weak",
+   "kamikazee-resist": "Strong",
+   "poison-resist": "Weak",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Weak",
+   "snooze-resist": "Weak",
+   "dazzle-resist": "Weak",
+   "sap-resist": "None",
+   "decelerate-resist": "None",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Strong",
+   "ban-dance-resist": "Strong",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "おばけかれき",
+ "romanji": "Obake Kareki",
+ "first_game": "DQM2",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/4/4a/DQM2_GhosTree.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

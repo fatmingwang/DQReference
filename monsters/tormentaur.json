@@ -1,0 +1,62 @@
+{
+ "name": "Tormentaur",
+ "source": "https://dragon-quest.org/w/index.php?title=Tormentaur",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "variant": "Dragon Quest VI",
+   "name": "Tormentaur",
+   "sprites": [
+    "https://dragon-quest.org/w/images/5/52/Tormentaur_DQVI_SNES.gif"
+   ],
+   "hp": 720,
+   "mp": 8,
+   "exp": 1656,
+   "gold": 132,
+   "attack": 274,
+   "defense": 115,
+   "agility": 150,
+   "tameRate": "NA",
+   "bestiaryNumber": 170,
+   "spells": "Fizzle",
+   "skills": "Critical Hit; Attack fiercely with weapon. (125% damage)",
+   "locations": "Fungeon 6",
+   "items": "Massacre sword 1/256",
+   "evasion": "0%",
+   "frizz-resist": "0%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "25%",
+   "woosh-resist": "25%",
+   "zap-resist": "25%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "0%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "100%",
+   "sap-resist": "50%",
+   "poison-resist": "15%",
+   "stun-resist": "50%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "25%",
+   "strike-resist": "100%",
+   "burning-breath-resist": "80%",
+   "army-resist": "100%"
+  }
+ ],
+ "kanji": "ブルサベージ",
+ "romanji": "Burusabeeji",
+ "old": "None",
+ "first_game": "DQ6",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VI",
+  "Dragon Quest X"
+ ],
+ "categories": []
+}

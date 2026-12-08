@@ -1,0 +1,44 @@
+{
+ "name": "White trigertaur",
+ "source": "https://dragon-quest.org/w/index.php?title=White_trigertaur",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Main series",
+   "sprites": [
+    "https://dragon-quest.org/w/images/4/4f/DQ9_WhiteTrigertaur.png"
+   ],
+   "name": "White Trigertaur",
+   "console": "DS",
+   "hp": 128,
+   "mp": 12,
+   "attack": 130,
+   "defense": 135,
+   "agility": 116,
+   "experience": 940,
+   "gold": 167,
+   "droppedItem": "Horse manure (1/16); seed of deftness (1/256)",
+   "skills": "Whistle; Thin Air",
+   "family": "Beast",
+   "bestiaryNumber": 130,
+   "description": "Monstrous masters of ice who are super-skilled with their icicle-like spears, and also adept at using Thin Air.; ; Ex-tigers who attain eternal life by pledging themselves to the brrearthenwarriors, they sow snowstorms wherever they step.",
+   "locations": "Snowberia; Cringle Coast; Grotto"
+  }
+ ],
+ "kanji": "ホワイトランサー",
+ "romanji": "White Lancer",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/9/9b/DQIX_White_Trigertaur.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia",
+  "Pages with broken file links"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Labradrake",
+ "source": "https://dragon-quest.org/w/index.php?title=Labradrake",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Labradrake",
+   "kanji": "レジェンドウルフ",
+   "romanji": "Rejendourufu",
+   "bestiaryNumber": "#560",
+   "family": "Dragon & floating",
+   "description": "Fabulously ferocious creatures that carved their name into legend with their own razor-sharp fangs. The mystical light they breathe can obliterate any and all that stand before it.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/7/78/Labradrake_XI_sprite.png"
+   ],
+   "hp": 1525,
+   "mp": 120,
+   "attack": 350,
+   "defense": 345,
+   "agility": 149,
+   "exp": 3636,
+   "gold": 747,
+   "spells": "None",
+   "skills": "Acts thrice per turn; Becomes pepped up; Blessed Breath; Ferocious Roar; Infernorb",
+   "items": "Spectralite 1/16; Legendary armour 1/256",
+   "locations": "Snærfelt (third act); Insula Centralis (S: definitive edition only)",
+   "evasion": "N/A",
+   "fire-resist": "25%",
+   "ice-resist": "25%",
+   "wind-resist": "0%",
+   "rock-resist": "25%",
+   "light-resist": "-110%",
+   "dark-resist": "0%",
+   "zap-resist": "-110%",
+   "drain-resist": "0%",
+   "whack-resist": "25%",
+   "poof-resist": "100%",
+   "poison-resist": "0%",
+   "paralysis-resist": "25%",
+   "fuddle-resist": "25%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "25%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "25%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "レジェンドウルフ",
+ "romanji": "Rejendourufu",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c3/Labradrake_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest XI"
+ ],
+ "categories": []
+}

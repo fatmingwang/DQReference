@@ -1,0 +1,62 @@
+{
+ "name": "Gorago",
+ "source": "https://dragon-quest.org/w/index.php?title=Gorago",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "Gorago",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/ef/Gorago.png"
+   ],
+   "level": 65,
+   "hp": "8/10",
+   "mp": "8/10",
+   "attack": "9/10",
+   "defense": "7/10",
+   "wisdom": "3/10",
+   "agility": "7/10",
+   "family": "Beast",
+   "in-game-description": "Uses mean looks to intimidate foes",
+   "abilities": "Bang, EerieLite, Massacre",
+   "breeding": "DarkHorn x ??? family, Orochi",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Weak",
+   "bang-resist": "Strong",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Weak",
+   "rock-resist": "Strong",
+   "zap-resist": "Weak",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Strong",
+   "magic-burst-resist": "Weak",
+   "drain-resist": "Strong",
+   "whack-resist": "Strong",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Strong",
+   "paralysis-resist": "Weak",
+   "fuddle-resist": "Weak",
+   "snooze-resist": "Strong",
+   "dazzle-resist": "Strong",
+   "sap-resist": "Immune",
+   "decelerate-resist": "Immune",
+   "fizzle-resist": "Strong",
+   "stun-resist": "Immune",
+   "ban-dance-resist": "Immune",
+   "gobstopper-resist": "Strong",
+   "curse-resist": "Weak"
+  }
+ ],
+ "kanji": "ヘルゴラゴ",
+ "romanji": "Herugorago",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

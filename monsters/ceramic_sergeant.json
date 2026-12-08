@@ -1,0 +1,66 @@
+{
+ "name": "Ceramic sergeant",
+ "source": "https://dragon-quest.org/w/index.php?title=Ceramic_sergeant",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII: Fragments of the Forgotten Past",
+   "template": "DQ7Enemy",
+   "name": "Ceramic sergeant",
+   "kanji": "キラープラスター",
+   "romanji": "Kirāpurasutā",
+   "sprites": [
+    "https://dragon-quest.org/w/images/1/18/Blaster_DQVII_PSX.gif"
+   ],
+   "hp": 530,
+   "mp": "0 (PS1); 24 (3DS)",
+   "exp": "418 (PS1); 627 (3DS)",
+   "gold": "87 (PS1); 131 (3DS)",
+   "attack": 267,
+   "defense": 92,
+   "agility": 102,
+   "tameRate": "1/64",
+   "bestiaryNumber": "#245",
+   "spells": "None",
+   "skills": "Occasionally acts twice per turn; Metal Slash; Lightning Slash; Sword Dance",
+   "locations": "Cave to Another World",
+   "items": "Spiked armour 1/128",
+   "evasion": "1/64",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "25%",
+   "crack-resist": "0%",
+   "woosh-resist": "60%",
+   "zap-resist": "0%",
+   "whack-resist": "100%",
+   "poof-resist": "100%",
+   "dazzle-resist": "50%",
+   "snooze-resist": "50%",
+   "drain-resist": "100%",
+   "fizzle-resist": "100%",
+   "fuddle-resist": "50%",
+   "sap-resist": "0%",
+   "poison-resist": "50%",
+   "stun-resist": "100%",
+   "ban-dance-resist": "15%",
+   "fire-breath-resist": "0%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "100%",
+   "army-resist": "15%",
+   "remake-changes": "Gained MP in order to use Sword Dance."
+  }
+ ],
+ "kanji": "キラープラスター",
+ "romanji": "Kirāpurasutā",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/3/3a/DQVII_Blaster.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VII",
+  "Torneko's Great Adventure 3: Mysterious Dungeon"
+ ],
+ "categories": []
+}

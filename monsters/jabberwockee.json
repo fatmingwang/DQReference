@@ -1,0 +1,65 @@
+{
+ "name": "Jabberwockee",
+ "source": "https://dragon-quest.org/w/index.php?title=Jabberwockee",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VIII: Journey of the Cursed King",
+   "template": "DQ8Enemy",
+   "name": "Jabberwockee",
+   "kanji": "モビルフォース",
+   "romanji": "Mobirufosu",
+   "sprites": [
+    "https://dragon-quest.org/w/images/e/e9/HQDQ8-136.gif"
+   ],
+   "hp": 645,
+   "mp": 13,
+   "exp": 318,
+   "gold": 100,
+   "attack": 178,
+   "defense": 120,
+   "agility": 74,
+   "bestiaryNumber": 136,
+   "family": "Humanoid",
+   "description": "The combined form of four smaller MFamiliess; jab, ber, woc, and kee. In spite of their penchant for working together, they seem to be lacking in the team-spirit departments.",
+   "spells": "Kasizzle",
+   "skills": "Shakes the ground in fury.; Has an argument with itself. (Wastes turn.)",
+   "locations": "Rydon's Tower",
+   "items": "Special medicine 1/32; Steel broadsword 1/64",
+   "evasion": "0/64",
+   "attack-resist": "0%",
+   "frizz-resist": "50%",
+   "sizz-resist": "50%",
+   "bang-resist": "50%",
+   "woosh-resist": "0%",
+   "crack-resist": "0%",
+   "zap-resist": "50%",
+   "flame-resist": "50%",
+   "ice-resist": "0%",
+   "grapple-resist": "0%",
+   "troop-resist": "0%",
+   "death-resist": "100%",
+   "poison-resist": "50%",
+   "paralysis-resist": "100%",
+   "shock-resist": "100%",
+   "sleep-resist": "100%",
+   "confusion-resist": "100%",
+   "dazzle-resist": "15%",
+   "fizzle-resist": "15%",
+   "dance-resist": "100%",
+   "sap-resist": "15%",
+   "drain-resist": "15%"
+  }
+ ],
+ "kanji": "モビルフォース",
+ "romanji": "Mobirufosu",
+ "first_game": "Dragon Quest VIII",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/f/fb/DQVIII_Jabberwockee.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VIII"
+ ],
+ "categories": []
+}

@@ -1,0 +1,58 @@
+{
+ "name": "Saltwater stallion",
+ "source": "https://dragon-quest.org/w/index.php?title=Saltwater_stallion",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters: The Dark Prince",
+   "template": "DQM3Enemy",
+   "name": "Saltwater stallion",
+   "kanji": "ドラゴンポップ",
+   "romanji": "Doragon Poppu",
+   "hp": 1350,
+   "mp": 600,
+   "attack": 490,
+   "defense": 400,
+   "wisdom": 420,
+   "agility": 550,
+   "bestiary": "#095",
+   "rank": "D",
+   "in-game-description": "Sprightly dragons who drum their bellies to whip up a delightful rhythm. Highly attuned to whatever the next wave of fashion is, they're always one step ahead of the crowd",
+   "talents": "Pop Idol",
+   "traits": "Benefaction (lv. 1); Late Bloomer (lv. 20); Miraculous Touch (lv. 40)",
+   "ltraits": "Tactical Genius (lv. 1); Uber Beastbane (lv. 1); Decontaminate (lv. 60)",
+   "habitat": "This monster has no natural habitat",
+   "items": "N/A",
+   "synthesis": "X",
+   "fire-resist": "50%",
+   "water-resist": "-25%",
+   "wind-resist": "0%",
+   "earth-resist": "-25%",
+   "explosion-resist": "50%",
+   "ice-resist": "50%",
+   "electricity-resist": "0%",
+   "light-resist": "75%",
+   "dark-resist": "25%",
+   "debilitation-resist": "25%",
+   "bedazzlement-resist": "50%",
+   "antimagic-resist": "0%",
+   "mp-absorption-resist": "25%",
+   "confusion-resist": "0%",
+   "sleep-resist": "0%",
+   "paralysis-resist": "25%",
+   "stun-resist": "50%",
+   "poison-resist": "-25%",
+   "instant-death-resist": "0%"
+  }
+ ],
+ "kanji": "ドラゴンポップ",
+ "romanji": "Doragon Poppu",
+ "first_game": "Dragon Quest Monsters: The Dark Prince",
+ "art": [
+  "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters: The Dark Prince"
+ ],
+ "categories": []
+}

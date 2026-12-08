@@ -1,0 +1,31 @@
+{
+ "name": "King of Accordia",
+ "source": "https://dragon-quest.org/w/index.php?title=King_of_Accordia",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Heroes II: Twin Kings and the Prophecy's End",
+   "template": "DQH2Enemy",
+   "name": "King of Accordia",
+   "listNumber": 168,
+   "fieldNotes": "The Supreme Sovereign of the Seven Realms. His benevolence has been replaced by brutal ambition. Fractos disguised himself as the King's twin as part of his plot to trick him into annihilating humankind.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/d/de/King_of_accordia_DQH2.png"
+   ],
+   "exp": 15000,
+   "gold": "300g",
+   "markedVersion": "No",
+   "locations": "Story"
+  }
+ ],
+ "old": "n/a",
+ "first_game": "DQH2",
+ "appears_in": [
+  "Dragon Quest Heroes II"
+ ],
+ "categories": [
+  "Dragon Quest Heroes II bosses",
+  "Dragon Quest Heroes II: Twin Kings and the Prophecy's End characters",
+  "Royalty"
+ ]
+}

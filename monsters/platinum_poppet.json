@@ -1,0 +1,74 @@
+{
+ "name": "Platinum poppet",
+ "source": "https://dragon-quest.org/w/index.php?title=Platinum_poppet",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest XI: Echoes of an Elusive Age",
+   "template": "DQ11Enemy",
+   "name": "Platinum poppet",
+   "kanji": "オカルトビスク",
+   "romanji": "Okarutobisuku",
+   "bestiaryNumber": "#223",
+   "family": "Material & floating",
+   "description": "Mechanical dolls animated by unseen forces. They keep humans as pets, and punish them painfully when they don't do exactly what they want.",
+   "sprites": [
+    "https://dragon-quest.org/w/images/b/b0/Nopic.png"
+   ],
+   "hp": 1104,
+   "mp": 55,
+   "attack": 163,
+   "defense": 152,
+   "agility": 135,
+   "exp": 1273,
+   "gold": 321,
+   "spells": "None",
+   "skills": "Acts twice per turn; Becomes pepped up; Flames of darkness; Stabs character with hair; Traps character within cage",
+   "items": "Technicolour dreamcloth (100%); Marquess's mittens 1/8",
+   "locations": "The Costa Valor (Second act); Citadel of Spite (Third act)",
+   "evasion": "N/A",
+   "fire-resist": "-110%",
+   "ice-resist": "0%",
+   "wind-resist": "0%",
+   "rock-resist": "50%",
+   "light-resist": "-125%",
+   "dark-resist": "50%",
+   "zap-resist": "0%",
+   "drain-resist": "0%",
+   "whack-resist": "50%",
+   "poof-resist": "100%",
+   "poison-resist": "25%",
+   "paralysis-resist": "0%",
+   "fuddle-resist": "50%",
+   "snooze-resist": "25%",
+   "dazzle-resist": "0%",
+   "sap-resist": "0%",
+   "blunt-resist": "0%",
+   "deceleratle-resist": "0%",
+   "spooky-aura-anthamatize-resist": "0%",
+   "fizzle-resist": "100%",
+   "stun-resist": "99%",
+   "stumble-resist": "100%",
+   "charm-resist": "100%",
+   "beguile-resist": "50%",
+   "double-down-resist": "0%",
+   "elemental-resist": "0%"
+  }
+ ],
+ "kanji": "オカルトビスク",
+ "romanji": "Okarutobisuku",
+ "old": "None",
+ "first_game": "Dragon Quest XI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/a/a6/DQXI_Platinum_Poppet.png"
+ ],
+ "appears_in": [
+  "Dragon Quest Monsters 2: Iru and Luca's Marvelous Mysterious Key",
+  "Dragon Quest Monsters: Terry's Wonderland 3D",
+  "Dragon Quest XI"
+ ],
+ "categories": [
+  "Rarefied monsters"
+ ]
+}

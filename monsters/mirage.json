@@ -1,0 +1,60 @@
+{
+ "name": "Mirage",
+ "source": "https://dragon-quest.org/w/index.php?title=Mirage",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest I & II HD-2D Remake",
+   "template": "DQ1HD2DEnemy",
+   "name": "Mirage",
+   "kanji": "ダークドリーマー",
+   "romanji": "Daku dorimu",
+   "bestiaryNumber": "#110",
+   "family": "Elemental; Floating",
+   "description": "A maven of malevolence conservant in conjury of all kinds, and especially in the illusory arts, with which it loves to torment its targets. It seems to see the Hero as a serious threat, leading it to leave the Dragonlord's service and pursue its own path―or perhaps, someone else's...",
+   "sprites": [
+    "https://dragon-quest.org/w/images/8/8a/Mirage_I_%26_II_HD_sprite.png"
+   ],
+   "hp": 226,
+   "mp": 21,
+   "exp": 490,
+   "gold": 82,
+   "attack": 154,
+   "defense": 105,
+   "agility": 104,
+   "spells": "Dazzle; Drain Magic; Fizzle; Swoosh",
+   "skills": "Clones self; Venom Mist; Watches and waits (wastes turn)",
+   "item": "N/A",
+   "locations": "Weirdwood",
+   "evasion": "N/A",
+   "fire-resist": "75%",
+   "fire2-resist": "75%",
+   "explosion-resist": "-125%",
+   "ice-resist": "75%",
+   "wind-resist": "-150%",
+   "strike-resist": "0%",
+   "lightning-resist": "-125%",
+   "whack-resist": "100%",
+   "dazzle-resist": "0%",
+   "fizzle-resist": "25%",
+   "fuddle-resist": "0%",
+   "paralysis-resist": "0%",
+   "snooze-resist": "0%",
+   "deceleratle-resist": "0%",
+   "sap-resist": "100%"
+  }
+ ],
+ "kanji": "ダークドリーマー",
+ "romanji": "Daku dorimu",
+ "first_game": "DQ1HD",
+ "art": [
+  "https://dragon-quest.org/w/images/a/aa/Mirage_artwork.png"
+ ],
+ "appears_in": [
+  "Dragon Quest I HD-2D Remake"
+ ],
+ "categories": [
+  "Dragon Quest I HD-2D Remake bosses",
+  "Dragon Quest I HD-2D Remake characters"
+ ]
+}

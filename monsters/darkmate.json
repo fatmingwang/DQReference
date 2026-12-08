@@ -1,0 +1,62 @@
+{
+ "name": "DarkMate",
+ "source": "https://dragon-quest.org/w/index.php?title=DarkMate",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest Monsters 2",
+   "template": "DQM2Enemy",
+   "name": "DarkMate",
+   "sprites": [
+    "https://dragon-quest.org/w/images/0/03/Darkmate_DQM2_GBC.png"
+   ],
+   "level": 70,
+   "hp": "7/10",
+   "mp": "6/10",
+   "attack": "7/10",
+   "defense": "8/10",
+   "wisdom": "6/10",
+   "agility": "6/10",
+   "family": "Material",
+   "in-game-description": "Makes foes dizzy by rotating.",
+   "abilities": "Beat, EerieLite, HellBlast",
+   "breeding": "GoldGolem x MetalKing",
+   "frizz-resist": "Strong",
+   "sizz-resist": "Strong",
+   "fire-breath-resist": "Strong",
+   "bang-resist": "Strong",
+   "crack-resist": "Strong",
+   "ice-breath-resist": "Strong",
+   "woosh-resist": "Strong",
+   "rock-resist": "Weak",
+   "zap-resist": "Strong",
+   "water-resist": "Strong",
+   "gigaslash-resist": "Weak",
+   "magic-burst-resist": "Strong",
+   "drain-resist": "Immune",
+   "whack-resist": "Immune",
+   "kamikazee-resist": "Immune",
+   "poison-resist": "Immune",
+   "paralysis-resist": "Immune",
+   "fuddle-resist": "Immune",
+   "snooze-resist": "Immune",
+   "dazzle-resist": "Immune",
+   "sap-resist": "Strong",
+   "decelerate-resist": "Strong",
+   "fizzle-resist": "Immune",
+   "stun-resist": "Weak",
+   "ban-dance-resist": "Weak",
+   "gobstopper-resist": "Immune",
+   "curse-resist": "Immune"
+  }
+ ],
+ "kanji": "ダークマター",
+ "romanji": "Dark Matter",
+ "first_game": "DQM2",
+ "appears_in": [
+  "Dragon Quest Monsters 2"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

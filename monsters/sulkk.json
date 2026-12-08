@@ -1,0 +1,38 @@
+{
+ "name": "Sulkk",
+ "source": "https://dragon-quest.org/w/index.php?title=Sulkk",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VII",
+   "template": "Enemy",
+   "sprites": [
+    "https://dragon-quest.org/w/images/2/2f/Darkdraco_DQVII_PSX.gif"
+   ],
+   "name": "Sulkk",
+   "hp": 1350,
+   "mp": "Infinite",
+   "attack": 165,
+   "defense": 90,
+   "agility": 82,
+   "experience": 1330,
+   "gold": 950,
+   "skills": "Chilly Breath; Cool Breath; Belch blistering flames",
+   "spells": "Kafrizzle; Kasizzle",
+   "family": "Zombie",
+   "locations": "Nottagen"
+  }
+ ],
+ "kanji": "やみのドラゴン",
+ "first_game": "Dragon Quest VII",
+ "caption": "Art by Akira Toriyama",
+ "appears_in": [
+  "Dragon Quest VII",
+  "Dragon Quest of the Stars"
+ ],
+ "categories": [
+  "Dragon Quest VII bosses",
+  "Dragons",
+  "Zombies"
+ ]
+}

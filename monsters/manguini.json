@@ -1,0 +1,41 @@
+{
+ "name": "Manguini",
+ "source": "https://dragon-quest.org/w/index.php?title=Manguini",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest IX",
+   "template": "Enemy",
+   "variant": "Main series",
+   "name": "Manguini",
+   "console": "DS",
+   "hp": 108,
+   "mp": 11,
+   "attack": 112,
+   "defense": 114,
+   "agility": 117,
+   "experience": 477,
+   "gold": 126,
+   "droppedItem": "Wing of bat (common, 1/8); Terrible tattoo (rare, 1/32)",
+   "skills": "Normal attack; Claw Slash; Flailing Nails",
+   "spells": "None",
+   "family": "Demon",
+   "bestiaryNumber": 103,
+   "description": "They rake their vicious claws through enemies with glee, and make use of their slim stature to sidestep strikes.; Their chins get longer and longer with age until, when they finally touch the ground, it's time for the manguini to meet its maker.",
+   "locations": "The Plumbed Depths; Hermany; Grotto"
+  }
+ ],
+ "kanji": "アーゴンデビル",
+ "romanji": "āgondebiru",
+ "first_game": "Dragon Quest IX",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/d/dc/DQIX_Manguini.png"
+ ],
+ "appears_in": [
+  "Dragon Quest IX"
+ ],
+ "categories": [
+  "Articles with content from Wikia"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "Silencing ram",
+ "source": "https://dragon-quest.org/w/index.php?title=Silencing_ram",
+ "license": "CC BY-SA 3.0, Dragon Quest Wiki (dragon-quest.org)",
+ "games": [
+  {
+   "game": "Dragon Quest VI: Realms of Revelation",
+   "template": "DQ6Enemy",
+   "name": "Silencing ram",
+   "sprites": [
+    "https://dragon-quest.org/w/images/6/6a/Silencesheep.gif"
+   ],
+   "hp": 44,
+   "mp": 3,
+   "exp": 33,
+   "gold": 15,
+   "attack": 50,
+   "defense": 37,
+   "agility": 12,
+   "tameRate": "NA",
+   "bestiaryNumber": 26,
+   "spells": "Fizzle",
+   "skills": "Watches and waits. (wastes turn)",
+   "items": "Iron claw 1/128",
+   "evasion": "0%",
+   "frizz-resist": "25%",
+   "sizz-resist": "25%",
+   "bang-resist": "0%",
+   "crack-resist": "0%",
+   "woosh-resist": "0%",
+   "zap-resist": "0%",
+   "whack-resist": "0%",
+   "poof-resist": "80%",
+   "dazzle-resist": "0%",
+   "snooze-resist": "100%",
+   "drain-resist": "15%",
+   "fizzle-resist": "50%",
+   "fuddle-resist": "0%",
+   "sap-resist": "0%",
+   "poison-resist": "0%",
+   "stun-resist": "0%",
+   "ban-dance-resist": "100%",
+   "fire-breath-resist": "25%",
+   "cool-breath-resist": "0%",
+   "strike-resist": "0%",
+   "burning-breath-resist": "80%",
+   "army-resist": "0%"
+  }
+ ],
+ "kanji": "ちんもくのひつじ",
+ "romanji": "Silence sheep",
+ "old": "None",
+ "first_game": "Dragon Quest VI",
+ "caption": "Art by Akira Toriyama",
+ "art": [
+  "https://dragon-quest.org/w/images/c/c0/DQVI_DS_Silencing_Ram.png"
+ ],
+ "appears_in": [
+  "Dragon Quest VI"
+ ],
+ "categories": []
+}
