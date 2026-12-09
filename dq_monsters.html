@@ -85,6 +85,10 @@ header nav a.on { background:var(--accent); color:#fff; }
 .detail .sprites { display:flex; flex-wrap:wrap; gap:8px; margin:6px 10px; }
 .detail .sprites a { display:flex; align-items:center; justify-content:center; width:96px; height:96px; background:var(--bg); border-radius:4px; }
 .detail .sprites img { max-width:96px; max-height:96px; object-fit:contain; }
+.detail .topshots { display:grid; grid-template-columns:repeat(auto-fill, minmax(120px, 1fr)); gap:8px; margin:0 0 10px; }
+.detail .topshots figure { margin:0; padding:6px; border:1px solid var(--line); border-radius:6px; background:var(--bg); text-align:center; }
+.detail .topshots img { display:block; width:100%; height:96px; object-fit:contain; margin:0 auto 4px; }
+.detail .topshots figcaption { font-size:11px; color:var(--dim); line-height:1.2; word-break:break-word; }
 .view-sprites table, .view-table .grid, .view-table #sortBy { display:none; }
 </style>
 </head>
@@ -205,7 +209,29 @@ function applyLang() {
   document.querySelectorAll("[data-tp]").forEach(e => e.placeholder = T(e.dataset.tp));
   document.getElementById("lang").textContent = T("lang");
 }
-const M = JSON.parse(document.getElementById("data").textContent);
+function maybeFixMojibake(text) {
+  if (typeof text !== "string" || text.length < 2) return text;
+  if (!/[ÃÂãåæçé]/.test(text)) return text;
+  try {
+    const decoded = decodeURIComponent(escape(text));
+    if (decoded === text || decoded.includes("�")) return text;
+    const cjk = s => (s.match(/[\u3040-\u30ff\u3400-\u9fff\uff00-\uffef]/g) || []).length;
+    const markers = s => (s.match(/[ÃÂãåæçé]/g) || []).length;
+    if (cjk(decoded) > cjk(text)) return decoded;
+    if (markers(decoded) < markers(text)) return decoded;
+  } catch (_) {
+  }
+  return text;
+}
+
+function normalizeMojibake(value) {
+  if (Array.isArray(value)) return value.map(normalizeMojibake);
+  if (!value || typeof value !== "object") return typeof value === "string" ? maybeFixMojibake(value) : value;
+  for (const key of Object.keys(value)) value[key] = normalizeMojibake(value[key]);
+  return value;
+}
+
+const M = normalizeMojibake(JSON.parse(document.getElementById("data").textContent));
 const NUM = ["hp","mp","attack","defense","agility","exp","gold"];
 const COLS = [
   {k:"name", t:"Monster"}, {k:"game", t:"Game", cls:"game"}, {k:"hp", t:"HP", num:1}, {k:"mp", t:"MP", num:1},
@@ -368,32 +394,38 @@ function block(o) {
   return h;
 }
 
-function firstLocalSprite(monster) {
+function detailTopShots(monster) {
+  const shots = [];
+  const seen = new Set();
+  const push = (url, game, variant, version, fallbackLabel) => {
+    const src = localSpriteUrl(url);
+    if (!src) return;
+    const parts = [];
+    if (game) parts.push(SHORT(game));
+    if (variant) parts.push(TR("var", variant));
+    if (version) parts.push(TR("ver", version));
+    const label = parts.join(" · ") || fallbackLabel || T("artwork");
+    const key = src + "|" + label;
+    if (seen.has(key)) return;
+    seen.add(key);
+    shots.push({ src, label });
+  };
   for (const g of monster.games || []) {
-    for (const u of g.sprites || []) {
-      const local = localSpriteUrl(u);
-      if (local) return local;
-    }
-    for (const v of Object.values(g.versions || {})) {
-      for (const u of v.sprites || []) {
-        const local = localSpriteUrl(u);
-        if (local) return local;
-      }
+    for (const u of g.sprites || []) push(u, g.game, g.variant, "", "sprite");
+    for (const [vk, v] of Object.entries(g.versions || {})) {
+      for (const u of v.sprites || []) push(u, g.game, g.variant, vk, "sprite");
     }
   }
-  for (const u of monster.art || []) {
-    const local = localSpriteUrl(u);
-    if (local) return local;
-  }
-  return "";
+  (monster.art || []).forEach((u, i) => push(u, monster.first_game || "", "", "", T("artwork") + ((monster.art || []).length > 1 ? " " + (i + 1) : "")));
+  return shots;
 }
 
 function detail(mi) {
   const m = M[mi];
   document.getElementById("body").classList.remove("nodetail");
-  const topLocalSprite = firstLocalSprite(m);
+  const topShots = detailTopShots(m);
   let h = '<button style="float:right" id="close">×</button>';
-  if (topLocalSprite) h += '<div style="text-align:center;margin:0 0 10px;"><img src="' + esc(topLocalSprite) + '" alt="' + esc(m.name) + '" style="max-width:100%;max-height:180px;object-fit:contain;" onload="if(this.naturalWidth<=96)this.classList.add(\'px\')"></div>';
+  if (topShots.length) h += '<div class="topshots">' + topShots.map((p, i) => '<figure><img src="' + esc(p.src) + '" alt="' + esc(m.name + " " + (i + 1)) + '" loading="lazy" onload="if(this.naturalWidth<=96)this.classList.add(\'px\')"><figcaption>' + esc(p.label) + '</figcaption></figure>').join("") + '</div>';
   h += "<h2>" + esc(m.name) + "</h2>";
   h += '<div class="sub">' + [m.kanji, m.romanji, m.old ? T("old") + ": " + m.old : ""].filter(Boolean).map(esc).join(" · ") + "</div>";
   h += "<div>" + link(m.source, T("wiki")) + (m.art ? " · " + m.art.map((u, i) => link(u, T("artwork") + (m.art.length > 1 ? " " + (i + 1) : ""))).join(" · ") : "") + (m.first_game ? " · " + T("first") + ": " + esc(m.first_game) : "") + "</div>";

@@ -85,6 +85,10 @@ header nav a.on { background:var(--accent); color:#fff; }
 .detail .sprites { display:flex; flex-wrap:wrap; gap:8px; margin:6px 10px; }
 .detail .sprites a { display:flex; align-items:center; justify-content:center; width:96px; height:96px; background:var(--bg); border-radius:4px; }
 .detail .sprites img { max-width:96px; max-height:96px; object-fit:contain; }
+.detail .topshots { display:grid; grid-template-columns:repeat(auto-fill, minmax(120px, 1fr)); gap:8px; margin:0 0 10px; }
+.detail .topshots figure { margin:0; padding:6px; border:1px solid var(--line); border-radius:6px; background:var(--bg); text-align:center; }
+.detail .topshots img { display:block; width:100%; height:96px; object-fit:contain; margin:0 auto 4px; }
+.detail .topshots figcaption { font-size:11px; color:var(--dim); line-height:1.2; word-break:break-word; }
 .view-sprites table, .view-table .grid, .view-table #sortBy { display:none; }
 </style>
 </head>
@@ -348,6 +352,13 @@ function render() {
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const link = (u, t) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + "</a>";
+const localSpriteUrl = u => {
+  if (!u) return "";
+  const s = String(u);
+  if (/^\.\/?images\//i.test(s)) return s;
+  const m = s.match(/^https?:\/\/(?:www\.)?dragon-quest\.org\/w\/images\/(.+)$/i);
+  return m ? "./images/" + m[1] : "";
+};
 const SKIP = new Set(["game","template","variant","versions","sprites","name","kanji","romanji"]);
 function block(o) {
   const stats = ["hp","mp","attack","defense","agility","evasion","exp","gold"].filter(k => o[k] !== undefined);
@@ -360,10 +371,40 @@ function block(o) {
   else if (o.sprites) h += "<h5>" + T("spritesH") + "</h5><dl><dt></dt><dd>" + o.sprites.map((u, i) => link(u, decodeURIComponent(u.split("/").pop() || "sprite " + (i + 1)).replace(/_/g, " "))).join("<br>") + "</dd></dl>";
   return h;
 }
+
+function detailTopShots(monster) {
+  const shots = [];
+  const seen = new Set();
+  const push = (url, game, variant, version, fallbackLabel) => {
+    const src = localSpriteUrl(url);
+    if (!src) return;
+    const parts = [];
+    if (game) parts.push(SHORT(game));
+    if (variant) parts.push(TR("var", variant));
+    if (version) parts.push(TR("ver", version));
+    const label = parts.join(" · ") || fallbackLabel || T("artwork");
+    const key = src + "|" + label;
+    if (seen.has(key)) return;
+    seen.add(key);
+    shots.push({ src, label });
+  };
+  for (const g of monster.games || []) {
+    for (const u of g.sprites || []) push(u, g.game, g.variant, "", "sprite");
+    for (const [vk, v] of Object.entries(g.versions || {})) {
+      for (const u of v.sprites || []) push(u, g.game, g.variant, vk, "sprite");
+    }
+  }
+  (monster.art || []).forEach((u, i) => push(u, monster.first_game || "", "", "", T("artwork") + ((monster.art || []).length > 1 ? " " + (i + 1) : "")));
+  return shots;
+}
+
 function detail(mi) {
   const m = M[mi];
   document.getElementById("body").classList.remove("nodetail");
-  let h = '<button style="float:right" id="close">×</button><h2>' + esc(m.name) + "</h2>";
+  const topShots = detailTopShots(m);
+  let h = '<button style="float:right" id="close">×</button>';
+  if (topShots.length) h += '<div class="topshots">' + topShots.map((p, i) => '<figure><img src="' + esc(p.src) + '" alt="' + esc(m.name + " " + (i + 1)) + '" loading="lazy" onload="if(this.naturalWidth<=96)this.classList.add(\'px\')"><figcaption>' + esc(p.label) + '</figcaption></figure>').join("") + '</div>';
+  h += "<h2>" + esc(m.name) + "</h2>";
   h += '<div class="sub">' + [m.kanji, m.romanji, m.old ? T("old") + ": " + m.old : ""].filter(Boolean).map(esc).join(" · ") + "</div>";
   h += "<div>" + link(m.source, T("wiki")) + (m.art ? " · " + m.art.map((u, i) => link(u, T("artwork") + (m.art.length > 1 ? " " + (i + 1) : ""))).join(" · ") : "") + (m.first_game ? " · " + T("first") + ": " + esc(m.first_game) : "") + "</div>";
   h += '<div class="tags">' + (m.categories || []).map(c => '<span class="tag" data-kind="' + esc(c) + '">' + esc(LABEL.kind(c)) + "</span>").join("") + (m.roles || []).map(c => '<span class="tag" data-role="' + esc(c) + '">' + esc(roleName(c)) + "</span>").join("") + "</div>";
