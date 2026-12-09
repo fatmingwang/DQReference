@@ -348,6 +348,13 @@ function render() {
 
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const link = (u, t) => '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + "</a>";
+const localSpriteUrl = u => {
+  if (!u) return "";
+  const s = String(u);
+  if (/^\.\/?images\//i.test(s)) return s;
+  const m = s.match(/^https?:\/\/(?:www\.)?dragon-quest\.org\/w\/images\/(.+)$/i);
+  return m ? "./images/" + m[1] : "";
+};
 const SKIP = new Set(["game","template","variant","versions","sprites","name","kanji","romanji"]);
 function block(o) {
   const stats = ["hp","mp","attack","defense","agility","evasion","exp","gold"].filter(k => o[k] !== undefined);
@@ -360,10 +367,34 @@ function block(o) {
   else if (o.sprites) h += "<h5>" + T("spritesH") + "</h5><dl><dt></dt><dd>" + o.sprites.map((u, i) => link(u, decodeURIComponent(u.split("/").pop() || "sprite " + (i + 1)).replace(/_/g, " "))).join("<br>") + "</dd></dl>";
   return h;
 }
+
+function firstLocalSprite(monster) {
+  for (const g of monster.games || []) {
+    for (const u of g.sprites || []) {
+      const local = localSpriteUrl(u);
+      if (local) return local;
+    }
+    for (const v of Object.values(g.versions || {})) {
+      for (const u of v.sprites || []) {
+        const local = localSpriteUrl(u);
+        if (local) return local;
+      }
+    }
+  }
+  for (const u of monster.art || []) {
+    const local = localSpriteUrl(u);
+    if (local) return local;
+  }
+  return "";
+}
+
 function detail(mi) {
   const m = M[mi];
   document.getElementById("body").classList.remove("nodetail");
-  let h = '<button style="float:right" id="close">×</button><h2>' + esc(m.name) + "</h2>";
+  const topLocalSprite = firstLocalSprite(m);
+  let h = '<button style="float:right" id="close">×</button>';
+  if (topLocalSprite) h += '<div style="text-align:center;margin:0 0 10px;"><img src="' + esc(topLocalSprite) + '" alt="' + esc(m.name) + '" style="max-width:100%;max-height:180px;object-fit:contain;" onload="if(this.naturalWidth<=96)this.classList.add(\'px\')"></div>';
+  h += "<h2>" + esc(m.name) + "</h2>";
   h += '<div class="sub">' + [m.kanji, m.romanji, m.old ? T("old") + ": " + m.old : ""].filter(Boolean).map(esc).join(" · ") + "</div>";
   h += "<div>" + link(m.source, T("wiki")) + (m.art ? " · " + m.art.map((u, i) => link(u, T("artwork") + (m.art.length > 1 ? " " + (i + 1) : ""))).join(" · ") : "") + (m.first_game ? " · " + T("first") + ": " + esc(m.first_game) : "") + "</div>";
   h += '<div class="tags">' + (m.categories || []).map(c => '<span class="tag" data-kind="' + esc(c) + '">' + esc(LABEL.kind(c)) + "</span>").join("") + (m.roles || []).map(c => '<span class="tag" data-role="' + esc(c) + '">' + esc(roleName(c)) + "</span>").join("") + "</div>";
